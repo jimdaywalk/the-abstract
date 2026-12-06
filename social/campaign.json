@@ -20,7 +20,7 @@
   ],
   "artworks": {
     "01": {
-      "file": "originals/set-1/the-abstract-01-human-connection.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-01-human-connection.png",
       "theme": "Human connection",
       "title": "Between",
       "titleJp": "あいだ",
@@ -37,7 +37,7 @@
       "set": 1
     },
     "02": {
-      "file": "originals/set-1/the-abstract-02-invitation.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-02-invitation.png",
       "theme": "Invitation",
       "title": "Come Up",
       "titleJp": "上がって、どうぞ。",
@@ -54,7 +54,7 @@
       "set": 1
     },
     "03": {
-      "file": "originals/set-1/the-abstract-03-rhythm.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-03-rhythm.png",
       "theme": "Rhythm",
       "title": "Off-Beat",
       "titleJp": "裏拍",
@@ -71,7 +71,7 @@
       "set": 1
     },
     "04": {
-      "file": "originals/set-1/the-abstract-04-playfulness.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-04-playfulness.png",
       "theme": "Playfulness",
       "title": "Any Minute Now",
       "titleJp": "そろそろ。",
@@ -87,7 +87,7 @@
       "set": 1
     },
     "05": {
-      "file": "originals/set-1/the-abstract-05-individuality.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-05-individuality.png",
       "theme": "Individuality",
       "title": "Odd Ones In",
       "titleJp": "みんな、ちがう形。",
@@ -102,7 +102,7 @@
       "set": 1
     },
     "06": {
-      "file": "originals/set-1/the-abstract-06-discovery.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-06-discovery.png",
       "theme": "Discovery",
       "title": "Somewhere",
       "titleJp": "どこか",
@@ -119,7 +119,7 @@
       "set": 1
     },
     "07": {
-      "file": "originals/set-1/the-abstract-07-movement.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-07-movement.png",
       "theme": "Movement",
       "title": "Halfway",
       "titleJp": "途中",
@@ -134,7 +134,7 @@
       "set": 1
     },
     "08": {
-      "file": "originals/set-1/the-abstract-08-negative-space.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-08-negative-space.png",
       "theme": "Negative space",
       "title": "Room to Breathe",
       "titleJp": "間",
@@ -149,7 +149,7 @@
       "set": 1
     },
     "09": {
-      "file": "originals/set-1/the-abstract-09-not-too-serious.png",
+      "file": "archive/geometric/krea-set-1/the-abstract-09-not-too-serious.png",
       "theme": "Not too serious",
       "title": "Small Attractions",
       "titleJp": "ささやかな引力",
@@ -165,8 +165,8 @@
       "set": 1
     },
     "01.2": {
-      "file": "artwork/set-2/the-abstract-01-human-connection.svg",
-      "original": "originals/set-2/the-abstract-01-human-connection.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-01-human-connection.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-01-human-connection.png",
       "set": 2,
       "theme": "Human connection",
       "title": "Common Ground",
@@ -181,8 +181,8 @@
       ]
     },
     "02.2": {
-      "file": "artwork/set-2/the-abstract-02-invitation-to-come-together.svg",
-      "original": "originals/set-2/the-abstract-02-invitation-to-come-together.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-02-invitation-to-come-together.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-02-invitation-to-come-together.png",
       "set": 2,
       "theme": "Invitation",
       "title": "Come In",
@@ -197,8 +197,8 @@
       ]
     },
     "03.2": {
-      "file": "artwork/set-2/the-abstract-03-musical-rhythm-and-improvisation.svg",
-      "original": "originals/set-2/the-abstract-03-musical-rhythm-and-improvisation.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-03-musical-rhythm-and-improvisation.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-03-musical-rhythm-and-improvisation.png",
       "set": 2,
       "theme": "Rhythm",
       "title": "Crosstalk",
@@ -214,8 +214,8 @@
       ]
     },
     "04.2": {
-      "file": "artwork/set-2/the-abstract-04-playfulness-and-absurdity.svg",
-      "original": "originals/set-2/the-abstract-04-playfulness-and-absurdity.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-04-playfulness-and-absurdity.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-04-playfulness-and-absurdity.png",
       "set": 2,
       "theme": "Playfulness",
       "title": "Holding Up",
@@ -230,8 +230,8 @@
       ]
     },
     "05.2": {
-      "file": "artwork/set-2/the-abstract-05-individuality-within-a-collective.svg",
-      "original": "originals/set-2/the-abstract-05-individuality-within-a-collective.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-05-individuality-within-a-collective.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-05-individuality-within-a-collective.png",
       "set": 2,
       "theme": "Individuality",
       "title": "Same Room",
@@ -246,8 +246,8 @@
       ]
     },
     "06.2": {
-      "file": "artwork/set-2/the-abstract-06-familiarity-and-discovery.svg",
-      "original": "originals/set-2/the-abstract-06-familiarity-and-discovery.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-06-familiarity-and-discovery.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-06-familiarity-and-discovery.png",
       "set": 2,
       "theme": "Discovery",
       "title": "Near Match",
@@ -262,8 +262,8 @@
       ]
     },
     "07.2": {
-      "file": "artwork/set-2/the-abstract-07-movement-between-spaces.svg",
-      "original": "originals/set-2/the-abstract-07-movement-between-spaces.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-07-movement-between-spaces.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-07-movement-between-spaces.png",
       "set": 2,
       "theme": "Movement",
       "title": "Missing Step",
@@ -278,8 +278,8 @@
       ]
     },
     "08.2": {
-      "file": "artwork/set-2/the-abstract-08-japanese-negative-space.svg",
-      "original": "originals/set-2/the-abstract-08-japanese-negative-space.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-08-japanese-negative-space.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-08-japanese-negative-space.png",
       "set": 2,
       "theme": "Negative space",
       "title": "Room to Breathe",
@@ -294,8 +294,8 @@
       ]
     },
     "09.2": {
-      "file": "artwork/set-2/the-abstract-09-the-joy-of-not-taking-everything-seriously.svg",
-      "original": "originals/set-2/the-abstract-09-the-joy-of-not-taking-everything-seriously.png",
+      "file": "archive/geometric/krea-set-2-working/the-abstract-09-the-joy-of-not-taking-everything-seriously.svg",
+      "original": "archive/geometric/krea-set-2/the-abstract-09-the-joy-of-not-taking-everything-seriously.png",
       "set": 2,
       "theme": "Not too serious",
       "title": "Small Attractions",

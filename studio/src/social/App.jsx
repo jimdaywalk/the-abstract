@@ -10,6 +10,7 @@ import { FORMATS, loadFontsFor, placeOf, storyArt } from './render.js';
 import { PostCanvas, renderPng } from './PostCanvas.jsx';
 import { Stage, ItemInspector, ArtInspector, Colors } from './Editor.jsx';
 import { Section, Row, Seg, Btn } from '../ui/controls.jsx';
+import { StudiesView } from './Studies.jsx';
 
 const KEY = 'the-abstract-plates:v2';
 const OLD_KEYS = ['the-abstract-plates:v1'];
@@ -30,7 +31,7 @@ export default function App() {
       await Promise.all(Object.entries(s.campaign.artworks).map(([id, a]) => new Promise((res) => {
         const img = new Image();
         img.onload = res; img.onerror = res;
-        img.src = '/social-art/' + a.file;
+        img.src = '/art/' + a.file;
         images[id] = img;
       })));
       let saved = null;
@@ -62,7 +63,7 @@ function Plates({ boot }) {
   const { doc: state, commit, live, checkpoint, undo, redo } = H;
   useEffect(() => { const t = setTimeout(() => localStorage.setItem(KEY, JSON.stringify(state)), 300); return () => clearTimeout(t); }, [state]);
 
-  const [view, setView] = useState('grid');
+  const [view, setView] = useState(() => (location.hash === '#plates' ? 'grid' : 'studies'));
   const [format, setFormat] = useState('post');
   const [cur, setCur] = useState(state.order[0]);
   const [sel, setSel] = useState(null);
@@ -169,7 +170,7 @@ function Plates({ boot }) {
   /* ---------- Keys ---------- */
   useEffect(() => {
     const onKey = (e) => {
-      if (typing(e)) return;
+      if (typing(e) || view === 'studies') return;
       const k = e.key.toLowerCase();
       if ((e.metaKey || e.ctrlKey) && k === 'z') { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
       if (e.metaKey || e.ctrlKey) return;
@@ -204,15 +205,17 @@ function Plates({ boot }) {
   return (
     <div className={'app plates view-' + view}>
       <header className="top">
-        <div className="brand">THE ABSTRACT<i>.</i> <span>PLATES 図版</span></div>
-        <Seg options={{ grid: 'Grid', edit: 'Edit', artworks: 'Artworks' }} value={view} onChange={setView} />
-        <Seg options={{ post: '4:5 Post', story: '9:16 Story' }} value={format} onChange={(f) => { setFormat(f); setSel(null); }} />
-        <div className="top-r">
+        <div className="brand">THE ABSTRACT<i>.</i> <span>{view === 'studies' ? 'STUDIES 習作' : 'PLATES 図版 · GEOMETRIC'}</span></div>
+        <Seg options={{ studies: 'Studies', grid: 'Plates grid', edit: 'Plate editor', artworks: 'Geometric archive' }} value={view} onChange={setView} />
+        {view !== 'studies' && <Seg options={{ post: '4:5 Post', story: '9:16 Story' }} value={format} onChange={(f) => { setFormat(f); setSel(null); }} />}
+        {view !== 'studies' && <div className="top-r">
           <Btn quiet onClick={undo} disabled={!H.canUndo}>Undo</Btn>
           <Btn quiet onClick={redo} disabled={!H.canRedo}>Redo</Btn>
           <Btn quiet onClick={exportAll} title="Every plate in grid order, 1080 px wide">Export all</Btn>
-        </div>
+        </div>}
       </header>
+
+      {view === 'studies' && <StudiesView palette={palette} fontsVersion={fontsVersion} />}
 
       {view === 'grid' && (
         <main className="profile">
@@ -252,7 +255,7 @@ function Plates({ boot }) {
         <main className="review">
           {Object.entries(campaign.artworks).sort(([x, p], [y, q]) => (q.set || 1) - (p.set || 1) || x.localeCompare(y)).map(([id, a]) => (
             <article key={id} className="art-card">
-              <img src={'/social-art/' + a.file} alt={a.title} />
+              <img src={'/art/' + a.file} alt={a.title} />
               <div>
                 <span className="kicker">{id.split('.')[0]} · set {a.set || 1} · {a.theme}</span>
                 <h2>{a.title}<i>.</i> <small lang="ja">{a.titleJp}</small></h2>

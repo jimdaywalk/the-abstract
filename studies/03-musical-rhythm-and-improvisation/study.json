@@ -1,0 +1,54 @@
+{
+  "number": "03",
+  "slug": "musical-rhythm-and-improvisation",
+  "title": "Musical Rhythm and Improvisation",
+  "titleJp": "リズムと即興",
+  "titleJpStatus": "draft",
+  "status": "approved",
+  "development": "",
+  "concept": "A beat, then something off it. Repeated strokes keep time and one gesture breaks it, the way a sample is looped and a player answers it.",
+  "symbolism": [],
+  "master": null,
+  "masters": [],
+  "versions": [],
+  "references": [],
+  "prompts": [],
+  "captions": {
+    "en": "Study 03. Rhythm and improvisation.\nFamiliar faces. Unfamiliar sounds.",
+    "jp": "習作 03「リズムと即興」\n見慣れた顔、聴き慣れない音。",
+    "jpChecked": false,
+    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+  },
+  "publication": {
+    "post": {
+      "status": "draft"
+    },
+    "story": {
+      "status": "draft"
+    },
+    "reel": {
+      "status": "draft"
+    }
+  },
+  "social": {
+    "fit": "cover",
+    "bg": "paper",
+    "branding": false,
+    "wordmark": "bl",
+    "wordmarkColor": "charcoal"
+  },
+  "derivatives": [],
+  "revisions": [
+    {
+      "date": "2026-12-06T09:50:00.000Z",
+      "by": "Claude",
+      "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T09:50:00.000Z",
+      "by": "owner",
+      "what": "Artwork status set to Approved (owner message, 2026-12-06: “Studies 03 and 07 are now approved”)"
+    }
+  ],
+  "awaiting": "Approved, but the master file has not been imported yet. Upload it with its prompt."
+}

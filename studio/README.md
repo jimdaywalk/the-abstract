@@ -12,8 +12,15 @@ npm install            # once
 npm run studio         # opens http://127.0.0.1:5173
 ```
 
-Also in this app: **PLATES**, the social editor for the Krea artworks
-(`npm run plates`, http://127.0.0.1:5173/social.html). See `social/README.md`.
+Also in this app, at http://127.0.0.1:5173/social.html:
+
+- **STUDIES** (`npm run studies`): the artwork library dashboard for the nine
+  expressive studies: gallery, versions and masters, prompts, captions,
+  artwork and publication status, Instagram post / story / reel previews,
+  PNG and reel MP4 export. See `studies/README.md`. `npm run study` is the
+  same library from the command line.
+- **PLATES** (`npm run plates`): the geometric plate editor (archive). See
+  `social/README.md`.
 
 ## What it does
 

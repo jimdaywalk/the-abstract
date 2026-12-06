@@ -1,0 +1,26 @@
+{
+  "name": "Expressive palette",
+  "about": "For the painterly artwork (social, posters, flyers, motion). Reference values measured from study 07 master m001; paint varies by stroke, so these are anchors, not tokens. The website keeps public/assets/brand/tokens.css.",
+  "colors": {
+    "cadmium": {
+      "label": "Cadmium red",
+      "hex": "#7D2112"
+    },
+    "taxi": {
+      "label": "Taxi yellow",
+      "hex": "#B68405"
+    },
+    "cobalt": {
+      "label": "Cobalt blue",
+      "hex": "#0D3069"
+    },
+    "black": {
+      "label": "Charcoal black",
+      "hex": "#232425"
+    },
+    "paper": {
+      "label": "Warm off-white",
+      "hex": "#C1B6AD"
+    }
+  }
+}

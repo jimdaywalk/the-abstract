@@ -1,4 +1,9 @@
-# social/: THE ABSTRACT. PLATES
+# social/: THE ABSTRACT. PLATES (geometric)
+
+> Since D-039 the main social artwork is the expressive **studies**
+> (`studies/`, `npm run studies`). PLATES stays as the editor for the
+> geometric collections, now in `archive/geometric/`, for structured
+> brand communications.
 
 The social media workspace. Private, separate from the website: nothing
 here is in `public/`, and the editor runs only on your computer.
@@ -11,14 +16,11 @@ npm run plates       # opens http://127.0.0.1:5173/social.html
 
 ```
 social/
-  originals/
-    set-1/         first nine Krea artworks (PNG), untouched (read-only, SHA256SUMS)
-    set-2/         second nine (SVG + PNG), untouched (read-only, SHA256SUMS)
-  artwork/set-2/   palette-exact working copies of the set 2 SVGs (generated)
   campaign.json    titles, review notes and plate designs for both sets (ids 07, 07.2…)
   campaign.md      the editorial idea, approaches, grid order, rules
   review.md        artwork-by-artwork assessment
   approved/        designs you approve in the editor (JSON, committed)
+archive/geometric/ the Krea originals (sets 1 and 2), untouched, and the working SVGs
 exports/social/    PNG exports (git-ignored)
 ```
 
@@ -47,12 +49,11 @@ exports/social/    PNG exports (git-ignored)
 
 - **Never edit, overwrite or re-save the originals.** Crops and scale are
   placements in the design, not changes to the file. `sha256sum -c
-  SHA256SUMS` (inside `originals/`) proves they are intact.
+  SHA256SUMS` (inside each `archive/geometric/krea-set-N/`) proves they are intact.
 - Type, grounds and the wordmark come from the website: Space Grotesk, IBM
   Plex Mono, Noto Sans JP, and the colours in `tokens.css`.
-- New artwork goes into a new `originals/set-N/` folder with its own
-  `SHA256SUMS`, then into `campaign.json` (artworks and designs, ids `NN.N`).
-  The server serves only the folders named in `studio/server/api.js`.
+- New painterly artwork goes into `studies/` (see `studies/README.md`), not here.
 - Vector artwork: never edit the original. Make working copies with
-  `node studio/scripts/snap-svg.mjs social/originals/set-N social/artwork/set-N`,
+  `node studio/scripts/snap-svg.mjs <originals> <working-copies>`,
   which snaps near-token colours to the tokens and reports any it can't.
+  The server serves only the folders named in `studio/server/api.js`.

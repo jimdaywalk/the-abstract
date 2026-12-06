@@ -2,6 +2,7 @@
 import React from 'react';
 import { Composition, Still } from 'remotion';
 import { Motion } from './Motion.jsx';
+import { StudyMotion } from './StudyMotion.jsx';
 import { FORMATS } from '../src/core/formats.js';
 import { loopSeconds } from '../src/core/motion.js';
 
@@ -23,5 +24,8 @@ export const Root = () => (
     <Still id="Still" component={Motion} width={1080} height={1350}
       defaultProps={{ ...defaults, still: true }}
       calculateMetadata={({ props }) => ({ ...size(props.doc), props: { ...props, still: true } })} />
+    <Composition id="StudyMotion" component={StudyMotion} fps={FPS} durationInFrames={300} width={1080} height={1920}
+      defaultProps={{ src: '', mode: 'drift', seconds: 10, aspect: 1.25 }}
+      calculateMetadata={({ props }) => ({ durationInFrames: Math.round((props.seconds || 10) * FPS) })} />
   </>
 );

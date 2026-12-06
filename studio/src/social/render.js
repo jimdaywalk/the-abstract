@@ -260,8 +260,13 @@ export function drawPost(ctx, design, format, { palette, image, scale = 1, brand
   const ah = art.s * (ART.h / ART.w) * (clip[1] - clip[0]);
   if (image && image.complete && image.naturalWidth) {
     ctx.imageSmoothingQuality = 'high';
-    const sy = image.naturalHeight * clip[0], sh = image.naturalHeight * (clip[1] - clip[0]);
-    ctx.drawImage(image, 0, sy, image.naturalWidth, sh, art.x, art.y, art.s, ah);
+    /* any source fits the 4:5 art box by a centred crop (paintings are rarely exactly 4:5) */
+    const iw = image.naturalWidth, ih = image.naturalHeight, want = ART.h / ART.w;
+    let sx = 0, sw = iw, fy = 0, fh = ih;
+    if (ih / iw > want * 1.002) { fh = iw * want; fy = (ih - fh) / 2; }
+    else if (ih / iw < want / 1.002) { sw = ih / want; sx = (iw - sw) / 2; }
+    const sy = fy + fh * clip[0], sh = fh * (clip[1] - clip[0]);
+    ctx.drawImage(image, sx, sy, sw, sh, art.x, art.y, art.s, ah);
   }
   const boxes = [{ id: '__art', x: art.x, y: art.y, w: art.s, h: ah, rot: 0, ax: art.x, ay: art.y }];
   const branding = brandingOverride ?? design.branding !== false;

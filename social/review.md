@@ -6,11 +6,11 @@ the set 2 section unchanged.
 
 ## Set 2 (vector), reviewed 2026-12-06
 
-Nine SVGs with matching PNGs, in `social/originals/set-2/` (untouched,
+Nine SVGs with matching PNGs, in `archive/geometric/krea-set-2/` (untouched,
 read-only, `SHA256SUMS`). The PNGs are exact renders of the SVGs, and the
 SVGs are plain paths (no scripts, links or fonts). Three colours were a few
 steps off the tokens (#E7D3AE, #B9402C, #294968); the working copies in
-`social/artwork/set-2/` snap them to the tokens exactly
+`archive/geometric/krea-set-2-working/` snap them to the tokens exactly
 (`node studio/scripts/snap-svg.mjs`). PLATES draws the working copies.
 
 | # | Theme | Title | Strength | Identity | Status | Approach |
@@ -62,7 +62,7 @@ per plate in the editor.
 ## Set 1 (raster)
 
 Reviewed 2026-12-06 against `docs/brief.md`, `docs/design-system.md` and the
-website. Originals are in `social/originals/set-1/` (untouched; checksums in
+website. Originals are in `archive/geometric/krea-set-1/` (untouched; checksums in
 `SHA256SUMS`). Scores are out of five: **strength** is the image on its own,
 **identity** is how close it sits to THE ABSTRACT.
 

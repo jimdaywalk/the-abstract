@@ -83,6 +83,29 @@ interior, New York, records, art on walls, exclusivity.
 
 ---
 
+## Study captions (expressive artwork)
+
+Format: `Study NN. Title.` then one line from the library, then the
+Japanese beneath. No hashtag walls, no explanation of the references, no
+New York. Captions live in each `studies/NN-*/study.json` and are edited
+in the Studies dashboard. All Japanese titles are **drafts**.
+
+| Study | Title | Japanese (draft) | Caption line |
+|---|---|---|---|
+| 01 | Human Connection | 人と人 | Old friends. New friends. |
+| 02 | An Invitation to Come Together | どうぞ、ご一緒に。 | Somewhere you’ve never been before. |
+| 03 | Musical Rhythm and Improvisation | リズムと即興 | Familiar faces. Unfamiliar sounds. |
+| 04 | Playfulness and Absurdity | 遊びとナンセンス | A little more imagination. A little less convention. |
+| 05 | Individuality Within a Collective | みんなの中の、ひとり | Different people. Same room. (draft JP) |
+| 06 | Familiarity and Discovery | なじみと発見 | Same city. Different world. |
+| 07 | Movement Between Spaces | 空間から空間へ | Come as you are. Leave as someone else. (**proposed line**, below) |
+| 08 | Japanese Negative Space | 間 | (title only) |
+| 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | It’s deep, but not that deep. |
+
+"Everybody is somebody. Nobody has to be anybody." stays banner only.
+
+---
+
 ## Proposed lines (not approved)
 
 Ideas only: they are not used anywhere until the owner approves them.
@@ -91,6 +114,6 @@ Ideas only: they are not used anywhere until the owner approves them.
 |---|---|---|
 | TOKYO, SOMETIMES. | 東京、ときどき。 | Replacement kicker (O-07). Honest about no schedule |
 | A ROOM IN TOKYO. | 東京の、ある部屋で。 | Replacement kicker |
-| Come as you are. Leave as someone else. | そのままで来て、少しちがう自分で帰る。 | Slightly absurd; about the experience, not the people |
+| Come as you are. Leave as someone else. | そのままで来て、少しちがう自分で帰る。 | Slightly absurd; about the experience, not the people. Drafted into study 07's caption; needs approval before publishing |
 | No dress code. Some code. | ドレスコードなし。気分のコードはあり。 | Wordplay; possibly too cute. Test it |
 | Bring a friend. Leave with two. | 友だちと来て、もう一人と帰る。 | The social experiment in six words |

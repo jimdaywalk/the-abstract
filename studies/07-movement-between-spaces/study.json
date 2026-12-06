@@ -1,0 +1,117 @@
+{
+  "number": "07",
+  "slug": "movement-between-spaces",
+  "title": "Movement Between Spaces",
+  "titleJp": "空間から空間へ",
+  "titleJpStatus": "draft",
+  "status": "approved",
+  "development": "",
+  "concept": "A night is a sequence of rooms. A painted staircase climbs out of one space toward another: every step a different colour, arrows pointing up, a building waiting at the top. Moving between spaces is how a gathering changes you.",
+  "symbolism": [
+    {
+      "mark": "Staircase of cobalt, yellow and red strokes",
+      "meaning": "The route from one space to the next; every step a different scene, never the same colour twice"
+    },
+    {
+      "mark": "Pencil arrows pointing up",
+      "meaning": "Direction and invitation, drawn like notes on a plan"
+    },
+    {
+      "mark": "Building outline with a window grid (lower right)",
+      "meaning": "The destination: a room in the city, crossed by red as energy passes through it"
+    },
+    {
+      "mark": "Charcoal head at the foot of the building",
+      "meaning": "A person in transit, half drawn, on the way somewhere"
+    },
+    {
+      "mark": "Black loop (top)",
+      "meaning": "The path of a body moving; also reads as a musical phrase"
+    },
+    {
+      "mark": "Torn paper, cobalt and black panels (top right)",
+      "meaning": "Other rooms and other walls, layered like samples"
+    },
+    {
+      "mark": "Red cross (top left)",
+      "meaning": "A crossing, a junction. Can read as a religious or medical cross: watch it"
+    },
+    {
+      "mark": "Annotations, crossed symbols and the © mark",
+      "meaning": "Spontaneous notation. The © and crossed-out marks are signature devices of a famous painter; see the review"
+    }
+  ],
+  "master": "masters/ta-07-movement-between-spaces-master-v001.png",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-07-movement-between-spaces-master-v001.png",
+      "from": 1,
+      "date": "2026-12-06",
+      "sha256": "4c82a428b74f1e22ab4b86eb25f447b71a967371ccff903cf7ca160d264b8516",
+      "note": "Owner approved study 07 in the same message; this is the only 07 artwork supplied"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-07-movement-between-spaces-v001.png",
+      "date": "2026-12-06",
+      "source": "Krea",
+      "sourceName": "krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png",
+      "sha256": "4c82a428b74f1e22ab4b86eb25f447b71a967371ccff903cf7ca160d264b8516",
+      "prompt": null,
+      "note": "Uploaded by the owner 2026-12-06. Study number inferred from the content (staircase, upward arrows, building); please confirm"
+    }
+  ],
+  "references": [],
+  "prompts": [],
+  "captions": {
+    "en": "Study 07. Movement between spaces.\nCome as you are. Leave as someone else.",
+    "jp": "習作 07「空間から空間へ」\nそのままで来て、少しちがう自分で帰る。",
+    "jpChecked": false,
+    "note": "“Come as you are. Leave as someone else.” is a proposed line (copy library), not yet approved. Japanese is a draft"
+  },
+  "publication": {
+    "post": {
+      "status": "draft"
+    },
+    "story": {
+      "status": "draft"
+    },
+    "reel": {
+      "status": "draft"
+    }
+  },
+  "social": {
+    "fit": "cover",
+    "bg": "paper",
+    "branding": false,
+    "wordmark": "bl",
+    "wordmarkColor": "charcoal"
+  },
+  "derivatives": [],
+  "revisions": [
+    {
+      "date": "2026-12-06T09:50:00.000Z",
+      "by": "Claude",
+      "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T09:50:00.000Z",
+      "by": "owner",
+      "what": "Artwork status set to Approved (owner message, 2026-12-06: “Studies 03 and 07 are now approved”)"
+    },
+    {
+      "date": "2026-12-06T09:52:15.986Z",
+      "by": "Claude",
+      "what": "Imported variation v001 from Krea: Uploaded by the owner 2026-12-06. Study number inferred from the content (staircase, upward arrows, building); please confirm"
+    },
+    {
+      "date": "2026-12-06T09:52:15.991Z",
+      "by": "Claude",
+      "what": "Master m001 made from variation v001: Owner approved study 07 in the same message; this is the only 07 artwork supplied"
+    }
+  ],
+  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 07 --file prompt.txt"
+}

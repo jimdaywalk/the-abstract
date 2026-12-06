@@ -6,9 +6,11 @@
   "type": "module",
   "scripts": {
     "studio": "vite --host 127.0.0.1 --port 5173 --open",
-    "plates": "vite --host 127.0.0.1 --port 5173 --open /social.html",
+    "plates": "vite --host 127.0.0.1 --port 5173 --open /social.html#plates",
     "dev": "vite --host 127.0.0.1 --port 5173",
-    "import-brand": "node scripts/import-brand.mjs"
+    "import-brand": "node scripts/import-brand.mjs",
+    "studies": "vite --host 127.0.0.1 --port 5173 --open /social.html",
+    "study": "node scripts/study.mjs"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.0",

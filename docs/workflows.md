@@ -125,10 +125,30 @@ cd studio && npm install && npm run studio
 New brand compositions in `brand/compositions.js` reach the studio with
 `npm run import-brand` (inside `studio/`).
 
-## 7c. Social posts (PLATES)
+## 7c. Expressive artwork: studies (main social workflow)
 
-`cd studio && npm run plates`. The nine artworks as Instagram plates: see
-`social/README.md` and `social/campaign.md`.
+`cd studio && npm run studies`. See `studies/README.md`.
+
+When the owner uploads an artwork and names its study:
+
+1. Import it: `npm run study -- import NN <file> --source Krea --note "…"`
+   (add `--prompt-file` if the prompt came with it). The original is copied
+   read-only as the next version; nothing is overwritten.
+2. Record the concept and symbolism in `study.json` if the image changes them.
+3. Leave statuses alone. Make a master or change a status only when the
+   owner says so (`npm run study -- master NN <v>`, `status NN approved`).
+4. Prepare derivatives in the dashboard: captions, post / story / reel
+   previews, then export PNGs and the reel MP4 when the owner asks.
+5. Log anything the owner decides in `docs/decisions.md`.
+
+Publishing: a post moves Draft → Under Review → Approved → Ready to
+Publish → Published, separately from the artwork's approval. Run §8 first.
+
+## 7d. Geometric plates (PLATES, archive)
+
+`cd studio && npm run plates`. The geometric Krea artworks as Instagram
+plates, for structured communications: see `social/README.md`,
+`social/campaign.md` and `archive/geometric/`.
 
 1. **Grid:** check the order in the 3:4 profile crop; drag to reorder.
 2. **Edit:** adjust copy, type, placement, ground, branding, in 4:5 and 9:16.

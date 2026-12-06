@@ -41,15 +41,23 @@ social posts, flyers and video, and the record of decisions.
   collective or members' club. Don't publicly commit to a schedule (no "quarterly").
 - No New York, records or art-on-walls references in public copy.
 
-**Visual**
-- Preserve the existing art direction, palette, typography and geometric
-  artwork. The Juice AI site is the baseline.
-- 1980s downtown underground art energy, made today: flat colour, hard edges,
-  overlapping planes, negative space. **Never fake age**: no grain, sepia,
-  distressing, filters or retro nostalgia. Nothing from the brief's avoid list (§06).
-- Colours only from tokens (`public/assets/brand/tokens.css`). No new hues;
-  no raw hex in site CSS or SVG (use `.fill-*` classes).
-- Compositions: 4 to 6 meaningful elements, each with a stated idea.
+**Visual: two languages (D-039, brief Amendment 1, design-system §0)**
+- **Structured** (website, type, navigation, geometric symbols, event
+  information): preserve the existing art direction, palette, typography and
+  geometric artwork; the Juice AI site is the baseline. Flat colour, hard
+  edges, overlapping planes, negative space. Colours only from tokens
+  (`public/assets/brand/tokens.css`); no raw hex in site CSS or SVG (use
+  `.fill-*` classes). Compositions: 4 to 6 meaningful elements, each with an idea.
+- **Expressive** (paintings, social, flyers, posters, experimental video):
+  impasto, oil stick, charcoal, exposed canvas, torn paper, handwritten
+  marks; cadmium red, taxi yellow, cobalt blue, charcoal black, warm
+  off-white (`studies/palette.json`). Lives in `studies/`. Type and wordmark
+  on it stay structured.
+- Both: **never fake age** (no sepia, filters, fake grain, stains) and
+  **never imitate a named artist's signature devices** (design-system §6).
+- **Artwork library rules:** never overwrite an original or a master; new
+  files take the next version number. Never change an artwork or
+  publication status without the owner's instruction (`studies/README.md`).
 
 **Website**
 - Mobile-first, iPhone Safari first.
@@ -104,9 +112,11 @@ tools/render.js         renders templates to PNG / MP4 / SVG (Playwright, ffmpeg
 studio/                 private creative studio (React + SVG + Remotion), local only,
                         never deployed. See studio/README.md
   library/              approved compositions saved as JSON templates
-social/                 social workspace: PLATES (npm run plates in studio/)
-  originals/set-N/      Krea artworks by set, NEVER modified (SHA256SUMS)
-  artwork/              generated palette-exact working copies (SVG)
+studies/                artwork library: nine expressive studies, one folder each
+  NN-slug/              study.json, references/, variations/, masters/, social/, motion/
+  palette.json          the expressive palette
+archive/geometric/      geometric social collections (Krea sets 1-2, kit), NEVER modified
+social/                 PLATES: geometric plate designs (npm run plates in studio/)
   campaign.json/.md     plate designs, editorial approach, grid order
   approved/             approved plate designs (JSON)
 docs/                   brief, design system, copy, decisions, opportunities, workflows
@@ -125,6 +135,8 @@ node tools/render.js set                         # full announcement set for eve
 node tools/render.js announce --format story --comp stoop
 node tools/render.js loop --format story --line event
 cd studio && npm install && npm run studio       # the creative studio, 127.0.0.1:5173
-cd studio && npm run plates                      # social plates editor (Instagram grid, PNG export)
+cd studio && npm run studies                     # artwork library dashboard (studies, previews, exports)
+cd studio && npm run study -- import 07 file.png # add a new version to a study (see studies/README.md)
+cd studio && npm run plates                      # geometric plates editor (Instagram grid, PNG export)
 ```
 See `docs/workflows.md` for everything else.

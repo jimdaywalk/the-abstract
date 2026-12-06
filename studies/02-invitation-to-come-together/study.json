@@ -1,0 +1,60 @@
+{
+  "number": "02",
+  "slug": "invitation-to-come-together",
+  "title": "An Invitation to Come Together",
+  "titleJp": "どうぞ、ご一緒に。",
+  "titleJpStatus": "draft",
+  "status": "draft",
+  "development": "In development",
+  "concept": "An open door rather than a velvet rope. The painting should feel like being waved in: a threshold, a path and room for one more.",
+  "symbolism": [],
+  "master": null,
+  "masters": [],
+  "versions": [],
+  "references": [],
+  "prompts": [
+    {
+      "id": "p1",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "an open doorway painted in cobalt blue with a yellow staircase leading into it, hand-drawn arrows pointing inward, a lot of bare canvas around the door, raw expressive painting on exposed warm off-white canvas, acrylic impasto and oil stick, charcoal drawing, a little torn paper collage, quick hand-drawn arrows and marks, spontaneous gestures, early 1980s downtown painting energy made today, freshly made, large areas of untouched canvas, asymmetric composition with Japanese restraint and negative space, palette limited to cadmium red, taxi yellow, cobalt blue, charcoal black and warm off-white, 4:5 portrait",
+      "negative": "copyright symbol, crown, skull, crossed-out words, legible text, letters, words, numbers, signature, named artists, Basquiat, Haring, graffiti tags, spray paint, drips, aged or stained paper, sepia, vintage filter, film grain, frame, gallery wall, photo of a room, 3D render, gradients, neon, Japanese flag, red sun, realistic people",
+      "forVersion": null,
+      "note": "Proposed by Claude for the next generation; not used yet. Avoids the signature devices noted in the 07 review.",
+      "by": "Claude"
+    }
+  ],
+  "captions": {
+    "en": "Study 02. An invitation.\nSomewhere you’ve never been before.",
+    "jp": "習作 02「どうぞ、ご一緒に。」\nまだ誰も知らない、どこかの夜へ。",
+    "jpChecked": false,
+    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+  },
+  "publication": {
+    "post": {
+      "status": "draft"
+    },
+    "story": {
+      "status": "draft"
+    },
+    "reel": {
+      "status": "draft"
+    }
+  },
+  "social": {
+    "fit": "cover",
+    "bg": "paper",
+    "branding": false,
+    "wordmark": "bl",
+    "wordmarkColor": "charcoal"
+  },
+  "derivatives": [],
+  "revisions": [
+    {
+      "date": "2026-12-06T09:50:00.000Z",
+      "by": "Claude",
+      "what": "Study created from the owner’s creative direction of 2026-12-06"
+    }
+  ]
+}

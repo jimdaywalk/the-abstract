@@ -9,6 +9,41 @@
 
 ---
 
+## Amendment 1 (2026-12-06): new artistic direction, two visual languages
+
+Recorded from the owner's message of 2026-12-06 (D-039). Where this
+amendment and the sections below disagree, the amendment wins.
+
+**Direction.** Social content moves away from purely geometric, minimalist
+vector artwork. The new primary artistic direction is raw early-1980s
+downtown neo-expressionism, underground artist collectives, jazz
+improvisation and hip-hop sampling, balanced with contemporary Japanese
+spatial awareness. The artwork uses expressive acrylic impasto, oil stick,
+charcoal, exposed canvas, torn-paper collage, handwritten annotations and
+spontaneous symbolic gestures. Its core palette is cadmium red, taxi
+yellow, cobalt blue, charcoal black and warm off-white.
+
+**Two complementary visual languages.**
+
+1. **Structured graphic identity:** website, typography, navigation,
+   geometric symbols and practical event information. Everything below
+   (§06 to §09, §13 to §17) applies to it unchanged, including the token
+   palette in §07. The existing geometric artwork stays available for it.
+2. **Expressive artistic identity:** paintings, social media campaigns,
+   flyers, posters and experimental videos. Guidance in
+   `docs/design-system.md` §6.
+
+**Website.** Not redesigned. No public website change without the owner's approval.
+
+**What still holds for the expressive identity** (Claude's reading, D-045 pending):
+§05 "do not directly imitate individual artists, reproduce their
+recognisable work or use their names", no New York in public copy, no
+artificial ageing (sepia, filters, fake grain, stains: the paint and
+paper should look freshly made), no Japanese flag shortcuts, no generic
+nightclub imagery, and the governance questions in §20.
+
+---
+
 ## 01. Identity
 
 * Brand name: THE ABSTRACT

@@ -4,6 +4,28 @@ Extracted from the imported Juice AI website (audit: 2026-12-06).
 The live site is the visual baseline. Values below are what the site
 actually uses; tokens live in `public/assets/brand/tokens.css`.
 
+## 0. Two visual languages (D-039)
+
+| | Structured graphic identity | Expressive artistic identity |
+|---|---|---|
+| For | Website, typography, navigation, interface, geometric symbols, event information, structured brand communications | Paintings, social campaigns, flyers, posters, experimental video |
+| Look | Flat colour, hard edges, overlapping planes, negative space (§1 to §5 below) | Acrylic impasto, oil stick, charcoal, exposed canvas, torn-paper collage, handwritten marks (§6) |
+| Palette | Tokens in `tokens.css` (charcoal, ivory, vermilion, indigo, ochre) | Cadmium red, taxi yellow, cobalt blue, charcoal black, warm off-white (`studies/palette.json`) |
+| Source | `brand/`, `templates/`, the studio, `archive/geometric/` | `studies/` (the artwork library) |
+
+They meet in one place: **type and the wordmark are always structured.**
+Space Grotesk, IBM Plex Mono, Noto Sans JP and the token colours sit on the
+paintings; painted lettering never stands in for the wordmark or event facts.
+
+**Why the change.** The geometric work is consistent and right for an
+interface, but on Instagram it read as polite and designed: clean vectors
+look like a brand system, not like a collective that makes things. The
+brand is about people improvising together; the paintings show hands,
+decisions and accidents, and give the feed the energy of the gatherings.
+The structure stays where it serves people (finding the date, reading the
+lineup, navigating), and the expression goes where people come to feel
+something.
+
 ---
 
 ## 1. Colour
@@ -130,7 +152,7 @@ Three families, loaded from Google Fonts (only the weights in use).
 
 ## 3. Artwork
 
-### Language
+### Language (structured identity)
 
 Flat colour, hard edges, overlapping planes, four to six meaningful elements,
 asymmetry, negative space. No outlines except the one hairline circle in the
@@ -218,3 +240,67 @@ link preview (1200 × 630), profile icon.
 
 **Open questions:** the hero's timed entrance on load and the lineup hover shift
 are motion that is not driven by scrolling (D-016, D-017).
+
+---
+
+## 6. Expressive artwork (studies)
+
+The painterly language for social, posters, flyers and motion. The nine
+studies and their files live in `studies/` (see `studies/README.md`).
+
+### Materials and marks
+
+Acrylic impasto, oil stick, charcoal, exposed warm canvas, torn-paper
+collage, handwritten annotations, arrows, quick symbolic gestures. Large
+areas of bare canvas: the Japanese spatial awareness is in what is left
+empty, not in Japanese motifs.
+
+### Palette (expressive)
+
+Named by the owner; reference values measured from study 07 master m001.
+Paint varies stroke by stroke, so treat these as anchors for grounds and
+type, not as tokens. They are never used on the website.
+
+| Name | Reference | Key in `studies/palette.json` |
+|---|---|---|
+| Cadmium red | `#7D2112` | `cadmium` |
+| Taxi yellow | `#B68405` | `taxi` |
+| Cobalt blue | `#0D3069` | `cobalt` |
+| Charcoal black | `#232425` | `black` |
+| Warm off-white | `#C1B6AD` | `paper` |
+
+### Keep it ours, not someone else's
+
+The expressive language comes from a period that a few famous painters
+define. Imitating their signature devices is the fastest way to look like a
+copy (brief §05, X-010). In prompts and selection, avoid:
+
+- the © mark, crowns, skulls and heads with crossed-out eyes;
+- crossed-out words and invented capital-letter words used as decoration;
+- recognisable compositions or motifs of a named artist;
+- spray-paint tags, drips and other graffiti clichés;
+- stains, yellowing, sepia or grain that make new work look old.
+
+Prefer what is ours: staircases, open doors, rooms, full stops, rhythm
+marks, arrows, pairs, gatherings of different marks, and space.
+
+### Type on paintings
+
+- Use the structured type and token colours. Put type where the paint is
+  quiet: bare canvas, a plate margin (Inset) or a story band (Plate in story).
+- Wordmark: the header lockup, small, one per piece, often none.
+- Captions carry the words; most posts need no type on the image.
+
+### Formats and derivatives
+
+Post 4:5 (1080 × 1350), Story 9:16 (1080 × 1920), Reel 9:16 with a 3:4
+grid crop (1080 × 1440 centre), reel MP4 (Drift or Climb, 8 to 15 s,
+seamless loop, silent: add licensed music in Instagram). Exports are
+versioned files in each study's `social/` and `motion/`.
+
+### Motion
+
+Videos for the expressive identity move the camera, not the paint: a slow
+drift or a climb across the canvas that returns to its start (seamless).
+No added grain, VHS or archival filters (brief §19).
+

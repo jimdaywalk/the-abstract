@@ -1,5 +1,8 @@
 # PLATES 図版: the editorial campaign
 
+> **Archive (D-040).** The geometric campaign, kept for structured
+> communications. The main social direction is now the studies (`studies/`).
+
 **Idea.** THE ABSTRACT's Instagram as an independent arts publication, not
 an events account. Each artwork is published as a numbered **plate**, like
 a page in an art book. A small folio (`PL. 07`) is the only thing the plates

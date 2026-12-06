@@ -1,0 +1,60 @@
+{
+  "number": "01",
+  "slug": "human-connection",
+  "title": "Human Connection",
+  "titleJp": "人と人",
+  "titleJpStatus": "draft",
+  "status": "draft",
+  "development": "In development",
+  "concept": "Two people becoming a pair: the moment a conversation starts. Connection shown as marks that reach across bare canvas and meet in the middle.",
+  "symbolism": [],
+  "master": null,
+  "masters": [],
+  "versions": [],
+  "references": [],
+  "prompts": [
+    {
+      "id": "p1",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "two loose charcoal figures sketched far apart on bare canvas, one red oil-stick stroke reaching between them and almost touching, a small yellow patch where they would meet, raw expressive painting on exposed warm off-white canvas, acrylic impasto and oil stick, charcoal drawing, a little torn paper collage, quick hand-drawn arrows and marks, spontaneous gestures, early 1980s downtown painting energy made today, freshly made, large areas of untouched canvas, asymmetric composition with Japanese restraint and negative space, palette limited to cadmium red, taxi yellow, cobalt blue, charcoal black and warm off-white, 4:5 portrait",
+      "negative": "copyright symbol, crown, skull, crossed-out words, legible text, letters, words, numbers, signature, named artists, Basquiat, Haring, graffiti tags, spray paint, drips, aged or stained paper, sepia, vintage filter, film grain, frame, gallery wall, photo of a room, 3D render, gradients, neon, Japanese flag, red sun, realistic people",
+      "forVersion": null,
+      "note": "Proposed by Claude for the next generation; not used yet. Avoids the signature devices noted in the 07 review.",
+      "by": "Claude"
+    }
+  ],
+  "captions": {
+    "en": "Study 01. Human connection.\nOld friends. New friends.",
+    "jp": "習作 01「人と人」\n昔からの仲間も、はじめましても。",
+    "jpChecked": false,
+    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+  },
+  "publication": {
+    "post": {
+      "status": "draft"
+    },
+    "story": {
+      "status": "draft"
+    },
+    "reel": {
+      "status": "draft"
+    }
+  },
+  "social": {
+    "fit": "cover",
+    "bg": "paper",
+    "branding": false,
+    "wordmark": "bl",
+    "wordmarkColor": "charcoal"
+  },
+  "derivatives": [],
+  "revisions": [
+    {
+      "date": "2026-12-06T09:50:00.000Z",
+      "by": "Claude",
+      "what": "Study created from the owner’s creative direction of 2026-12-06"
+    }
+  ]
+}

@@ -2,3 +2,6 @@
 node_modules/
 .wrangler/
 exports/
+
+# reel videos: large; kept locally, recorded in study.json (D-047)
+studies/*/motion/*.mp4
