@@ -39,16 +39,21 @@ dot), **stacked** (hero) and **line** (footer). Never two on one plate.
 ## Grid and publishing order
 
 Instagram shows the newest post top-left and crops 4:5 posts to 3:4 in the
-profile grid (check the grid view's 3:4 mode). The default grid:
+profile grid (check the grid view's 3:4 mode). The default grid is set 2:
 
 ```
-07 Halfway        09 Small Attractions   08 Room to Breathe
-05 Odd Ones In    01 Between             03 Off-Beat
-04 Any Minute Now 06 Somewhere           02 Come Up
+07 Missing Step   09 Small Attractions   08 Room to Breathe
+05 Same Room      01 Common Ground       03 Crosstalk
+04 Holding Up     06 Near Match          02 Come In
 ```
 
-Publish from the bottom-right (02, or 06 if 02 is held) to the top-left, so
-**Halfway** lands last and crowns the profile. The rhythm alternates light
+Each plate can switch to its set 1 version (Set 1 / Set 2 in the editor bar,
+or the whole grid at once in the grid view). Set 1's grid, for reference:
+07 Halfway, 09 Small Attractions, 08 Room to Breathe, 05 Odd Ones In,
+01 Between, 03 Off-Beat, 04 Any Minute Now, 06 Somewhere, 02 Come Up.
+
+Publish from the bottom-right to the top-left, so
+**07** lands last and crowns the profile. The rhythm alternates light
 and dark, pure and set, loud and quiet. Rearrange it in the grid view.
 
 ## Captions
@@ -83,3 +88,6 @@ image does the rest. Example: `Plate 07. Halfway.` / `図版 07「途中」`, th
 | 01 | Old friends. New friends. | 昔からの仲間も、はじめましても。 | live |
 | 06 | Somewhere you’ve never been before. | まだ誰も知らない、どこかの夜へ。 | live |
 | titles | Halfway, Small Attractions… | 途中、ささやかな引力… | **draft** |
+| 04 set 2 | A little more imagination. A little less convention. | もう少し想像を。もう少し、型破りに。 | **draft JP** |
+| 02 set 2 | Somewhere you’ve never been before. (moved from 06) | まだ誰も知らない、どこかの夜へ。 | live |
+| set 2 titles | Missing Step, Common Ground, Crosstalk, Holding Up, Same Room, Near Match, Come In | 一段とばし、共通点、掛け合い、ささえてる。、同じ部屋、ほぼ同じ、どうぞ、中へ。 | **draft** |

@@ -13,7 +13,7 @@
      GET  /api/social           campaign.json + approved designs
      POST /api/social/approve   save an approved design -> social/approved/
      POST /api/social/export    write an exported PNG -> exports/social/
-     GET  /social-art/:file     the untouched originals (read only)
+     GET  /social-art/<folder>/<file>  artwork (originals/set-1, originals/set-2, artwork/set-2; read only)
    ================================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -137,11 +137,12 @@ export default function studioApi() {
             fs.writeFileSync(path.join(SOCIAL_OUT, file), Buffer.from(m[1], 'base64'));
             return json(res, 200, { file, path: 'exports/social/' + file });
           }
-          const art = url.pathname.match(/^\/social-art\/([\w.-]+\.png)$/);
+          /* artwork: only these folders, only PNG and SVG, never written */
+          const art = url.pathname.match(/^\/social-art\/(originals\/set-[12]|artwork\/set-2)\/([\w.-]+\.(png|svg))$/);
           if (art) {
-            const p = path.join(SOCIAL, 'originals', art[1]);
+            const p = path.join(SOCIAL, art[1], art[2]);
             if (!fs.existsSync(p)) { res.statusCode = 404; return res.end('not found'); }
-            res.setHeader('Content-Type', 'image/png');
+            res.setHeader('Content-Type', art[3] === 'svg' ? 'image/svg+xml' : 'image/png');
             return fs.createReadStream(p).pipe(res);
           }
           if (url.pathname === '/api/library' && req.method === 'POST') {

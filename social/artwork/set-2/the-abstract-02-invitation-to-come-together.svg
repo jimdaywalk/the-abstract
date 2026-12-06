@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<title>THE ABSTRACT. 02 invitation to come together</title>
+<rect id="background" width="1080" height="1350" fill="#294768"/>
+
+<g id="open-enclosure"><path fill="#E5D0A8" d="M292 1010 L292 602 Q292 338 514 244 Q748 145 899 339 Q987 452 967 655 L954 773 L843 760 L860 652 Q876 502 798 406 Q701 287 548 355 Q402 421 402 608 L402 882 L564 882 L564 1010 Z"/></g>
+<g id="approaching-vermilion"><path fill="#B83F2D" d="M0 839 Q84 780 166 806 L198 836 L166 867 Q188 914 131 940 Q72 965 0 930 Z"/></g>
+<g id="approaching-ochre"><path fill="#CBA34C" d="M634 159 L758 183 L728 228 L604 206 Z"/></g>
+<g id="approaching-charcoal"><path fill="#151515" d="M760 1060 L835 1000 L885 1050 L824 1118 Z"/></g>
+<g id="approaching-step"><path fill="#E5D0A8" d="M0 1090 H186 V1148 H115 V1208 H48 V1270 H0 Z"/></g>
+
+</svg>

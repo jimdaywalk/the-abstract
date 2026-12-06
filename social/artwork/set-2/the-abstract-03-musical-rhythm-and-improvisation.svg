@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<title>THE ABSTRACT. 03 musical rhythm and improvisation</title>
+<rect id="background" width="1080" height="1350" fill="#151515"/>
+
+<g id="broken-indigo-arcs" fill="none" stroke="#294768" stroke-width="46" stroke-linecap="butt">
+<path d="M-78 318 Q164 270 357 379 Q544 485 596 689"/>
+<path d="M-62 470 Q132 422 300 516 Q470 611 521 810"/>
+<path d="M-42 625 Q116 583 244 659 Q372 735 415 921"/>
+<path d="M-18 779 Q88 752 181 808 Q269 861 297 1029"/>
+</g>
+<g id="offbeat-bars" fill="#B83F2D">
+<path d="M178 328 L259 305 L353 642 L272 665 Z"/>
+<path d="M378 704 L715 619 L740 700 L404 785 Z"/>
+<path d="M184 1017 L450 1092 L427 1173 L161 1098 Z"/>
+</g>
+<g id="mustard-interruption"><path fill="#CBA34C" d="M711 260 L842 303 L805 412 L674 370 Z"/></g>
+<g id="cream-fragment"><path fill="#E5D0A8" d="M1030 888 L1080 868 L1080 1010 L1004 1035 Z"/></g>
+
+</svg>

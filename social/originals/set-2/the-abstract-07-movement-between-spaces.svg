@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<title>THE ABSTRACT — 07 movement between spaces</title>
+<rect id="background" width="1080" height="1350" fill="#E7D3AE"/>
+
+<g id="indigo-world"><path fill="#294968" d="M0 676 H1080 V1350 H0 Z"/></g>
+<g id="lower-charcoal-anchor"><circle cx="112" cy="1190" r="78" fill="#151515"/></g>
+<g id="vermilion-staircase"><path fill="#B9402C" d="M90 1350 V1210 H220 V1080 H350 V950 H480 V820 H610 V690 H740 V560 H880 V690 H1010 V835 H878 V965 H748 V1095 H618 V1225 H488 V1350 Z"/></g>
+<g id="missing-tread"><path fill="#E7D3AE" d="M480 820 H610 V950 H480 Z"/></g>
+<g id="mustard-crossing"><circle cx="592" cy="707" r="84" fill="#CBA34C"/></g>
+
+</svg>

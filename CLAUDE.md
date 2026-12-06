@@ -105,7 +105,8 @@ studio/                 private creative studio (React + SVG + Remotion), local 
                         never deployed. See studio/README.md
   library/              approved compositions saved as JSON templates
 social/                 social workspace: PLATES (npm run plates in studio/)
-  originals/            Krea artworks, NEVER modified (SHA256SUMS)
+  originals/set-N/      Krea artworks by set, NEVER modified (SHA256SUMS)
+  artwork/              generated palette-exact working copies (SVG)
   campaign.json/.md     plate designs, editorial approach, grid order
   approved/             approved plate designs (JSON)
 docs/                   brief, design system, copy, decisions, opportunities, workflows

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<title>THE ABSTRACT — 01 human connection</title>
+<rect id="background" width="1080" height="1350" fill="#E7D3AE"/>
+
+<g id="vermilion-near-form"><path fill="#B9402C" d="M0 520 Q120 470 252 505 Q365 534 470 470 L574 525 L510 625 L568 694 L492 770 L555 849 Q515 934 442 1010 Q315 1127 165 1094 Q65 1072 0 1128 Z"/></g>
+<g id="indigo-near-form"><path fill="#294968" d="M1080 438 Q962 474 887 526 Q808 579 736 583 L686 642 L746 700 L672 758 L724 814 Q819 872 843 980 Q866 1084 995 1080 Q1043 1079 1080 1118 Z"/></g>
+<g id="shared-interval"><path fill="#E7D3AE" d="M575 591 L637 629 L605 682 L672 729 L610 777 L681 836 L619 880 L553 829 L603 778 L542 731 L596 683 L541 634 Z"/></g>
+<g id="small-echo"><circle cx="576" cy="455" r="28" fill="#CBA34C"/></g>
+<g id="charcoal-pause"><rect x="584" y="913" width="48" height="14" rx="7" fill="#151515" transform="rotate(-8 608 920)"/></g>
+
+</svg>

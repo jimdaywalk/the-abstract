@@ -54,7 +54,8 @@ Statuses: **Approved** · **Pending** (needs owner) · **Rejected** (do not re-s
 | D-032 | 2026-12-06 | The brief's avoid list includes an “AI-generated look”, and the Krea images are AI-generated. Also: does the Krea plan used allow commercial use? | Publish the flat, graphic five (07, 08, 09, 05, 03), which don't show it. Use 01, 04 and 06 sparingly. Confirm the licence before posting |
 | D-033 | 2026-12-06 | The Krea artworks drift from the palette (lighter ivory, violet blues, orange ochre) | Fine for this campaign: type, grounds and wordmark use the tokens exactly. For a long-running series, regenerate with hex values in the prompt or redraw the preferred five as vectors |
 | D-036 | 2026-12-06 | 02 Invitation shows a red disc on white (flag) | Hold. If used, only the cropped steps, without text (as set up in PLATES) |
-| D-037 | 2026-12-06 | New Japanese in PLATES: plate titles, 「（この余白は、わざとです。）」, 「そろそろ。」, 「上がって、どうぞ。」 | Native-speaker review before posting (as D-027) |
+| D-037 | 2026-12-06 | New Japanese in PLATES: plate titles, 「（この余白は、わざとです。）」, 「そろそろ。」, 「上がって、どうぞ。」, and the set 2 titles and 04 line | Native-speaker review before posting (as D-027) |
+| D-038 | 2026-12-06 | Krea set 2 (vector, nine SVGs) becomes the default PLATES grid; set 1 stays available per plate. Working copies snap three near-token colours to the tokens exactly; originals untouched | Set 2 fixes the flag, brick road, 3D and palette drift (D-033, D-036); set 1 has more drama on 07 and 03. See `social/review.md`. Recommendation: set 2 as the grid, set 1 07 and 03 as alternates |
 
 ## Rejected (do not suggest again)
 

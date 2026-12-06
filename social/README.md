@@ -11,8 +11,11 @@ npm run plates       # opens http://127.0.0.1:5173/social.html
 
 ```
 social/
-  originals/       the nine Krea artworks, untouched (read-only, SHA256SUMS)
-  campaign.json    titles, review notes and the nine default plate designs
+  originals/
+    set-1/         first nine Krea artworks (PNG), untouched (read-only, SHA256SUMS)
+    set-2/         second nine (SVG + PNG), untouched (read-only, SHA256SUMS)
+  artwork/set-2/   palette-exact working copies of the set 2 SVGs (generated)
+  campaign.json    titles, review notes and plate designs for both sets (ids 07, 07.2…)
   campaign.md      the editorial idea, approaches, grid order, rules
   review.md        artwork-by-artwork assessment
   approved/        designs you approve in the editor (JSON, committed)
@@ -21,7 +24,8 @@ exports/social/    PNG exports (git-ignored)
 
 ## The editor
 
-- **Grid:** the nine plates as an Instagram profile. Drag to reorder. Switch
+- **Grid:** the nine plates as an Instagram profile. Drag to reorder.
+  Set 1 / Set 2 switches the whole grid; the editor bar switches one plate. Switch
   between the real 3:4 profile crop and full 4:5, and preview everything
   with branding off.
 - **Edit:** drag type, the wordmark or the artwork. The inspector sets
@@ -46,5 +50,9 @@ exports/social/    PNG exports (git-ignored)
   SHA256SUMS` (inside `originals/`) proves they are intact.
 - Type, grounds and the wordmark come from the website: Space Grotesk, IBM
   Plex Mono, Noto Sans JP, and the colours in `tokens.css`.
-- New artwork goes into `originals/` with a new number. Add it to
-  `campaign.json` (artworks and designs) and update `SHA256SUMS`.
+- New artwork goes into a new `originals/set-N/` folder with its own
+  `SHA256SUMS`, then into `campaign.json` (artworks and designs, ids `NN.N`).
+  The server serves only the folders named in `studio/server/api.js`.
+- Vector artwork: never edit the original. Make working copies with
+  `node studio/scripts/snap-svg.mjs social/originals/set-N social/artwork/set-N`,
+  which snaps near-token colours to the tokens and reports any it can't.

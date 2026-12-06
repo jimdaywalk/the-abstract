@@ -8,19 +8,19 @@
     "editorial": "Editorial statement"
   },
   "order": [
-    "07",
-    "09",
-    "08",
-    "05",
-    "01",
-    "03",
-    "04",
-    "06",
-    "02"
+    "07.2",
+    "09.2",
+    "08.2",
+    "05.2",
+    "01.2",
+    "03.2",
+    "04.2",
+    "06.2",
+    "02.2"
   ],
   "artworks": {
     "01": {
-      "file": "the-abstract-01-human-connection.png",
+      "file": "originals/set-1/the-abstract-01-human-connection.png",
       "theme": "Human connection",
       "title": "Between",
       "titleJp": "あいだ",
@@ -33,10 +33,11 @@
         "Faces push the brand toward personalities (brief §01)",
         "Generic AI illustration look",
         "Ivory ground is lighter than the token ivory"
-      ]
+      ],
+      "set": 1
     },
     "02": {
-      "file": "the-abstract-02-invitation.png",
+      "file": "originals/set-1/the-abstract-02-invitation.png",
       "theme": "Invitation",
       "title": "Come Up",
       "titleJp": "上がって、どうぞ。",
@@ -49,10 +50,11 @@
         "Flag imagery and Japan cliché (brief §06)",
         "Solemn, monumental tone",
         "Modelled 3D shading instead of flat colour"
-      ]
+      ],
+      "set": 1
     },
     "03": {
-      "file": "the-abstract-03-rhythm.png",
+      "file": "originals/set-1/the-abstract-03-rhythm.png",
       "theme": "Rhythm",
       "title": "Off-Beat",
       "titleJp": "裏拍",
@@ -65,10 +67,11 @@
         "Concentric arcs can read as record grooves (brief avoids records)",
         "Violet ground is outside the palette",
         "Echo of Suprematism: keep the type contemporary"
-      ]
+      ],
+      "set": 1
     },
     "04": {
-      "file": "the-abstract-04-playfulness.png",
+      "file": "originals/set-1/the-abstract-04-playfulness.png",
       "theme": "Playfulness",
       "title": "Any Minute Now",
       "titleJp": "そろそろ。",
@@ -80,10 +83,11 @@
       "risks": [
         "Modelled 3D and perspective rather than flat planes",
         "A widely seen AI aesthetic (stairs, arch, sphere)"
-      ]
+      ],
+      "set": 1
     },
     "05": {
-      "file": "the-abstract-05-individuality.png",
+      "file": "originals/set-1/the-abstract-05-individuality.png",
       "theme": "Individuality",
       "title": "Odd Ones In",
       "titleJp": "みんな、ちがう形。",
@@ -94,10 +98,11 @@
       "bestUse": "The statement post. The dark space in the middle is a room, so the words go inside it.",
       "risks": [
         "Soft, rounded edges where the brand prefers hard ones"
-      ]
+      ],
+      "set": 1
     },
     "06": {
-      "file": "the-abstract-06-discovery.png",
+      "file": "originals/set-1/the-abstract-06-discovery.png",
       "theme": "Discovery",
       "title": "Somewhere",
       "titleJp": "どこか",
@@ -110,10 +115,11 @@
         "Wizard of Oz echo",
         "Door-of-light cliché",
         "Illustrative rather than abstract"
-      ]
+      ],
+      "set": 1
     },
     "07": {
-      "file": "the-abstract-07-movement.png",
+      "file": "originals/set-1/the-abstract-07-movement.png",
       "theme": "Movement",
       "title": "Halfway",
       "titleJp": "途中",
@@ -124,10 +130,11 @@
       "bestUse": "The campaign's key visual and the top-left of the grid. Publish it without a single word.",
       "risks": [
         "Blue leans violet against the indigo token (subtle)"
-      ]
+      ],
+      "set": 1
     },
     "08": {
-      "file": "the-abstract-08-negative-space.png",
+      "file": "originals/set-1/the-abstract-08-negative-space.png",
       "theme": "Negative space",
       "title": "Room to Breathe",
       "titleJp": "間",
@@ -138,10 +145,11 @@
       "bestUse": "A quiet joke about the empty space, set tiny, so the space still wins.",
       "risks": [
         "Ground is a cooler, lighter ivory than the token"
-      ]
+      ],
+      "set": 1
     },
     "09": {
-      "file": "the-abstract-09-not-too-serious.png",
+      "file": "originals/set-1/the-abstract-09-not-too-serious.png",
       "theme": "Not too serious",
       "title": "Small Attractions",
       "titleJp": "ささやかな引力",
@@ -153,7 +161,151 @@
       "risks": [
         "Magnet red is brighter than vermilion",
         "The wedge has 3D shading"
+      ],
+      "set": 1
+    },
+    "01.2": {
+      "file": "artwork/set-2/the-abstract-01-human-connection.svg",
+      "original": "originals/set-2/the-abstract-01-human-connection.png",
+      "set": 2,
+      "theme": "Human connection",
+      "title": "Common Ground",
+      "titleJp": "共通点",
+      "strength": 4,
+      "fit": 4,
+      "status": "strong",
+      "read": "Two abstract profiles, vermilion and indigo, lean in with a zigzag interval between them that belongs to both. Connection without faces. A real step up from set 1.",
+      "bestUse": "Editorial post for “Old friends. New friends.” Full bleed; the ivory sky takes the statement.",
+      "risks": [
+        "The profiles read as faces at a glance; keep them abstract in any edit"
       ]
+    },
+    "02.2": {
+      "file": "artwork/set-2/the-abstract-02-invitation-to-come-together.svg",
+      "original": "originals/set-2/the-abstract-02-invitation-to-come-together.png",
+      "set": 2,
+      "theme": "Invitation",
+      "title": "Come In",
+      "titleJp": "どうぞ、中へ。",
+      "strength": 3,
+      "fit": 4,
+      "status": "usable",
+      "read": "An open ivory enclosure on indigo, shapes approaching from the edges and a small step up from the corner. The invitation is now in the geometry, and the flag of set 1 is gone.",
+      "bestUse": "Editorial post for the invitation line, sitting low and right inside the opening.",
+      "risks": [
+        "The horseshoe arch repeats the arch in 09; avoid posting them next to each other"
+      ]
+    },
+    "03.2": {
+      "file": "artwork/set-2/the-abstract-03-musical-rhythm-and-improvisation.svg",
+      "original": "originals/set-2/the-abstract-03-musical-rhythm-and-improvisation.png",
+      "set": 2,
+      "theme": "Rhythm",
+      "title": "Crosstalk",
+      "titleJp": "掛け合い",
+      "strength": 3,
+      "fit": 4,
+      "status": "preferred theme",
+      "read": "Four broken indigo arcs and three vermilion bars off the beat, interrupted by an ochre square. Flat and on palette, calmer than set 1.",
+      "bestUse": "Type in the work: the bars carry the words, as if the line were part of the score.",
+      "risks": [
+        "The arcs can read as a broadcast or Wi-Fi icon",
+        "Less drama than set 1's Off-Beat"
+      ]
+    },
+    "04.2": {
+      "file": "artwork/set-2/the-abstract-04-playfulness-and-absurdity.svg",
+      "original": "originals/set-2/the-abstract-04-playfulness-and-absurdity.png",
+      "set": 2,
+      "theme": "Playfulness",
+      "title": "Holding Up",
+      "titleJp": "ささえてる。",
+      "strength": 3,
+      "fit": 4,
+      "status": "usable",
+      "read": "An enormous ivory form balanced on a tiny vermilion support, an indigo arch lying sideways and not caring. Absurd in the right way, and the ochre ground is new to the grid.",
+      "bestUse": "Editorial post: imagination over convention, set on the open ochre floor.",
+      "risks": [
+        "The indigo arch can read as a letter P"
+      ]
+    },
+    "05.2": {
+      "file": "artwork/set-2/the-abstract-05-individuality-within-a-collective.svg",
+      "original": "originals/set-2/the-abstract-05-individuality-within-a-collective.png",
+      "set": 2,
+      "theme": "Individuality",
+      "title": "Same Room",
+      "titleJp": "同じ部屋",
+      "strength": 3,
+      "fit": 4,
+      "status": "preferred theme",
+      "read": "Five distinct shapes on indigo, each keeping its own edge, with a clear space between them. Less of a room than set 1, more of a gathering.",
+      "bestUse": "Type in the work: the statement takes the empty centre, as if it were the sixth guest.",
+      "risks": [
+        "Without the type the centre can feel empty rather than held"
+      ]
+    },
+    "06.2": {
+      "file": "artwork/set-2/the-abstract-06-familiarity-and-discovery.svg",
+      "original": "originals/set-2/the-abstract-06-familiarity-and-discovery.png",
+      "set": 2,
+      "theme": "Discovery",
+      "title": "Near Match",
+      "titleJp": "ほぼ同じ",
+      "strength": 3,
+      "fit": 4,
+      "status": "usable",
+      "read": "Two vermilion loops, almost the same, one interrupted by a small notch. Familiar and slightly new. Quiet and clever.",
+      "bestUse": "Pure artwork. Let people find the difference.",
+      "risks": [
+        "Can read as “OO” or a pair of glasses"
+      ]
+    },
+    "07.2": {
+      "file": "artwork/set-2/the-abstract-07-movement-between-spaces.svg",
+      "original": "originals/set-2/the-abstract-07-movement-between-spaces.png",
+      "set": 2,
+      "theme": "Movement",
+      "title": "Missing Step",
+      "titleJp": "一段とばし",
+      "strength": 4,
+      "fit": 5,
+      "status": "preferred",
+      "read": "A vermilion staircase climbs from the indigo floor into the ivory sky and comes down again, with one tread missing. Movement with a joke in it.",
+      "bestUse": "Pure artwork, and the first post of the grid.",
+      "risks": [
+        "The climb into the sky is less dramatic than set 1's Halfway"
+      ]
+    },
+    "08.2": {
+      "file": "artwork/set-2/the-abstract-08-japanese-negative-space.svg",
+      "original": "originals/set-2/the-abstract-08-japanese-negative-space.png",
+      "set": 2,
+      "theme": "Negative space",
+      "title": "Room to Breathe",
+      "titleJp": "間",
+      "strength": 4,
+      "fit": 5,
+      "status": "preferred",
+      "read": "Almost all ivory. A cropped disc, an arc at the edge, a small ochre square and steps leaving the top corner. Even more ma than set 1.",
+      "bestUse": "Type in the work: one small aside in the middle of the space.",
+      "risks": [
+        "The thin vermilion arc fragment may look accidental at small sizes"
+      ]
+    },
+    "09.2": {
+      "file": "artwork/set-2/the-abstract-09-the-joy-of-not-taking-everything-seriously.svg",
+      "original": "originals/set-2/the-abstract-09-the-joy-of-not-taking-everything-seriously.png",
+      "set": 2,
+      "theme": "Not too serious",
+      "title": "Small Attractions",
+      "titleJp": "ささやかな引力",
+      "strength": 4,
+      "fit": 5,
+      "status": "preferred",
+      "read": "The set 1 tumble redrawn flat: a tilted vermilion arch, a rolling ochre disc, an upside-down wedge and two ivory squares. Same wit, now exactly on palette.",
+      "bestUse": "The editorial post for “It’s deep, but not that deep.”",
+      "risks": []
     }
   },
   "designs": [
@@ -599,6 +751,491 @@
         "jp": "図版 02「上がって、どうぞ。」"
       },
       "storyFit": "plate"
+    },
+    {
+      "id": "01.2",
+      "artwork": "01.2",
+      "approach": "editorial",
+      "bg": "ivory",
+      "branding": true,
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "statement",
+          "en": "Old friends.\nNew friends.",
+          "jp": "昔からの仲間も、 / はじめましても。",
+          "size": 64,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 110,
+          "width": 620,
+          "jpScale": 0.36,
+          "stop": true
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "header",
+          "size": 26,
+          "align": "right",
+          "color": "charcoal",
+          "x": 1016,
+          "y": 1262
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 01",
+          "jp": "",
+          "size": 15,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 1272,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 01. Common Ground.",
+        "jp": "図版 01「共通点」"
+      }
+    },
+    {
+      "id": "02.2",
+      "artwork": "02.2",
+      "approach": "editorial",
+      "bg": "indigo",
+      "branding": true,
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "lead",
+          "en": "Somewhere you’ve never been before.",
+          "jp": "まだ誰も知らない、 / どこかの夜へ。",
+          "size": 40,
+          "align": "left",
+          "color": "ivory",
+          "x": 420,
+          "y": 560,
+          "width": 380,
+          "jpScale": 0.46
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "header",
+          "size": 26,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 64
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 02",
+          "jp": "",
+          "size": 15,
+          "align": "right",
+          "color": "ivory",
+          "x": 1016,
+          "y": 72,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 02. Come In.",
+        "jp": "図版 02「どうぞ、中へ。」"
+      }
+    },
+    {
+      "id": "03.2",
+      "artwork": "03.2",
+      "approach": "type",
+      "bg": "charcoal",
+      "branding": true,
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "barB",
+          "type": "text",
+          "style": "label",
+          "en": "Familiar faces.",
+          "jp": "",
+          "size": 22,
+          "tracking": 0.2,
+          "align": "center",
+          "color": "ivory",
+          "x": 559,
+          "y": 690,
+          "rot": -14.16,
+          "width": 400
+        },
+        {
+          "id": "barC",
+          "type": "text",
+          "style": "label",
+          "en": "Unfamiliar sounds.",
+          "jp": "",
+          "size": 19,
+          "tracking": 0.16,
+          "align": "center",
+          "color": "ivory",
+          "x": 305,
+          "y": 1083,
+          "rot": 15.75,
+          "width": 400
+        },
+        {
+          "id": "jp",
+          "type": "text",
+          "style": "regular",
+          "en": "",
+          "jp": "見慣れた顔、 / 聴き慣れない音。",
+          "size": 30,
+          "jpScale": 1,
+          "jpWeight": 500,
+          "vertical": true,
+          "align": "left",
+          "color": "ivory",
+          "x": 960,
+          "y": 520
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "THE ABSTRACT / PL. 03",
+          "jp": "",
+          "size": 15,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 72,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 03. Crosstalk.",
+        "jp": "図版 03「掛け合い」"
+      }
+    },
+    {
+      "id": "04.2",
+      "artwork": "04.2",
+      "approach": "editorial",
+      "bg": "ochre",
+      "branding": true,
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "statement",
+          "en": "A little more imagination.\nA little less convention.",
+          "jp": "もう少し想像を。 / もう少し、型破りに。",
+          "size": 50,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 1090,
+          "width": 950,
+          "jpScale": 0.4
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "stacked",
+          "size": 30,
+          "align": "right",
+          "color": "charcoal",
+          "x": 1016,
+          "y": 64
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 04",
+          "jp": "",
+          "size": 15,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 72,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 04. Holding Up.",
+        "jp": "図版 04「ささえてる。」"
+      }
+    },
+    {
+      "id": "05.2",
+      "artwork": "05.2",
+      "approach": "type",
+      "bg": "indigo",
+      "branding": true,
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "statement",
+          "en": "Different people.\nSame room.",
+          "jp": "ちがう人たち、 / 同じ部屋。",
+          "size": 46,
+          "align": "center",
+          "color": "ivory",
+          "x": 540,
+          "y": 590,
+          "width": 420,
+          "jpScale": 0.42,
+          "stop": true
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "line",
+          "size": 34,
+          "align": "center",
+          "color": "ivory",
+          "x": 540,
+          "y": 1232
+        }
+      ],
+      "caption": {
+        "en": "Plate 05. Same Room.",
+        "jp": "図版 05「同じ部屋」"
+      }
+    },
+    {
+      "id": "06.2",
+      "artwork": "06.2",
+      "approach": "pure",
+      "bg": "ivory",
+      "branding": false,
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 06 Near Match",
+          "jp": "",
+          "size": 17,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 64,
+          "width": 600,
+          "hidden": true
+        }
+      ],
+      "caption": {
+        "en": "Plate 06. Near Match.",
+        "jp": "図版 06「ほぼ同じ」"
+      }
+    },
+    {
+      "id": "07.2",
+      "artwork": "07.2",
+      "approach": "pure",
+      "bg": "ivory",
+      "branding": false,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080,
+        "story": {
+          "x": 0,
+          "y": 570,
+          "s": 1080
+        }
+      },
+      "items": [
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 07 Missing Step",
+          "jp": "",
+          "size": 17,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 64,
+          "width": 600,
+          "hidden": true
+        }
+      ],
+      "caption": {
+        "en": "Plate 07. Missing Step.",
+        "jp": "図版 07「一段とばし」"
+      }
+    },
+    {
+      "id": "08.2",
+      "artwork": "08.2",
+      "approach": "type",
+      "bg": "ivory",
+      "branding": true,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080,
+        "story": {
+          "x": -456,
+          "y": 0,
+          "s": 1536
+        }
+      },
+      "items": [
+        {
+          "id": "aside",
+          "type": "text",
+          "style": "mono",
+          "en": "(this space is left open on purpose)",
+          "jp": "（この余白は、わざとです。）",
+          "size": 22,
+          "align": "center",
+          "color": "charcoal",
+          "x": 540,
+          "y": 560,
+          "width": 520,
+          "jpScale": 0.86,
+          "jpGap": 10
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "THE ABSTRACT / PL. 08",
+          "jp": "",
+          "size": 15,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 72,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 08. Room to Breathe.",
+        "jp": "図版 08「間」"
+      }
+    },
+    {
+      "id": "09.2",
+      "artwork": "09.2",
+      "approach": "editorial",
+      "bg": "charcoal",
+      "branding": true,
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "statement",
+          "en": "It’s deep,\nbut not that deep.",
+          "jp": "深いようで、 / そこまで深くない。",
+          "size": 56,
+          "align": "right",
+          "color": "ivory",
+          "x": 1016,
+          "y": 100,
+          "width": 520,
+          "jpScale": 0.4,
+          "stop": true
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "header",
+          "size": 28,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1252
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 09",
+          "jp": "",
+          "size": 15,
+          "align": "right",
+          "color": "ivory",
+          "x": 1016,
+          "y": 1262,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 09. Small Attractions.",
+        "jp": "図版 09「ささやかな引力」"
+      }
     }
-  ]
+  ],
+  "sets": {
+    "1": "Set 1. Krea, first round (raster)",
+    "2": "Set 2. Krea, second round (vector, palette-exact)"
+  }
 }

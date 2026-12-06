@@ -1,7 +1,68 @@
-# The nine Krea artworks: review
+# The Krea artworks: review
+
+Two sets. **Set 2** (second round, vector) is the default in PLATES; **set 1**
+(first round, raster) stays available plate by plate. Set 1's review follows
+the set 2 section unchanged.
+
+## Set 2 (vector), reviewed 2026-12-06
+
+Nine SVGs with matching PNGs, in `social/originals/set-2/` (untouched,
+read-only, `SHA256SUMS`). The PNGs are exact renders of the SVGs, and the
+SVGs are plain paths (no scripts, links or fonts). Three colours were a few
+steps off the tokens (#E7D3AE, #B9402C, #294968); the working copies in
+`social/artwork/set-2/` snap them to the tokens exactly
+(`node studio/scripts/snap-svg.mjs`). PLATES draws the working copies.
+
+| # | Theme | Title | Strength | Identity | Status | Approach |
+|---|---|---|---|---|---|---|
+| 07 | Movement | **Missing Step** 一段とばし | ●●●● | ●●●●● | preferred | Pure artwork |
+| 09 | Not too serious | **Small Attractions** ささやかな引力 | ●●●● | ●●●●● | preferred | Editorial statement |
+| 08 | Negative space | **Room to Breathe** 間 | ●●●● | ●●●●● | preferred | Type in the work |
+| 05 | Individuality | **Same Room** 同じ部屋 | ●●● | ●●●● | preferred theme | Type in the work |
+| 01 | Human connection | **Common Ground** 共通点 | ●●●● | ●●●● | strong | Editorial statement |
+| 03 | Rhythm | **Crosstalk** 掛け合い | ●●● | ●●●● | preferred theme | Type in the work |
+| 04 | Playfulness | **Holding Up** ささえてる。 | ●●● | ●●●● | usable | Editorial statement |
+| 06 | Discovery | **Near Match** ほぼ同じ | ●●● | ●●●● | usable | Pure artwork |
+| 02 | Invitation | **Come In** どうぞ、中へ。 | ●●● | ●●●● | usable | Editorial statement |
+
+**What got better.** Every set 1 problem is gone: no flag (02), no brick
+road (06), no modelled 3D or shading (04, 09), no grain, no palette drift.
+Identity scores rise across the set, and the weakest three (01, 02, 06) are
+now usable. Vectors also mean any size, from story to A2.
+
+**What got lost.** Set 1's best pieces had more drama: 07's climb into the
+sky, 03's tension, 05's ring of figures in a room. Set 2 is cleaner and more
+consistent, a little more polite. 07, 08 and 09 are as good as before;
+03 and 05 are a step down in image, a step up in fit.
+
+**Plate notes**
+- **07 Missing Step.** The staircase climbs and comes back down, with one
+  tread missing: movement with a joke in it. Key visual, no text.
+- **09 Small Attractions.** The tumble redrawn flat. Same wit, exact palette.
+- **08 Room to Breathe.** Even more ma. The thin red arc on the left edge
+  can look accidental at grid size.
+- **05 Same Room.** Five distinct shapes, a clear middle. The statement sits
+  in the void as the sixth guest.
+- **01 Common Ground.** Two profiles and a zigzag interval that belongs to
+  both. The biggest improvement in the set. Profiles can read as faces; keep them abstract.
+- **03 Crosstalk.** The words sit on the off-beat bars, like notes in a score.
+  The arcs can read as a Wi-Fi icon.
+- **04 Holding Up.** A huge form on a tiny support; the indigo arch can read as a P.
+  The ochre ground is new to the grid.
+- **06 Near Match.** Two loops, nearly the same; find the difference. Can read as "OO".
+- **02 Come In.** The opening arch is the invitation. Its horseshoe repeats
+  09's arch; don't post them side by side.
+
+**Recommendation.** Set 2 as the grid. Keep set 1's 07 (Halfway) and 03
+(Off-Beat) as alternates if you want more drama on those plates; switch
+per plate in the editor.
+
+---
+
+## Set 1 (raster)
 
 Reviewed 2026-12-06 against `docs/brief.md`, `docs/design-system.md` and the
-website. Originals are in `social/originals/` (untouched; checksums in
+website. Originals are in `social/originals/set-1/` (untouched; checksums in
 `SHA256SUMS`). Scores are out of five: **strength** is the image on its own,
 **identity** is how close it sits to THE ABSTRACT.
 
@@ -21,7 +82,7 @@ Your five preferred pieces are also the five strongest. They share what the
 brand does best: flat planes, hard edges, a full stop, lots of air. They are
 the reference set for future content (see `campaign.md`).
 
-## Plate by plate
+### Plate by plate
 
 **07 Halfway.** A red staircase climbs from a black full stop, across the
 horizon, toward the sky. An ochre dot sits exactly on the line between the
@@ -66,7 +127,7 @@ door-of-light cliché.
 (brief §06), and the plinth feels like an altar. *Recommendation:* hold. If
 used, only the cropped steps, as a strip on charcoal, without text.
 
-## Colour drift
+### Colour drift
 
 The Krea files were not generated in the token colours. The posts' type,
 grounds and wordmark use the tokens exactly; the artworks stay as delivered.
@@ -83,7 +144,7 @@ Mostly the drift is harmless and even reads as print variation. If these
 become a long-running series, regenerate with the hex values in the prompt,
 or redraw the five preferred pieces as vectors (D-033).
 
-## Two things to decide
+### Two things to decide
 
 - **AI imagery and the brief.** The brief's avoid list includes an
   “AI-generated look”. 07, 08, 09, 05 and 03 pass because they are flat and

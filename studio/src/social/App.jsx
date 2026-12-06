@@ -11,11 +11,15 @@ import { PostCanvas, renderPng } from './PostCanvas.jsx';
 import { Stage, ItemInspector, ArtInspector, Colors } from './Editor.jsx';
 import { Section, Row, Seg, Btn } from '../ui/controls.jsx';
 
-const KEY = 'the-abstract-plates:v1';
+const KEY = 'the-abstract-plates:v2';
+const OLD_KEYS = ['the-abstract-plates:v1'];
+/* plate number and set: "07" is set 1, "07.2" set 2 */
+const num = (d) => String(d.artwork).split('.')[0];
+const otherId = (id, set) => id.split('.')[0] + (set === 2 ? '.2' : '');
 const clone = (o) => JSON.parse(JSON.stringify(o));
 const typing = (e) => /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName);
 const download = (href, name) => { const a = document.createElement('a'); a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove(); };
-const fileName = (d, a, format, scale) => `plate-${d.id}-${(a.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${format === 'story' ? '9x16' : '4x5'}${scale > 1 ? '@' + scale + 'x' : ''}`;
+const fileName = (d, a, format, scale) => `plate-${num(d)}${(d.id.split('.')[1] ? '-set' + d.id.split('.')[1] : '')}-${(a.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${format === 'story' ? '9x16' : '4x5'}${scale > 1 ? '@' + scale + 'x' : ''}`;
 const STARS = (n) => '●'.repeat(n) + '○'.repeat(5 - n);
 
 export default function App() {
@@ -31,6 +35,8 @@ export default function App() {
       })));
       let saved = null;
       try { saved = JSON.parse(localStorage.getItem(KEY)); } catch {}
+      /* earlier saves (set 1 only) keep their edits, the grid starts on the new set */
+      if (!saved) for (const k of OLD_KEYS) { try { const o = JSON.parse(localStorage.getItem(k)); if (o && o.designs) { saved = { designs: o.designs }; break; } } catch {} }
       await loadFontsFor((saved && saved.designs) || s.campaign.designs);
       setBoot({ ...s, images, palette: parseTokens(s.tokens || ''), saved });
     }).catch((e) => setBoot({ error: String(e) }));
@@ -43,9 +49,15 @@ export default function App() {
 function Plates({ boot }) {
   const { campaign, images } = boot;
   const palette = boot.palette || FALLBACK;
-  const initial = boot.saved && boot.saved.designs && boot.saved.designs.length === campaign.designs.length
-    ? { designs: boot.saved.designs, order: boot.saved.order }
-    : { designs: clone(campaign.designs), order: campaign.order.slice() };
+  /* merge saved work by id: new campaign plates appear, edited ones are kept */
+  const initial = (() => {
+    const kept = Object.fromEntries(((boot.saved && boot.saved.designs) || []).map((d) => [d.id, d]));
+    const designs = campaign.designs.map((d) => kept[d.id] || clone(d));
+    const ids = new Set(designs.map((d) => d.id));
+    const o = boot.saved && boot.saved.order;
+    const order = o && o.length === campaign.order.length && o.every((id) => ids.has(id)) ? o : campaign.order.slice();
+    return { designs, order };
+  })();
   const H = useHistory(initial);
   const { doc: state, commit, live, checkpoint, undo, redo } = H;
   useEffect(() => { const t = setTimeout(() => localStorage.setItem(KEY, JSON.stringify(state)), 300); return () => clearTimeout(t); }, [state]);
@@ -106,7 +118,7 @@ function Plates({ boot }) {
     const base = { id, x: 64, y: 160, rot: 0, color: design.bg === 'ivory' || design.bg === 'ochre' ? 'charcoal' : 'ivory' };
     const item = kind === 'wordmark' ? { ...base, type: 'wordmark', brand: true, lockup: 'line', size: 40, align: 'left' }
       : kind === 'vertical' ? { ...base, type: 'text', style: 'regular', en: '', jp: '間', size: 48, jpScale: 1, vertical: true, align: 'left' }
-      : kind === 'folio' ? { ...base, type: 'text', brand: true, style: 'label', en: `PL. ${design.id} ${art.title}`, jp: '', size: 16, align: 'left', width: 600 }
+      : kind === 'folio' ? { ...base, type: 'text', brand: true, style: 'label', en: `PL. ${num(design)} ${art.title}`, jp: '', size: 16, align: 'left', width: 600 }
       : { ...base, type: 'text', style: 'statement', en: 'A little more imagination.', jp: '想像力はもう少し。', size: 56, width: 700, align: 'left', jpScale: 0.38 };
     patchDesign((d) => ({ ...d, items: d.items.concat([item]) }));
     setSel(id);
@@ -139,7 +151,7 @@ function Plates({ boot }) {
   };
   const restore = (entry) => {
     commit((s) => ({ ...s, designs: s.designs.map((d) => (d.id === entry.design.id ? clone(entry.design) : d)) }));
-    setCur(entry.design.id); setFormat(entry.format || 'post'); setView('edit'); setSel(null);
+    swapIn(entry.design.id); setCur(entry.design.id); setFormat(entry.format || 'post'); setView('edit'); setSel(null);
     say(`Restored the version approved ${new Date(entry.savedAt).toLocaleString()}`);
   };
 
@@ -181,7 +193,13 @@ function Plates({ boot }) {
   });
 
   const selItem = design.items.find((i) => i.id === sel);
-  const open = (id) => { setCur(id); setView('edit'); setSel(null); };
+  /* a plate opened from the other set takes its number's place in the grid */
+  const swapIn = (id) => commit((s) => (s.order.includes(id) ? s : { ...s, order: s.order.map((o) => (o.split('.')[0] === id.split('.')[0] ? id : o)) }));
+  const open = (id) => { swapIn(id); setCur(id); setView('edit'); setSel(null); };
+  const switchSet = (set) => { const id = otherId(cur, set); if (byId[id]) { swapIn(id); setCur(id); setSel(null); } };
+  const allSet = (set) => commit((s) => ({ ...s, order: s.order.map((o) => (byId[otherId(o, set)] ? otherId(o, set) : o)) }));
+  const setOf = (d) => campaign.artworks[d.artwork].set || 1;
+  const gridSet = state.order.every((id) => setOf(byId[id]) === 2) ? 2 : state.order.every((id) => setOf(byId[id]) === 1) ? 1 : 'mixed';
 
   return (
     <div className={'app plates view-' + view}>
@@ -209,6 +227,7 @@ function Plates({ boot }) {
             </div>
             <div className="ig-tools">
               <Seg small options={format === 'post' ? { crop: 'Profile grid 3:4', full: 'Full 4:5' } : { full: 'Stories' }} value={format === 'post' ? gridMode : 'full'} onChange={setGridMode} />
+              <Seg small options={{ 1: 'Set 1', 2: 'Set 2', ...(gridSet === 'mixed' ? { mixed: 'Mixed' } : {}) }} value={String(gridSet)} onChange={(v) => v !== 'mixed' && allSet(Number(v))} />
               <Btn quiet className={'btn quiet' + (brandPreview ? ' act' : '')} onClick={() => setBrandPreview(!brandPreview)}>{brandPreview ? 'Branding as set' : 'Branding off'}</Btn>
               <span className="hint">Drag to reorder. The newest post sits top-left, so publish from the bottom-right.</span>
             </div>
@@ -220,7 +239,7 @@ function Plates({ boot }) {
                     className={'tile' + (dragId === id ? ' dragging' : '')} onClick={() => open(id)}>
                     <PostCanvas design={d} format={format} palette={palette} image={images[d.artwork]} width={300}
                       branding={brandPreview ? undefined : false} crop={format === 'post' && gridMode === 'crop'} fontsVersion={fontsVersion} className="tile-c" />
-                    <figcaption><span>PL. {d.id} · post {9 - n} of 9</span><b>{a.title}</b><em>{campaign.approaches[d.approach]}</em></figcaption>
+                    <figcaption><span>PL. {num(d)} · set {setOf(d)} · post {9 - n} of 9</span><b>{a.title}</b><em>{campaign.approaches[d.approach]}</em></figcaption>
                   </figure>
                 );
               })}
@@ -231,11 +250,11 @@ function Plates({ boot }) {
 
       {view === 'artworks' && (
         <main className="review">
-          {Object.entries(campaign.artworks).map(([id, a]) => (
+          {Object.entries(campaign.artworks).sort(([x, p], [y, q]) => (q.set || 1) - (p.set || 1) || x.localeCompare(y)).map(([id, a]) => (
             <article key={id} className="art-card">
               <img src={'/social-art/' + a.file} alt={a.title} />
               <div>
-                <span className="kicker">{id} · {a.theme}</span>
+                <span className="kicker">{id.split('.')[0]} · set {a.set || 1} · {a.theme}</span>
                 <h2>{a.title}<i>.</i> <small lang="ja">{a.titleJp}</small></h2>
                 <dl>
                   <dt>Strength</dt><dd className="stars">{STARS(a.strength)}</dd>
@@ -260,14 +279,15 @@ function Plates({ boot }) {
               return (
                 <button key={id} type="button" className={'strip-i' + (id === cur ? ' on' : '')} onClick={() => { setCur(id); setSel(null); }}>
                   <PostCanvas design={d} format={format} palette={palette} image={images[d.artwork]} width={72} fontsVersion={fontsVersion} />
-                  <span><b>PL. {d.id}</b>{campaign.artworks[d.artwork].title}<em>{campaign.approaches[d.approach]}</em></span>
+                  <span><b>PL. {num(d)}</b>{campaign.artworks[d.artwork].title}<em>{campaign.approaches[d.approach]}</em></span>
                 </button>
               );
             })}
           </aside>
           <main className="center">
             <div className="bar">
-              <span className="plate-t">PL. {design.id} <b>{art.title}</b> <span lang="ja">{art.titleJp}</span></span>
+              <span className="plate-t">PL. {num(design)} <b>{art.title}</b> <span lang="ja">{art.titleJp}</span></span>
+              {byId[otherId(cur, setOf(design) === 2 ? 1 : 2)] && <Seg small options={{ 1: 'Set 1', 2: 'Set 2' }} value={String(setOf(design))} onChange={(v) => switchSet(Number(v))} />}
               <Btn quiet className={'btn quiet' + (design.branding !== false ? ' act' : '')} onClick={() => setDesign({ branding: design.branding === false })}>Branding {design.branding !== false ? 'on' : 'off'}</Btn>
               <Btn quiet className={'btn quiet' + (guides ? ' act' : '')} onClick={() => setGuides(!guides)}>Guides</Btn>
               <span className="meta">{FORMATS[format].w}×{FORMATS[format].h}</span>
@@ -355,7 +375,7 @@ function Plates({ boot }) {
                           <button type="button" className="thumb" onClick={() => restore(e)}>
                             <PostCanvas design={e.design} format={e.format || 'post'} palette={palette} image={images[e.design.artwork]} width={120} fontsVersion={fontsVersion} />
                           </button>
-                          <figcaption><b>PL. {e.design.id} {e.design.title}</b><span>{new Date(e.savedAt).toLocaleDateString()} · {e.format === 'story' ? '9:16' : '4:5'}</span></figcaption>
+                          <figcaption><b>PL. {num(e.design)} {e.design.title}</b><span>{new Date(e.savedAt).toLocaleDateString()} · {e.format === 'story' ? '9:16' : '4:5'}</span></figcaption>
                         </figure>
                       ))}
                     </div>

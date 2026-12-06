@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<title>THE ABSTRACT — 06 familiarity and discovery</title>
+<rect id="background" width="1080" height="1350" fill="#E7D3AE"/>
+
+<g id="familiar-symbol"><path fill="none" stroke="#B9402C" stroke-width="46" stroke-linejoin="round" d="M304 385 C414 393 492 479 492 594 C492 710 408 800 298 809 C185 818 106 741 106 631 C106 516 188 397 304 385 Z"/></g>
+<g id="near-match-symbol"><path fill="none" stroke="#B9402C" stroke-width="46" stroke-linejoin="round" d="M770 484 C880 492 958 578 958 693 C958 809 874 898 764 907 C651 916 572 839 572 729 C572 614 654 496 770 484 Z"/></g>
+<g id="interruption"><path fill="#E7D3AE" d="M861 467 L919 481 L937 540 L885 555 L851 520 Z"/><path fill="#294968" d="M894 476 L938 491 L919 535 L878 519 Z"/></g>
+<g id="quiet-discovery-dot"><circle cx="539" cy="979" r="22" fill="#CBA34C"/></g>
+
+</svg>

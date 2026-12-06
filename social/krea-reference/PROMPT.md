@@ -15,7 +15,8 @@ work in Krea that matches the identity, especially the palette (D-033).
 | `website-artwork-1.png` | Context only. The hero's crown is pending review as too close to Basquiat (D-020); don't teach it to Krea |
 
 Use one or two references at a time; more dilutes them. Your best Krea
-pieces so far (07, 08, 09, 05, 03 in `social/originals/`) also work as references.
+pieces so far (07, 08, 09, 05, 03 in `social/originals/set-1/`, and set 2 in
+`social/originals/set-2/`, which is exactly on palette) also work as references.
 
 ## Prompt
 
@@ -47,4 +48,4 @@ cherry blossom, vinyl record, crown with three points, graffiti
 - 1080 × 1350 (4:5), or 1080 × 1920 for stories.
 - Keep the style reference strength high and the prompt simple.
 - Check every result against `social/campaign.md` (rules for future
-  content) and the brief's avoid list before it goes into `originals/`.
+  content) and the brief's avoid list before it goes into a new `originals/set-N/`.
