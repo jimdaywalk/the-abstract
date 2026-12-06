@@ -3,8 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>THE ABSTRACT. — Tokyo After Dark</title>
+  <title>THE ABSTRACT. Tokyo After Dark</title>
   <meta name="description" content="THE ABSTRACT. Same city. Different world. An experiment in getting people together in Tokyo.">
+  <meta name="theme-color" content="#151515">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="THE ABSTRACT.">
+  <meta property="og:title" content="THE ABSTRACT.">
+  <meta property="og:description" content="An experiment in getting people together. Tokyo.">
+  <meta property="og:url" content="https://theabstract.jp/">
+  <meta property="og:image" content="https://theabstract.jp/assets/brand/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="THE ABSTRACT. wordmark beside a geometric staircase and a red full stop.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://theabstract.jp/">
   <link rel="stylesheet" href="/assets/brand/tokens.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -867,6 +882,10 @@
     }
 
     /* Dedicated VJ & Food Entries beneath DJ Lineup */
+    .dj-meta {
+      margin-bottom: 14px;
+    }
+
     .vj-block,
     .food-block {
       margin-top: 34px;
@@ -1454,7 +1473,7 @@
           <div class="event-content">
             <div class="eyebrow fade-up">
               <span class="eyebrow-stack">
-                <span>Next Gathering</span>
+                <span id="eventEdition">Next Gathering</span>
               </span>
             </div>
             <h2 class="section-headline fade-up">
@@ -1493,6 +1512,26 @@
                   <span class="jp" id="eventLocationJp" lang="ja"></span>
                 </span>
               </div>
+              <div class="event-detail-row" id="eventVenueRow" hidden>
+                <span class="event-label">
+                  Venue
+                  <span class="jp" lang="ja">会場</span>
+                </span>
+                <span class="event-value">
+                  <span id="eventVenue"></span>
+                  <span class="jp" id="eventVenueJp" lang="ja"></span>
+                </span>
+              </div>
+              <div class="event-detail-row" id="eventAdmissionRow" hidden>
+                <span class="event-label">
+                  Admission
+                  <span class="jp" lang="ja">料金</span>
+                </span>
+                <span class="event-value">
+                  <span id="eventAdmission"></span>
+                  <span class="jp" id="eventAdmissionJp" lang="ja"></span>
+                </span>
+              </div>
             </div>
 
             <div class="event-actions fade-up">
@@ -1507,6 +1546,20 @@
                 <span class="btn-label-stack">
                   <span>FIND US</span>
                   <span class="jp" lang="ja">アクセス</span>
+                </span>
+                <span class="arrow-icon" aria-hidden="true">↗</span>
+              </a>
+              <a
+                id="eventReserveLink"
+                href="#next-gathering"
+                hidden
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-secondary"
+              >
+                <span class="btn-label-stack">
+                  <span>RESERVE</span>
+                  <span class="jp" lang="ja">予約</span>
                 </span>
                 <span class="arrow-icon" aria-hidden="true">↗</span>
               </a>
@@ -1531,7 +1584,11 @@
               <span class="jp" lang="ja">音楽とセレクター</span>
             </h2>
 
-            <ul class="lineup-list" id="lineupList"></ul>
+            <!-- DJ / VJ / FOOD -->
+            <div class="dj-meta fade-up">
+              <span class="vj-tag">DJ</span>
+            </div>
+            <ul class="lineup-list" id="lineupList" aria-label="DJ"></ul>
 
             <!-- Dedicated VJ Entry beneath DJ Lineup -->
             <div class="vj-block fade-up" aria-label="VJ">
@@ -1541,6 +1598,7 @@
               </div>
               <div class="vj-value">
                 <span class="vj-name" id="vjName"></span>
+                <span class="food-sub" id="vjNote"></span>
                 <span class="jp" id="vjJp" lang="ja"></span>
               </div>
             </div>
@@ -1688,7 +1746,7 @@
       const byId = (id) => document.getElementById(id);
 
       /* ============================================================
-         CONTENT — rendered from event.js (the only file to edit)
+         CONTENT: rendered from event.js (the only file to edit)
          ============================================================ */
 
       /* Japanese text: " / " marks natural line-break points */
@@ -1718,6 +1776,25 @@
       setPair('eventDate', EVENT.date);
       setPair('eventTime', EVENT.time);
       setPair('eventLocation', EVENT.location);
+
+      /* Optional rows appear only when filled in */
+      [['eventVenue', EVENT.venue], ['eventAdmission', EVENT.admission]].forEach(([id, pair]) => {
+        const row = byId(id + 'Row');
+        if (row && pair && pair.en) {
+          setPair(id, pair);
+          row.hidden = false;
+        }
+      });
+
+      const edition = EVENT.edition && EVENT.edition.en;
+      if (edition) setText(byId('eventEdition'), edition);
+
+      const reserveEl = byId('eventReserveLink');
+      const reserveUrl = String(EVENT.reservationUrl || '').trim();
+      if (reserveEl && /^https?:\/\//.test(reserveUrl)) {
+        reserveEl.href = reserveUrl;
+        reserveEl.hidden = false;
+      }
 
       const mapsEl = byId('eventMapsLink');
       const mapsQuery = String(EVENT.mapsQuery || '').trim();
@@ -1765,7 +1842,9 @@
 
       const vj = EVENT.vj || {};
       setText(byId('vjName'), vj.name);
+      setText(byId('vjNote'), vj.note);
       setJp(byId('vjJp'), vj.jp);
+      byId('vjNote').hidden = !vj.note;
       byId('vjJp').hidden = !vj.jp;
 
       const food = EVENT.food || {};
@@ -1775,7 +1854,7 @@
       byId('foodNote').hidden = !food.note;
       byId('foodJp').hidden = !food.jp;
 
-      /* Scrolling banner — every phrase uses the same component & typography */
+      /* Scrolling banner: every phrase uses the same component & typography */
       const track = byId('scrollingBannerTrack');
       if (track) {
         const phrases = EVENT.bannerPhrases || [];

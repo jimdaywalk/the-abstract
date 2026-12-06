@@ -1,5 +1,5 @@
 /* ==================================================================
-   THE ABSTRACT. — NEXT EVENT
+   THE ABSTRACT. NEXT EVENT
    ------------------------------------------------------------------
    This is the only file you need to edit for a new gathering.
    Change the text between the quotes, save, commit, push.
@@ -7,7 +7,7 @@
    Rules:
    - Every line has English (en) and Japanese (jp).
    - Artist / DJ / VJ names: write them once, as the artist writes
-     them. Leave jp empty ('') — no katakana copy.
+     them. Leave jp empty (''): no katakana copy.
    - Japanese line breaks: separate natural phrases with " / ".
      The site only breaks the line at those points.
        e.g. jp: '同じ街、 / ちがう世界。'
@@ -15,10 +15,26 @@
 
 window.THE_ABSTRACT_EVENT = {
 
-  /* ---------- Date, time, location ---------- */
+  /* ---------- Edition ----------
+     Optional name for this gathering, e.g. { en: 'ROOM 01', jp: '' }.
+     Leave en empty ('') to show the usual "Next Gathering" label. */
+  edition:  { en: '', jp: '' },
+
+  /* ---------- Date, time, location ----------
+     Never put a guessed or placeholder value here: use TBA / TBD. */
   date:     { en: 'TBA', jp: '近日公開' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
-  time:     { en: 'TBA', jp: '近日公開' },   // e.g. { en: '18:00 — LATE', jp: '18時から' }
-  location: { en: 'TBD', jp: '調整中' },     // e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
+  time:     { en: 'TBA', jp: '近日公開' },   // e.g. { en: '18:00 TILL LATE', jp: '18時から' }
+  location: { en: 'TBD', jp: '調整中' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
+
+  /* Venue name, shown as its own row once confirmed.
+     e.g. { en: 'Bar Name', jp: '' }   (venue names are not translated) */
+  venue:    { en: '', jp: '' },
+
+  /* Admission or reservation details, shown only when filled in.
+     e.g. { en: '¥3,000 WITH ONE DRINK', jp: '¥3,000（1ドリンク付き）' }
+     reservationUrl adds a RESERVE button. */
+  admission: { en: '', jp: '' },
+  reservationUrl: '',
 
   /* Google Maps search for the "FIND US" button.
      Venue name and/or address, e.g. 'WWW X, Shibuya, Tokyo'.
@@ -45,8 +61,8 @@ window.THE_ABSTRACT_EVENT = {
   ],
 
   /* ---------- VJ ----------
-     Once announced: { name: 'Their Name', jp: '' } */
-  vj: { name: 'TBD', jp: '調整中' },
+     Once announced: { name: 'Their Name', note: '', jp: '' } */
+  vj: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' },
 
   /* ---------- Food ----------
      Once announced: { name: 'Vendor Name', note: 'TACOS & MEZCAL', jp: 'タコスとメスカル' } */

@@ -54,3 +54,7 @@
 .fill-indigo    { fill: var(--indigo); }
 .fill-ochre     { fill: var(--ochre); }
 .stroke-ivory   { stroke: var(--ivory); }
+.stroke-charcoal  { stroke: var(--charcoal); }
+.stroke-vermilion { stroke: var(--vermilion); }
+.stroke-indigo    { stroke: var(--indigo); }
+.stroke-ochre     { stroke: var(--ochre); }
