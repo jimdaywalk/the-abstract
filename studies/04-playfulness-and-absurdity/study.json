@@ -114,7 +114,8 @@
       "status": "draft"
     },
     "reel": {
-      "status": "draft"
+      "status": "approved",
+      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
     }
   },
   "social": {
@@ -233,6 +234,16 @@
       "date": "2026-12-06T15:51:11.721Z",
       "by": "Owner",
       "what": "Balance Reel: silent version (reel v001) chosen (D-083); still Draft"
+    },
+    {
+      "date": "2026-12-06T15:56:40.909Z",
+      "by": "Owner",
+      "what": "Publication (reel): Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T15:56:50.582Z",
+      "by": "Owner",
+      "what": "Planned \"Reel: the block balancing precariously on the banana\": Draft → Approved"
     }
   ],
   "conceptBy": "owner",
@@ -269,7 +280,7 @@
       "format": "reel",
       "title": "Reel: the block balancing precariously on the banana",
       "copy": null,
-      "status": "draft",
+      "status": "approved",
       "note": "A real wobble needs the block cut out as a separate layer (a new motion mode); Drift and Climb only travel across the painting"
     },
     {

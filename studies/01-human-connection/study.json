@@ -98,7 +98,8 @@
   },
   "publication": {
     "post": {
-      "status": "draft"
+      "status": "approved",
+      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
     },
     "story": {
       "status": "draft"
@@ -327,6 +328,21 @@
       "date": "2026-12-06T15:50:53.577Z",
       "by": "dashboard",
       "what": "carousel v007 exported"
+    },
+    {
+      "date": "2026-12-06T15:56:40.971Z",
+      "by": "Owner",
+      "what": "Publication (post): Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T15:56:41.132Z",
+      "by": "Owner",
+      "what": "Carousel \"Launch carousel V2 (post 4)\": Draft → Approved (D-084)"
+    },
+    {
+      "date": "2026-12-06T15:56:50.637Z",
+      "by": "Owner",
+      "what": "Planned \"Brand introduction carousel\": Draft → Approved"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -360,7 +376,7 @@
       "format": "carousel",
       "title": "Brand introduction carousel",
       "copy": null,
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "reel",
@@ -472,7 +488,7 @@
     {
       "id": "launch-v2",
       "name": "Launch carousel V2 (post 4)",
-      "status": "draft",
+      "status": "approved",
       "plan": "campaigns/instagram-launch/plan.md",
       "caption": {
         "en": "Good things happen when nobody has the whole plan.",
@@ -603,7 +619,8 @@
             "align": "left"
           }
         }
-      ]
+      ],
+      "approved": "2026-12-06 (D-084)"
     }
   ]
 }

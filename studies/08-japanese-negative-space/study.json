@@ -165,7 +165,8 @@
   },
   "publication": {
     "post": {
-      "status": "draft"
+      "status": "approved",
+      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
     },
     "story": {
       "status": "draft"
@@ -277,6 +278,16 @@
       "date": "2026-12-06T13:46:14.470Z",
       "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
       "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T15:56:40.735Z",
+      "by": "Owner",
+      "what": "Publication (post): Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T15:56:50.459Z",
+      "by": "Owner",
+      "what": "Planned \"Standalone artwork post\": Draft → Approved"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -286,7 +297,7 @@
       "format": "post",
       "title": "Standalone artwork post",
       "copy": null,
-      "status": "draft"
+      "status": "approved"
     },
     {
       "id": "editorial",

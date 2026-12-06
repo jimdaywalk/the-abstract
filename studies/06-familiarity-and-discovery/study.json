@@ -100,7 +100,8 @@
   },
   "publication": {
     "post": {
-      "status": "draft"
+      "status": "approved",
+      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
     },
     "story": {
       "status": "draft"
@@ -182,6 +183,16 @@
       "date": "2026-12-06T15:13:58.213Z",
       "by": "Claude",
       "what": "Master source metadata corrected (D-079)"
+    },
+    {
+      "date": "2026-12-06T15:56:41.046Z",
+      "by": "Owner",
+      "what": "Publication (post): Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T15:56:50.691Z",
+      "by": "Owner",
+      "what": "Planned \"Editorial post\": Draft → Approved"
     }
   ],
   "conceptBy": "owner",
@@ -202,7 +213,7 @@
         "jp": "見慣れた顔。聴き慣れない音。",
         "by": "owner"
       },
-      "status": "draft",
+      "status": "approved",
       "note": "Two short sentences: in Band each takes its own line (D-052)"
     },
     {

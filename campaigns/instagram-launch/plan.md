@@ -1,8 +1,8 @@
 # Campaign: Instagram launch sequence
 
-Status: **V2 draft previews for creative review.** Nothing is published,
-scheduled or approved for posting. Every piece is Draft. All Japanese is
-pending native-speaker review (D-027).
+Status: **all five posts approved for content (D-084).** Nothing is
+published or scheduled. Before posting: native-speaker check of all Japanese
+(D-027) and the 02 originality review (D-080).
 
 The owner approved the five pieces and their order on 2026-12-06 (D-077) and
 set the V2 direction the same day (D-080). No dates are set, and none are

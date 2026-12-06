@@ -203,7 +203,8 @@
   },
   "publication": {
     "post": {
-      "status": "draft"
+      "status": "approved",
+      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
     },
     "story": {
       "status": "draft"
@@ -355,6 +356,16 @@
       "date": "2026-12-06T15:14:16.404Z",
       "by": "Claude",
       "what": "Open item reworded: investigation closed (D-079)"
+    },
+    {
+      "date": "2026-12-06T15:56:40.853Z",
+      "by": "Owner",
+      "what": "Publication (post): Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T15:56:50.534Z",
+      "by": "Owner",
+      "what": "Planned \"Editorial post\": Draft → Approved"
     }
   ],
   "conceptBy": "owner",
@@ -380,7 +391,7 @@
         "jp": "そのままの自分で。",
         "by": "owner"
       },
-      "status": "draft",
+      "status": "approved",
       "note": "Busy painting: Band layout (D-052)"
     },
     {
