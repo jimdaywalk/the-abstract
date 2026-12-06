@@ -115,9 +115,13 @@
       "date": "2026-12-06T13:03:45.603Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:14.350Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
     }
   ],
-  "awaiting": "Master assigned from recovered evidence (D-073); artwork status unchanged. The same painting is 02’s master: decide D-074.",
   "provenance": {
     "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
     "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
@@ -219,8 +223,15 @@
     ],
     "refinement": [],
     "discrepancies": [
-      "Master assigned from recovered evidence (D-073). The same painting is 02’s approved master: owner decision needed (D-074)",
-      "The session lists krea-bf9bc794 (07) and krea-0fef7401 (01), probably uploaded technique references"
-    ]
+      "The session lists krea-bf9bc794 (07) and krea-0fef7401 (01), probably uploaded technique references",
+      "The earlier 02 masters m001 and m002 (archived) are this painting; 02 now has its own (D-074)"
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "Anatomical collage with a large central multicoloured silhouette (owner’s description)",
+      "file": "krea-c24f638f / IMG_2539 upscale (ChatGPT: IMG_2539(1).jpeg)",
+      "method": "Visual check against the local master and the recovered prompt"
+    }
   }
 }

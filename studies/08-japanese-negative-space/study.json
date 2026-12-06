@@ -272,6 +272,11 @@
       "date": "2026-12-06T13:03:45.692Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:14.470Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -424,6 +429,13 @@
     "discrepancies": [
       "Several “master” filenames in the session; the owner’s approval is not mapped to one of them",
       "ref-001 (krea-25ed09c6) is now also 03’s master; it stays here as a reference"
-    ]
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "Mostly empty linen with two small asymmetrical areas of colour and arcs",
+      "file": "IMG_2477 / IMG_2532 upscale",
+      "method": "File named in the session record plus visual check"
+    }
   }
 }

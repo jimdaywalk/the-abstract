@@ -130,6 +130,11 @@
       "date": "2026-12-06T13:03:45.627Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:14.387Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
     }
   ],
   "conceptBy": "owner",
@@ -254,7 +259,16 @@
     ],
     "refinement": [],
     "discrepancies": [
-      "Master 928 × 1152: no upscale yet"
-    ]
+      "Master 928 × 1152: no upscale yet",
+      "IMG_2551.jpeg (named by the owner as 06) has not been received; the library still holds only the 928 × 1152 master"
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "Four broken rings with repeating zigzags (owner’s description)",
+      "file": "krea-faee70df; IMG_2551.jpeg named by the owner but not received",
+      "method": "Visual check of the local master",
+      "pendingFile": "IMG_2551.jpeg (not received: size, and whether it is an upscale, unknown)"
+    }
   }
 }

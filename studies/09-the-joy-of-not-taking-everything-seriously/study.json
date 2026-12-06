@@ -130,6 +130,11 @@
       "date": "2026-12-06T13:03:45.729Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:14.513Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -251,6 +256,13 @@
     "discrepancies": [
       "Master 1824 × 2288: no upscale yet",
       "Its session lists krea-bf9bc794 (07) and krea-25ed09c6 (03), probably uploaded references"
-    ]
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "Three figures and a ladder, PLEASE USE THE STAIRS crossed out",
+      "file": "krea-4913631e",
+      "method": "Visual check against the local master and the recovered prompt"
+    }
   }
 }

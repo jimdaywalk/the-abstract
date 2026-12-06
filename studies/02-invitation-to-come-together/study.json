@@ -33,7 +33,7 @@
       "meaning": "No hierarchy, no velvet rope"
     }
   ],
-  "master": "masters/ta-02-invitation-to-come-together-master-v002.png",
+  "master": "masters/ta-02-invitation-to-come-together-master-v003.png",
   "masters": [
     {
       "m": 1,
@@ -51,7 +51,17 @@
       "from": 2,
       "date": "2026-12-06",
       "sha256": "9e00e21d2b8707c1c54cb5365e18825ef94bb439e816c6d019a6f67ae6b2d53f",
-      "note": "Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master"
+      "note": "Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master",
+      "superseded": "2026-12-06",
+      "supersededBy": 3
+    },
+    {
+      "m": 3,
+      "file": "masters/ta-02-invitation-to-come-together-master-v003.png",
+      "from": 4,
+      "date": "2026-12-06",
+      "sha256": "e10bee9ebdbf8f1ed05d28ea5c0223e0b8de0aa95ce12b2f739611c5550820b9",
+      "note": "Owner identified IMG_2540 as Study 02 (D-074). The earlier masters (krea-c24f638f, now Study 05) stay archived. Artwork status unchanged"
     }
   ],
   "versions": [
@@ -74,6 +84,26 @@
       "sha256": "9e00e21d2b8707c1c54cb5365e18825ef94bb439e816c6d019a6f67ae6b2d53f",
       "prompt": null,
       "note": "Owner upload 2026-12-06 (IMG_2539.png): 3712 x 4608, 4x upscale of the master painting. Checked: lettering and faces unchanged, no artefacts"
+    },
+    {
+      "v": 3,
+      "file": "variations/ta-02-invitation-to-come-together-v003.png",
+      "date": "2026-12-06",
+      "source": "Krea (copied from 02 ref-001)",
+      "sourceName": "krea-64343813-bb22-4650-b265-a2d196670acd.png",
+      "sha256": "1d630a3e44b7b664991292d5ff66136037bb09aae15c4147ad5ed2be956e5ae6",
+      "prompt": null,
+      "note": "The owner identified this painting as Study 02 (five expressive figures, a central multicoloured abstract face). Same file as ref-001, which stays a reference (D-074)"
+    },
+    {
+      "v": 4,
+      "file": "variations/ta-02-invitation-to-come-together-v004.png",
+      "date": "2026-12-06",
+      "source": "Krea (upscale)",
+      "sourceName": "IMG_2540.png",
+      "sha256": "e10bee9ebdbf8f1ed05d28ea5c0223e0b8de0aa95ce12b2f739611c5550820b9",
+      "prompt": null,
+      "note": "Owner upload 2026-12-06 (IMG_2540; ChatGPT copy IMG_2540(1).jpeg). 3712 × 4608: checked as the 4x upscale of v003, mean pixel difference 0.11/255 at reduced size"
     }
   ],
   "references": [
@@ -285,6 +315,31 @@
       "date": "2026-12-06T13:03:45.497Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:09.747Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Imported variation v003 from Krea (copied from 02 ref-001): The owner identified this painting as Study 02 (five expressive figures, a central multicoloured abstract face). Same file as ref-001, which stays a reference (D-074)"
+    },
+    {
+      "date": "2026-12-06T13:46:14.102Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Imported variation v004 from Krea (upscale): Owner upload 2026-12-06 (IMG_2540; ChatGPT copy IMG_2540(1).jpeg). 3712 × 4608: checked as the 4x upscale of v003, mean pixel difference 0.11/255 at reduced size"
+    },
+    {
+      "date": "2026-12-06T13:46:14.154Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Master m003 made from variation v004: Owner identified IMG_2540 as Study 02 (D-074). The earlier masters (krea-c24f638f, now Study 05) stay archived. Artwork status unchanged"
+    },
+    {
+      "date": "2026-12-06T13:46:14.241Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T13:46:39.215Z",
+      "by": "Claude",
+      "what": "Provenance: duplicate open item removed"
     }
   ],
   "conceptBy": "owner",
@@ -360,8 +415,8 @@
     "masterVerification": {
       "status": "unverified",
       "date": "2026-12-06",
-      "method": "Visual comparison with every recovered prompt",
-      "note": "The current master (krea-c24f638f, upscale IMG_2539) matches the Study 05 prompt (five expressive symbols: anatomical drawing, silhouette, mask, charcoal figure, abstract form), not an 02 prompt. It is now also 05’s master (D-073)."
+      "method": "Pixel comparison of the upscale with the 928 × 1152 original; no session record names either file",
+      "note": "IMG_2540 is the 4x upscale of krea-64343813 (mean difference 0.11/255). No recovered session lists krea-64343813, so the file cannot be checked against a session record."
     },
     "sessions": [
       {
@@ -386,7 +441,15 @@
     "refinement": [],
     "correction": "An earlier handoff note (THE-ABSTRACT-full-update-2026-12-06.md, outside the project) mapped the Krea chat “NYC Neo-Expressionism” to 02. That was wrong: it is the Study 05 session.",
     "discrepancies": [
-      "The approved 02 master appears to be a Study 05 generation; the same painting is now the master of 02 and 05. Owner decision needed (D-074)"
-    ]
+      "krea-64343813 is not named in any recovered session. Its five-symbol structure resembles the 05 prompt, so it may come from the NYC Neo-Expressionism session, but nothing records that and no prompt is assigned",
+      "The same painting is also kept as ref-001 (it was first supplied as the technique reference for 02’s brief)"
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "Five expressive figures and a central multicoloured abstract face (owner’s description)",
+      "file": "krea-64343813 / IMG_2540 upscale (ChatGPT: IMG_2540(1).jpeg)",
+      "method": "Owner identification; IMG_2540 checked against krea-64343813 pixel by pixel"
+    }
   }
 }

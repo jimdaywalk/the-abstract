@@ -74,9 +74,10 @@ export function writeTracker() {
   const mp = (s) => (s.master ? MASTER_PROMPT[pv(s).masterPrompt] || 'Unconfirmed' : '–');
   const mv = (s) => (s.master ? MASTER_CHECK[pv(s).masterVerification?.status] || 'Not verified' : '–');
   const pubAll = (s) => [...new Set(PUB_FORMATS.map((f) => pub(s, f)))].join(' / ');
+  const ident = (s) => (pv(s).identification ? `Provisional${pv(s).identification.pendingFile ? ' (file pending)' : ''}` : '–');
   const master = (s) => (s.master ? `${s.master.split('/').pop()}` : '**none**');
-  const suppRows = supp.map((s) => `| ${s.number} | ${s.title} | ${s.category || '–'} | **${ART_STATUS[s.status]}** | ${master(s)} | ${mv(s)} | ${upscaleState(s).label} | ${rec(s)} | ${mp(s)} | ${pubAll(s)} | ${plans(s)} |`);
-  const rows = core.map((s) => `| ${s.number} | ${s.title} | **${ART_STATUS[s.status]}** | ${master(s)} | ${mv(s)} | ${upscaleState(s).label} | ${rec(s)} | ${mp(s)} | ${pubAll(s)} | ${plans(s)} |`);
+  const suppRows = supp.map((s) => `| ${s.number} | ${s.title} | ${s.category || '–'} | **${ART_STATUS[s.status]}** | ${ident(s)} | ${master(s)} | ${mv(s)} | ${upscaleState(s).label} | ${rec(s)} | ${mp(s)} | ${pubAll(s)} | ${plans(s)} |`);
+  const rows = core.map((s) => `| ${s.number} | ${s.title} | **${ART_STATUS[s.status]}** | ${ident(s)} | ${master(s)} | ${mv(s)} | ${upscaleState(s).label} | ${rec(s)} | ${mp(s)} | ${pubAll(s)} | ${plans(s)} |`);
   const todo = all.flatMap((s) => [
     s.awaiting ? `- ${s.number}: ${s.awaiting}` : null,
     s.resolutionNote ? `- ${s.number}: ${s.resolutionNote}` : null,
@@ -93,16 +94,16 @@ the recovered session record), **upscale** (master long side 3000 px or more), *
 master file) and **publication** (post / story / reel). Nothing is published from here.
 Recovered prompts are historical and are not used for new generations.
 
-| # | Study | Artwork approval | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
-|---|---|---|---|---|---|---|---|---|---|
+| # | Study | Artwork approval | Painting identified | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
+|---|---|---|---|---|---|---|---|---|---|---|
 ${rows.join('\n')}
 
 ## Supplementary artwork
 
 Strong unused generations kept for future campaigns (\`studies/supplementary/\`), separate from the nine studies.
 
-${suppRows.length ? `| # | Artwork | Category | Artwork approval | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
-|---|---|---|---|---|---|---|---|---|---|---|
+${suppRows.length ? `| # | Artwork | Category | Artwork approval | Painting identified | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
+|---|---|---|---|---|---|---|---|---|---|---|---|
 ${suppRows.join('\n')}` : 'None yet.'}
 
 ## Open items

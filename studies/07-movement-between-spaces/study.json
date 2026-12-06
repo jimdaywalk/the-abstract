@@ -121,6 +121,11 @@
       "date": "2026-12-06T13:03:45.666Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:14.426Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
     }
   ],
   "provenance": {
@@ -264,6 +269,13 @@
       "krea-bf9bc794 is not in its own session file list; the only named file there (krea-dc047004) is not in the library",
       "Refinement prompts not retained",
       "Master 1824 × 2288: no upscale yet"
-    ]
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "A roughly painted staircase in red, yellow and blue",
+      "file": "krea-bf9bc794",
+      "method": "Visual check against the local master and the recovered prompt"
+    }
   }
 }

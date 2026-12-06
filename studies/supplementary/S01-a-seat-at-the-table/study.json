@@ -186,6 +186,11 @@
       "date": "2026-12-06T13:03:45.757Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:14.553Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
     }
   ],
   "purpose": "Strong unused Krea generation kept for future campaigns: food collaborator announcements, the FOOD slot and hospitality content",
@@ -281,7 +286,14 @@
     "refinement": [],
     "discrepancies": [
       "Prompt provenance likely shared with 01, unconfirmed"
-    ]
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "Figures sharing food and drink around a table",
+      "file": "krea-7cee9b49 / IMG_2537 upscale",
+      "method": "Visual check; shared provenance with 01 unconfirmed"
+    }
   },
   "collection": "supplementary"
 }

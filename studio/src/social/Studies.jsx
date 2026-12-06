@@ -381,6 +381,7 @@ function Provenance({ s }) {
   return (
     <Section title="Provenance">
       <dl className="st-sym">
+        {p.identification && <><dt>Identification</dt><dd>Provisional: {p.identification.description}. File: {p.identification.file}. {p.identification.method}.{p.identification.pendingFile ? ' Pending: ' + p.identification.pendingFile + '.' : ''}</dd></>}
         <dt>Prompt recovery</dt><dd>{REC[p.promptRecovery]}</dd>
         <dt>Master prompt</dt><dd>{MP[p.masterPrompt]}. {p.masterPromptNote}</dd>
         <dt>Master verification</dt><dd>{MV[p.masterVerification?.status]}. {p.masterVerification?.note}</dd>

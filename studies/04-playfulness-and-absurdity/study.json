@@ -175,6 +175,11 @@
       "date": "2026-12-06T13:03:45.579Z",
       "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
       "what": "Provenance: notes tidied"
+    },
+    {
+      "date": "2026-12-06T13:46:14.310Z",
+      "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
+      "what": "Provisional identification recorded"
     }
   ],
   "conceptBy": "owner",
@@ -362,6 +367,13 @@
     "discrepancies": [
       "The refinement’s source IMG_2524.png and the named output krea-b944c695 are not in the library",
       "The prompt that produced the refined source painting is unknown"
-    ]
+    ],
+    "identification": {
+      "status": "provisional",
+      "date": "2026-12-06",
+      "description": "A huge black block balanced on a small banana, three handwritten annotations",
+      "file": "IMG_2527 / krea-51da0715 / IMG_2541 upscale",
+      "method": "Visual check of the local master"
+    }
   }
 }
