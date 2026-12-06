@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE ABSTRACT. — Tokyo After Dark</title>
+  <meta name="description" content="THE ABSTRACT. Same city. Different world. An experiment in getting people together in Tokyo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --charcoal: #151515;
+      --charcoal-elevated: #1c1b1a;
+      --ivory: #E5D0A8;
+      --ivory-muted: rgba(229, 208, 168, 0.72);
+      --ivory-jp: rgba(229, 208, 168, 0.68);
+      --ivory-faint: rgba(229, 208, 168, 0.14);
+      --vermilion: #B83F2D;
+      --indigo: #294768;
+      --ochre: #CBA34C;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--charcoal);
+      color: var(--ivory);
+    }
+
+    body {
+      background-color: var(--charcoal);
+      color: var(--ivory);
+      font-family: 'IBM Plex Mono', monospace;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      position: relative;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* ================= BILINGUAL TYPOGRAPHY ================= */
+    .jp {
+      display: block;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-weight: 400;
+      color: var(--ivory-jp);
+      letter-spacing: 0.05em;
+      text-transform: none;
+      line-height: 1.75;
+      line-break: strict;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      font-feature-settings: "palt" 1;
+      text-wrap: pretty;
+    }
+
+    .jp-chunk {
+      display: inline-block;
+    }
+
+    .jp-line {
+      display: block;
+    }
+
+    .btn-label-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      line-height: 1.15;
+    }
+
+    .btn-label-stack .jp {
+      font-size: 0.72em;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      line-height: 1.3;
+    }
+
+    /* ================= HEADER ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      width: 100%;
+      background-color: var(--charcoal);
+      border-bottom: 1px solid var(--ivory-faint);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+    }
+
+    /* Distinctive Typographic Wordmark incorporating the period */
+    .brand-wordmark {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.04em;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      padding: 6px 8px 6px 0;
+      white-space: nowrap;
+      transition: color 220ms var(--ease-out);
+    }
+
+    .brand-wordmark .wm-the {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--ivory-muted);
+      margin-right: 4px;
+      transform: translateY(-2px);
+    }
+
+    .brand-wordmark .wm-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--vermilion);
+      margin-left: 2px;
+      transition: transform 280ms var(--ease-spring), background-color 220ms ease;
+    }
+
+    .brand-wordmark:hover .wm-dot,
+    .brand-wordmark:focus-visible .wm-dot {
+      transform: scale(1.45);
+      background-color: var(--ochre);
+    }
+
+    .brand-wordmark:focus-visible {
+      outline: 1px solid var(--ochre);
+      outline-offset: 4px;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-ig-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 5px 12px;
+      border: 1px solid var(--ivory-faint);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      white-space: nowrap;
+      transition: border-color 200ms ease, color 200ms ease, background-color 200ms ease;
+    }
+
+    .header-ig-link:hover,
+    .header-ig-link:focus-visible {
+      border-color: var(--ochre);
+      color: var(--ochre);
+      background-color: rgba(203, 163, 76, 0.06);
+      outline: none;
+    }
+
+    .header-ig-link:hover .arrow-icon {
+      transform: translate(2px, -2px);
+    }
+
+    .menu-wrap {
+      position: relative;
+    }
+
+    .menu-btn {
+      width: 40px;
+      height: 40px;
+      background: var(--charcoal);
+      border: 1px solid var(--ivory-faint);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 200ms ease, background-color 200ms ease;
+    }
+
+    .menu-btn:hover,
+    .menu-btn:focus-visible {
+      border-color: var(--ochre);
+      outline: none;
+    }
+
+    .menu-btn svg {
+      width: 19px;
+      height: 19px;
+      display: block;
+    }
+
+    .menu-panel {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      width: 248px;
+      background: var(--charcoal-elevated);
+      border: 1px solid var(--ivory-faint);
+      padding: 6px 0;
+      opacity: 0;
+      transform: translateY(-8px);
+      pointer-events: none;
+      transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out);
+    }
+
+    .menu-panel.is-open {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .menu-link {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 2px;
+      padding: 10px 20px;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      transition: background-color 160ms ease, color 160ms ease, padding-left 200ms var(--ease-out);
+    }
+
+    .menu-link .jp {
+      font-size: 9.5px;
+      letter-spacing: 0.06em;
+      line-height: 1.4;
+    }
+
+    .menu-link:hover,
+    .menu-link:focus-visible {
+      background-color: rgba(229, 208, 168, 0.06);
+      color: var(--ochre);
+      padding-left: 26px;
+      outline: none;
+    }
+
+    .menu-link:hover .jp,
+    .menu-link:focus-visible .jp {
+      color: var(--ochre);
+    }
+
+    /* ================= SHARED LAYOUT ================= */
+    .section {
+      position: relative;
+      width: 100%;
+      padding: 72px 20px;
+      overflow: hidden;
+      scroll-margin-top: 68px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ochre);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background-color: var(--vermilion);
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .eyebrow-stack {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .eyebrow .jp {
+      font-size: 9.5px;
+      letter-spacing: 0.08em;
+      line-height: 1.4;
+    }
+
+    .cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 22px;
+      background-color: var(--ivory);
+      color: var(--charcoal);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out), transform 180ms ease;
+    }
+
+    .cta-primary .jp {
+      color: rgba(21, 21, 21, 0.72);
+      transition: color 220ms var(--ease-out);
+    }
+
+    .cta-primary:hover,
+    .cta-primary:focus-visible {
+      background-color: var(--vermilion);
+      color: var(--ivory);
+      outline: none;
+    }
+
+    .cta-primary:hover .jp,
+    .cta-primary:focus-visible .jp {
+      color: rgba(229, 208, 168, 0.88);
+    }
+
+    .cta-primary:active {
+      transform: translateY(1px);
+    }
+
+    .cta-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 11px 20px;
+      border: 1px solid var(--ivory-faint);
+      color: var(--ivory);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: border-color 220ms var(--ease-out), color 220ms var(--ease-out), background-color 200ms ease;
+    }
+
+    .cta-secondary:hover,
+    .cta-secondary:focus-visible {
+      border-color: var(--ochre);
+      color: var(--ochre);
+      background-color: rgba(203, 163, 76, 0.06);
+      outline: none;
+    }
+
+    .arrow-icon {
+      display: inline-block;
+      transition: transform 220ms var(--ease-out);
+    }
+
+    .cta-primary:hover .arrow-icon,
+    .cta-secondary:hover .arrow-icon,
+    .footer-link:hover .arrow-icon {
+      transform: translate(3px, -3px);
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero-section {
+      min-height: calc(100svh - 65px);
+      display: flex;
+      align-items: center;
+      padding-top: 36px;
+      padding-bottom: 56px;
+    }
+
+    .hero-stage {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    /* Artwork integrated directly into opening viewport (stationary unless scrolling) */
+    .hero-artwork-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      aspect-ratio: 1 / 1;
+      margin: -12px auto -32px;
+      z-index: 1;
+    }
+
+    .artwork-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
+    }
+
+    .art-piece {
+      transform-box: fill-box;
+      transform-origin: center;
+      will-change: transform, opacity;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 4;
+      max-width: 560px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ochre);
+      margin-bottom: 14px;
+    }
+
+    .hero-kicker::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background-color: var(--vermilion);
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .hero-kicker .jp {
+      font-size: 9.5px;
+      letter-spacing: 0.08em;
+      line-height: 1.45;
+    }
+
+    .hero-wordmark {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(3.35rem, 13.5vw, 6.4rem);
+      line-height: 0.88;
+      font-weight: 700;
+      letter-spacing: -0.045em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      margin-bottom: 20px;
+    }
+
+    .wordmark-line-wrap {
+      display: block;
+      overflow: hidden;
+    }
+
+    .wordmark-line {
+      display: block;
+    }
+
+    .hero-period {
+      color: var(--vermilion);
+      display: inline-block;
+    }
+
+    .hero-lead {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.25rem, 4.2vw, 1.75rem);
+      font-weight: 500;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      color: var(--ochre);
+      margin-bottom: 22px;
+    }
+
+    .hero-lead .jp {
+      font-size: 0.66em;
+      margin-top: 6px;
+      line-height: 1.55;
+    }
+
+    .hero-poetic {
+      font-size: 13px;
+      line-height: 1.75;
+      color: var(--ivory-muted);
+      border-left: 2px solid var(--vermilion);
+      padding-left: 14px;
+      margin-bottom: 30px;
+      max-width: 460px;
+    }
+
+    .hero-poetic p {
+      margin: 0;
+    }
+
+    .hero-poetic .jp {
+      font-size: 11px;
+      line-height: 1.85;
+      margin-top: 10px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* ================= SCROLLING TEXT BANNER ================= */
+    .scrolling-banner {
+      width: 100%;
+      overflow: hidden;
+      padding: 13px 0;
+      background-color: var(--indigo);
+      color: var(--ivory);
+      position: relative;
+      z-index: 5;
+    }
+
+    .scrolling-banner-track {
+      display: flex;
+      width: max-content;
+      animation: bannerMarquee 36s linear infinite;
+      will-change: transform;
+    }
+
+    .scrolling-banner-group {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .scrolling-banner-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 36px;
+      padding-right: 36px;
+      white-space: nowrap;
+    }
+
+    .banner-phrase-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    .banner-phrase-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      font-style: normal;
+      font-variant: normal;
+      line-height: 1.1;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      white-space: nowrap;
+      display: block;
+    }
+
+    .banner-phrase-jp {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.5px;
+      font-weight: 400;
+      font-style: normal;
+      font-variant: normal;
+      line-height: 1.2;
+      letter-spacing: 0.08em;
+      color: rgba(229, 208, 168, 0.78);
+      white-space: nowrap;
+      display: block;
+    }
+
+    .scrolling-banner-dot {
+      width: 6px;
+      height: 6px;
+      background-color: var(--ochre);
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    @keyframes bannerMarquee {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    /* ================= NEXT EVENT SECTION ================= */
+    .event-section {
+      padding-top: 84px;
+      padding-bottom: 84px;
+    }
+
+    .event-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .poster-stage {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    .poster-backdrop {
+      position: absolute;
+      inset: 14px -10px -14px 14px;
+      background-color: var(--vermilion);
+      z-index: 0;
+      transition: transform 420ms var(--ease-out);
+    }
+
+    .poster-stage:hover .poster-backdrop {
+      transform: translate(6px, 6px);
+    }
+
+    .poster-frame {
+      position: relative;
+      z-index: 1;
+      aspect-ratio: 3 / 4;
+      background-color: var(--charcoal-elevated);
+      overflow: hidden;
+    }
+
+    .poster-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 600ms var(--ease-out);
+    }
+
+    .poster-stage:hover .poster-img {
+      transform: scale(1.03);
+    }
+
+    .poster-badge {
+      position: absolute;
+      top: -16px;
+      left: -12px;
+      z-index: 3;
+      background-color: var(--ochre);
+      color: var(--charcoal);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      transform: rotate(-3deg);
+      line-height: 1.15;
+      text-align: center;
+    }
+
+    .poster-badge .jp {
+      font-size: 8.5px;
+      color: rgba(21, 21, 21, 0.78);
+      font-weight: 500;
+      margin-top: 2px;
+      line-height: 1.15;
+    }
+
+    .event-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-headline {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.15rem, 7vw, 3.6rem);
+      line-height: 0.96;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      margin-bottom: 32px;
+    }
+
+    .section-headline .accent-dot {
+      color: var(--vermilion);
+    }
+
+    .section-headline .jp {
+      font-size: clamp(0.85rem, 2.2vw, 1.1rem);
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      margin-top: 10px;
+      line-height: 1.5;
+    }
+
+    .event-details {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-bottom: 34px;
+    }
+
+    .event-detail-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--ivory-faint);
+    }
+
+    .event-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ochre);
+    }
+
+    .event-label .jp {
+      font-size: 9.5px;
+      margin-top: 2px;
+      line-height: 1.4;
+    }
+
+    .event-value {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.15rem, 3.5vw, 1.5rem);
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: var(--ivory);
+      text-align: right;
+      line-height: 1.15;
+    }
+
+    .event-value .jp {
+      font-size: 0.65em;
+      margin-top: 3px;
+      text-align: right;
+      line-height: 1.4;
+    }
+
+    .event-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* ================= LINEUP SECTION ================= */
+    .lineup-section {
+      padding-top: 64px;
+      padding-bottom: 72px;
+    }
+
+    .lineup-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .lineup-art-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 4 / 5;
+      margin: 0 auto;
+    }
+
+    .lineup-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .lineup-item {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 0;
+      cursor: default;
+      width: fit-content;
+      transition: transform 280ms var(--ease-out);
+    }
+
+    .lineup-item:hover {
+      transform: translateX(12px);
+    }
+
+    .lineup-mark {
+      width: 10px;
+      height: 10px;
+      background-color: var(--vermilion);
+      flex-shrink: 0;
+      transition: transform 280ms var(--ease-spring), background-color 220ms ease;
+    }
+
+    .lineup-item:nth-child(2n) .lineup-mark {
+      background-color: var(--ochre);
+      border-radius: 50%;
+    }
+
+    .lineup-item:nth-child(3n) .lineup-mark {
+      background-color: var(--indigo);
+      transform: rotate(45deg);
+    }
+
+    .lineup-item:hover .lineup-mark {
+      transform: scale(1.45) rotate(12deg);
+      background-color: var(--ivory);
+    }
+
+    .lineup-name-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .lineup-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.9rem, 6.5vw, 3.35rem);
+      line-height: 1.04;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      transition: color 220ms ease;
+    }
+
+    .lineup-name-wrap .jp {
+      font-size: clamp(0.75rem, 2vw, 0.92rem);
+      letter-spacing: 0.08em;
+      line-height: 1.4;
+    }
+
+    .lineup-item:hover .lineup-name {
+      color: var(--ochre);
+    }
+
+    /* Dedicated VJ & Food Entries beneath DJ Lineup */
+    .vj-block,
+    .food-block {
+      margin-top: 34px;
+      padding-top: 24px;
+      border-top: 1px solid var(--ivory-faint);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      max-width: 440px;
+    }
+
+    .food-block {
+      margin-top: 24px;
+    }
+
+    .vj-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .food-meta {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+
+    .vj-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 11px;
+      background-color: var(--indigo);
+      color: var(--ivory);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .vj-meta .jp,
+    .food-meta .jp {
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+    }
+
+    .vj-value {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+    }
+
+    .vj-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.35rem, 4vw, 1.9rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ochre);
+      line-height: 1.05;
+    }
+
+    .food-sub {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ivory-muted);
+      line-height: 1.3;
+    }
+
+    .vj-value .jp {
+      font-size: 9.5px;
+      line-height: 1.3;
+    }
+
+    /* ================= ABOUT SECTION ================= */
+    .about-section {
+      padding-top: 72px;
+      padding-bottom: 84px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .about-copy {
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .about-lead {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.65rem, 5vw, 2.75rem);
+      line-height: 1.18;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--ivory);
+    }
+
+    .about-lead .about-brand {
+      color: var(--ochre);
+    }
+
+    .about-lead .jp {
+      font-size: clamp(0.95rem, 2.3vw, 1.18rem);
+      font-weight: 400;
+      margin-top: 10px;
+      line-height: 1.75;
+    }
+
+    .about-body {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.15rem, 3.2vw, 1.55rem);
+      line-height: 1.45;
+      font-weight: 400;
+      color: var(--ivory-muted);
+    }
+
+    .about-body .jp {
+      font-size: 0.68em;
+      margin-top: 8px;
+      line-height: 1.8;
+    }
+
+    .about-punch {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      display: inline-block;
+      padding: 12px 18px;
+      background-color: var(--indigo);
+      width: fit-content;
+    }
+
+    .about-punch .jp {
+      font-size: 11px;
+      color: rgba(229, 208, 168, 0.84);
+      margin-top: 5px;
+      line-height: 1.55;
+    }
+
+    .about-art-wrap {
+      width: 100%;
+      max-width: 300px;
+      aspect-ratio: 1 / 1;
+      margin: 0 auto;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      padding: 56px 20px 44px;
+      background-color: var(--charcoal-elevated);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-wordmark {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.2rem, 8vw, 4.25rem);
+      line-height: 0.95;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      color: var(--ivory);
+    }
+
+    .footer-wordmark .accent-dot {
+      color: var(--vermilion);
+    }
+
+    .footer-made {
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ochre);
+    }
+
+    .footer-made .jp {
+      font-size: 10px;
+      margin-top: 3px;
+      line-height: 1.4;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--ivory-faint);
+    }
+
+    .footer-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--vermilion);
+      transition: color 200ms ease, border-color 200ms ease;
+    }
+
+    .footer-link .btn-label-stack .jp {
+      font-size: 9.5px;
+    }
+
+    .footer-link:hover,
+    .footer-link:focus-visible {
+      color: var(--ochre);
+      border-color: var(--ochre);
+      outline: none;
+    }
+
+    .footer-link:hover .jp,
+    .footer-link:focus-visible .jp {
+      color: var(--ochre);
+    }
+
+    /* ================= ANIMATION STATES ================= */
+    .anim-ready .art-piece {
+      opacity: 0;
+      transform: translateY(22px) scale(0.95);
+    }
+
+    .anim-ready .art-piece.is-in {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      transition: opacity 720ms var(--ease-out), transform 720ms var(--ease-out);
+    }
+
+    .anim-ready .wordmark-line {
+      transform: translateY(108%);
+    }
+
+    .anim-ready .wordmark-line.is-in {
+      transform: translateY(0);
+      transition: transform 680ms var(--ease-out);
+    }
+
+    .anim-ready .fade-up {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    .anim-ready .fade-up.is-in {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 560ms var(--ease-out), transform 560ms var(--ease-out);
+    }
+
+    /* ================= KINETIC SCULPTURE (SCROLL-DRIVEN ONLY) ================= */
+    .kinetic-piece {
+      transform-box: fill-box;
+      transform-origin: center;
+      will-change: transform;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (min-width: 768px) {
+      .site-header {
+        padding: 14px 40px;
+      }
+
+      .brand-wordmark {
+        font-size: 17px;
+      }
+
+      .header-right {
+        gap: 14px;
+      }
+
+      .header-ig-link {
+        padding: 5px 14px;
+      }
+
+      .section {
+        padding: 108px 40px;
+      }
+
+      .hero-section {
+        padding-top: 56px;
+        padding-bottom: 72px;
+      }
+
+      .hero-stage {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 32px;
+      }
+
+      .hero-copy {
+        order: 1;
+      }
+
+      .hero-artwork-wrap {
+        order: 2;
+        max-width: 540px;
+        margin: 0 0 0 -36px;
+      }
+
+      .event-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 64px;
+      }
+
+      .lineup-layout {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 64px;
+      }
+
+      .lineup-art-wrap {
+        order: 2;
+        margin: 0 0 0 auto;
+      }
+
+      .lineup-content {
+        order: 1;
+      }
+
+      .about-grid {
+        grid-template-columns: 1.35fr 0.65fr;
+        gap: 64px;
+      }
+
+      .about-art-wrap {
+        margin: 0 0 0 auto;
+      }
+
+      .site-footer {
+        padding: 72px 40px 56px;
+      }
+
+      .footer-top {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+
+      .footer-made {
+        text-align: right;
+      }
+    }
+
+    @media (min-width: 1100px) {
+      .hero-artwork-wrap {
+        margin-left: -48px;
+      }
+      .event-grid {
+        gap: 88px;
+      }
+      .lineup-layout {
+        gap: 88px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .anim-ready .art-piece,
+      .anim-ready .wordmark-line,
+      .anim-ready .fade-up {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .scrolling-banner-track,
+      .kinetic-piece {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <a href="#top" class="brand-wordmark" aria-label="THE ABSTRACT. Home">
+      <span class="wm-the">THE</span>ABSTRACT<span class="wm-dot" aria-hidden="true"></span>
+    </a>
+
+    <div class="header-right">
+      <a href="https://www.instagram.com/theabstract.jp/" target="_blank" rel="noopener noreferrer" class="header-ig-link">
+        <span>INSTAGRAM</span>
+        <span class="arrow-icon" aria-hidden="true">↗</span>
+      </a>
+
+      <div class="menu-wrap">
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="15" y2="17"></line>
+          </svg>
+        </button>
+
+        <nav class="menu-panel" id="menuPanel" aria-label="Primary navigation">
+          <a href="#next-gathering" class="menu-link">
+            <span>Next Happening</span>
+            <span class="jp" lang="ja">次回の開催</span>
+          </a>
+          <a href="#lineup" class="menu-link">
+            <span>Sound &amp; Selectors</span>
+            <span class="jp" lang="ja">音楽とセレクター</span>
+          </a>
+          <a href="#about" class="menu-link">
+            <span>About</span>
+            <span class="jp" lang="ja">この場所について</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="section hero-section" aria-label="Introduction">
+      <div class="container">
+        <div class="hero-stage">
+          <!-- Geometric Artwork (stationary unless scrolling) -->
+          <div class="hero-artwork-wrap" id="heroArtwork" role="img" aria-label="Abstract geometric artwork in dusty brick red, subdued blue, aged mustard, and warm cream">
+            <svg class="artwork-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Dusty brick red angled plane -->
+              <g class="art-piece" data-parallax="0.06">
+                <polygon points="58,116 402,68 380,224 90,284" fill="#B83F2D" />
+              </g>
+
+              <!-- Subdued blue architectural arc -->
+              <g class="art-piece" data-parallax="-0.05">
+                <path d="M312 150 C414 150 464 222 464 328 L364 328 C364 264 342 224 312 210 Z" fill="#294768" />
+              </g>
+
+              <!-- Aged mustard trapezoid block -->
+              <g class="art-piece" data-parallax="0.08">
+                <polygon points="72,344 218,344 206,448 104,448" fill="#CBA34C" />
+              </g>
+
+              <!-- Subdued blue counterweight -->
+              <g class="art-piece" data-parallax="-0.03">
+                <path d="M218 308 L296 308 C318 338 304 388 218 408 Z" fill="#294768" />
+              </g>
+
+              <!-- Warm cream angular crown-like motif -->
+              <g class="art-piece" data-parallax="-0.07">
+                <path d="M138 54 L204 126 L256 34 L296 122 L360 64 L354 206 L142 206 Z M174 172 L320 172 L322 128 L274 158 L254 108 L216 164 L172 122 Z" fill="#E5D0A8" fill-rule="evenodd" />
+              </g>
+
+              <!-- Warm cream circular disc -->
+              <g class="art-piece" data-parallax="0.04">
+                <circle cx="304" cy="252" r="44" fill="#E5D0A8" />
+              </g>
+
+              <!-- Warm cream stepped path -->
+              <g class="art-piece" data-parallax="-0.04">
+                <path d="M464 328 L364 328 L364 378 L310 378 L310 426 L252 426 L252 466 L224 466 L224 398 L282 398 L282 350 L334 350 L334 298 L464 298 Z" fill="#E5D0A8" />
+              </g>
+
+              <!-- Expressive gestural marks -->
+              <g class="art-piece" data-parallax="0.05">
+                <rect x="30" y="216" width="68" height="22" fill="#E5D0A8" />
+                <rect x="24" y="286" width="130" height="24" fill="#E5D0A8" />
+              </g>
+
+              <!-- Dusty brick red grounding accent -->
+              <g class="art-piece" data-parallax="0.02">
+                <polygon points="154,466 224,418 224,466" fill="#B83F2D" />
+              </g>
+            </svg>
+          </div>
+
+          <div class="hero-copy">
+            <div class="hero-kicker fade-up">
+              <span class="eyebrow-stack">
+                <span>TOKYO AFTER DARK.</span>
+                <span class="jp" lang="ja"><span class="jp-chunk">夜の東京、</span><span class="jp-chunk">その先へ。</span></span>
+              </span>
+            </div>
+            <h1 class="hero-wordmark">
+              <span class="wordmark-line-wrap"><span class="wordmark-line">THE</span></span>
+              <span class="wordmark-line-wrap"><span class="wordmark-line">ABSTRACT<span class="hero-period">.</span></span></span>
+            </h1>
+            <p class="hero-lead fade-up">
+              Same city. Different world.
+              <span class="jp" lang="ja"><span class="jp-chunk">同じ街、</span><span class="jp-chunk">ちがう世界。</span></span>
+            </p>
+
+            <div class="hero-poetic fade-up">
+              <p>
+                Familiar faces. Unfamiliar sounds.<br>
+                Old friends. New friends.<br>
+                Somewhere you’ve never been before.
+              </p>
+              <span class="jp" lang="ja">
+                <span class="jp-line"><span class="jp-chunk">見慣れた顔、</span><span class="jp-chunk">聴き慣れない音。</span></span>
+                <span class="jp-line"><span class="jp-chunk">昔からの仲間も、</span><span class="jp-chunk">はじめましても。</span></span>
+                <span class="jp-line"><span class="jp-chunk">まだ誰も知らない、</span><span class="jp-chunk">どこかの夜へ。</span></span>
+              </span>
+            </div>
+
+            <div class="hero-actions fade-up">
+              <a href="#next-gathering" class="cta-primary">
+                <span class="btn-label-stack">
+                  <span>NEXT GATHERING</span>
+                  <span class="jp" lang="ja">次回の開催</span>
+                </span>
+                <span class="arrow-icon" aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.instagram.com/theabstract.jp/" target="_blank" rel="noopener noreferrer" class="cta-secondary">
+                <span>INSTAGRAM</span>
+                <span class="arrow-icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCROLLING TEXT BANNER -->
+    <div class="scrolling-banner" aria-hidden="true">
+      <div class="scrolling-banner-track" id="scrollingBannerTrack"></div>
+    </div>
+
+    <!-- NEXT EVENT SECTION -->
+    <section class="section event-section" id="next-gathering" aria-label="The Next Happening">
+      <div class="container">
+        <div class="event-grid">
+          <!-- Prominent Event Poster -->
+          <div class="poster-stage fade-up">
+            <div class="poster-backdrop" aria-hidden="true"></div>
+            <div class="poster-badge">
+              <span>TOKYO</span>
+              <span class="jp" lang="ja">東京</span>
+            </div>
+            <div class="poster-frame">
+              <img
+                id="eventPosterImg"
+                class="poster-img"
+                src="https://tryjuice.ai/api/photos/83ec610a-f3f1-4f61-830e-29683fffc34a/0.jpg"
+                alt="Contemporary neo-expressionist Tokyo art poster in flat bold vermilion red, deep indigo, golden ochre, and warm ivory on charcoal black, expressive abstract geometric forms and gestural marks, no text"
+                width="720"
+                height="960"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <!-- Event Details -->
+          <div class="event-content">
+            <div class="eyebrow fade-up">
+              <span class="eyebrow-stack">
+                <span>Next Gathering</span>
+              </span>
+            </div>
+            <h2 class="section-headline fade-up">
+              THE NEXT HAPPENING<span class="accent-dot">.</span>
+              <span class="jp" lang="ja">次回の開催</span>
+            </h2>
+
+            <div class="event-details fade-up">
+              <div class="event-detail-row">
+                <span class="event-label">
+                  Date
+                  <span class="jp" lang="ja">日程</span>
+                </span>
+                <span class="event-value">
+                  <span id="eventDate">TBA</span>
+                  <span class="jp" id="eventDateJp" lang="ja">近日公開</span>
+                </span>
+              </div>
+              <div class="event-detail-row">
+                <span class="event-label">
+                  Time
+                  <span class="jp" lang="ja">時間</span>
+                </span>
+                <span class="event-value">
+                  <span id="eventTime">TBA</span>
+                  <span class="jp" id="eventTimeJp" lang="ja">近日公開</span>
+                </span>
+              </div>
+              <div class="event-detail-row">
+                <span class="event-label">
+                  Location
+                  <span class="jp" lang="ja">場所</span>
+                </span>
+                <span class="event-value">
+                  <span id="eventLocation">TBD</span>
+                  <span class="jp" id="eventLocationJp" lang="ja">調整中</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="event-actions fade-up">
+              <a
+                id="eventMapsLink"
+                href="https://www.google.com/maps/search/?api=1&query=Soho+House+Tokyo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-primary"
+              >
+                <span class="btn-label-stack">
+                  <span>FIND US</span>
+                  <span class="jp" lang="ja">アクセス</span>
+                </span>
+                <span class="arrow-icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINEUP SECTION -->
+    <section class="section lineup-section" id="lineup" aria-label="Sound and Selectors">
+      <div class="container">
+        <div class="lineup-layout">
+          <div class="lineup-content">
+            <div class="eyebrow fade-up">
+              <span class="eyebrow-stack">
+                <span>Music</span>
+              </span>
+            </div>
+            <h2 class="section-headline fade-up">
+              SOUND &amp; SELECTORS<span class="accent-dot">.</span>
+              <span class="jp" lang="ja">音楽とセレクター</span>
+            </h2>
+
+            <ul class="lineup-list" id="lineupList">
+              <li class="lineup-item fade-up" data-shift="0">
+                <span class="lineup-mark" aria-hidden="true"></span>
+                <span class="lineup-name-wrap">
+                  <span class="lineup-name">Special Guest</span>
+                  <span class="jp" lang="ja">特別ゲスト</span>
+                </span>
+              </li>
+              <li class="lineup-item fade-up" data-shift="1">
+                <span class="lineup-mark" aria-hidden="true"></span>
+                <span class="lineup-name-wrap">
+                  <span class="lineup-name">DayWalk</span>
+                </span>
+              </li>
+              <li class="lineup-item fade-up" data-shift="2">
+                <span class="lineup-mark" aria-hidden="true"></span>
+                <span class="lineup-name-wrap">
+                  <span class="lineup-name">Redog</span>
+                </span>
+              </li>
+              <li class="lineup-item fade-up" data-shift="3">
+                <span class="lineup-mark" aria-hidden="true"></span>
+                <span class="lineup-name-wrap">
+                  <span class="lineup-name">Yutaka Ushiro</span>
+                </span>
+              </li>
+              <li class="lineup-item fade-up" data-shift="4">
+                <span class="lineup-mark" aria-hidden="true"></span>
+                <span class="lineup-name-wrap">
+                  <span class="lineup-name">Takumi Watanabe</span>
+                </span>
+              </li>
+            </ul>
+
+            <!-- Dedicated VJ Entry beneath DJ Lineup -->
+            <div class="vj-block fade-up" aria-label="VJ">
+              <div class="vj-meta">
+                <span class="vj-tag">VJ</span>
+                <span class="jp" lang="ja">映像</span>
+              </div>
+              <div class="vj-value">
+                <span class="vj-name">TBD</span>
+                <span class="jp" lang="ja">調整中</span>
+              </div>
+            </div>
+
+            <!-- Food Subsection beneath VJ -->
+            <div class="food-block fade-up" aria-label="Food">
+              <div class="food-meta">
+                <span class="vj-tag">FOOD</span>
+                <span class="jp" lang="ja">フード</span>
+              </div>
+              <div class="vj-value">
+                <span class="vj-name">TBD</span>
+                <span class="food-sub">TO BE ANNOUNCED</span>
+                <span class="jp" lang="ja">近日発表</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kinetic Artwork reacting to Lineup Hover & Scroll Position -->
+          <div class="lineup-art-wrap" id="lineupArt" aria-hidden="true">
+            <svg class="artwork-svg" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="art-piece lineup-plane" data-plane="indigo">
+                <g class="kinetic-piece" data-scroll-x="-18" data-scroll-y="-14" data-scroll-rot="-4">
+                  <rect x="32" y="48" width="236" height="332" fill="#294768" />
+                </g>
+              </g>
+              <g class="art-piece lineup-plane" data-plane="vermilion">
+                <g class="kinetic-piece" data-scroll-x="22" data-scroll-y="-18" data-scroll-rot="6">
+                  <polygon points="148,140 368,108 352,324 148,356" fill="#B83F2D" />
+                </g>
+              </g>
+              <g class="art-piece lineup-plane" data-plane="ochre">
+                <g class="kinetic-piece" data-scroll-x="-16" data-scroll-y="20" data-scroll-rot="-7">
+                  <path d="M96 380 A120 120 0 0 1 336 380 L276 380 A60 60 0 0 0 156 380 Z" fill="#CBA34C" />
+                </g>
+              </g>
+              <g class="art-piece lineup-plane" data-plane="ivory">
+                <g class="kinetic-piece" data-scroll-x="26" data-scroll-y="16" data-scroll-rot="0">
+                  <circle cx="294" cy="116" r="34" fill="#E5D0A8" />
+                </g>
+                <g class="kinetic-piece" data-scroll-x="28" data-scroll-y="-10" data-scroll-rot="4.5">
+                  <rect x="64" y="418" width="142" height="18" fill="#E5D0A8" />
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about" aria-label="About THE ABSTRACT.">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <div class="eyebrow fade-up">
+              <span class="eyebrow-stack">
+                <span>About</span>
+                <span class="jp" lang="ja">この場所について</span>
+              </span>
+            </div>
+            <p class="about-lead fade-up">
+              <span class="about-brand">THE ABSTRACT.</span> is an experiment in getting people together.
+              <span class="jp" lang="ja"><span class="jp-chunk">THE ABSTRACT. は、</span><span class="jp-chunk">人が集まることそのものの実験。</span></span>
+            </p>
+            <p class="about-body fade-up">
+              A little more imagination. A little less convention.
+              <span class="jp" lang="ja"><span class="jp-chunk">想像力はもう少し、</span><span class="jp-chunk">常識はもう少し控えめに。</span></span>
+            </p>
+            <p class="about-body fade-up">
+              Music, ideas and a reminder that the water’s deep, but not that deep.
+              <span class="jp" lang="ja"><span class="jp-chunk">音楽とアイデア、</span><span class="jp-chunk">そして「深いようで、</span><span class="jp-chunk">そこまで深くない」という</span><span class="jp-chunk">軽やかな気づき。</span></span>
+            </p>
+            <p class="about-punch fade-up">
+              Good taste. No taste tests.
+              <span class="jp" lang="ja"><span class="jp-chunk">センスはある。</span><span class="jp-chunk">でも、試される場所じゃない。</span></span>
+            </p>
+          </div>
+
+          <div class="about-art-wrap" aria-hidden="true">
+            <svg class="artwork-svg" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="art-piece">
+                <g class="kinetic-piece" data-scroll-x="8" data-scroll-y="-8" data-scroll-rot="12">
+                  <circle cx="150" cy="150" r="112" stroke="#E5D0A8" stroke-opacity="0.24" stroke-width="1.5" />
+                </g>
+              </g>
+              <g class="art-piece">
+                <g class="kinetic-piece" data-scroll-x="-18" data-scroll-y="-14" data-scroll-rot="-6.5">
+                  <polygon points="62,92 214,68 196,178 78,196" fill="#294768" />
+                </g>
+              </g>
+              <g class="art-piece">
+                <g class="kinetic-piece" data-scroll-x="20" data-scroll-y="16" data-scroll-rot="7.5">
+                  <rect x="138" y="136" width="108" height="96" fill="#B83F2D" />
+                </g>
+              </g>
+              <g class="art-piece">
+                <g class="kinetic-piece" data-scroll-x="22" data-scroll-y="-20" data-scroll-rot="0">
+                  <circle cx="116" cy="212" r="28" fill="#CBA34C" />
+                </g>
+              </g>
+              <g class="art-piece">
+                <g class="kinetic-piece" data-scroll-x="-22" data-scroll-y="14" data-scroll-rot="-8">
+                  <rect x="184" y="88" width="52" height="16" fill="#E5D0A8" />
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-wordmark">THE ABSTRACT<span class="accent-dot">.</span></div>
+        <div class="footer-made">
+          MADE IN TOKYO.
+          <span class="jp" lang="ja">東京発。</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.instagram.com/theabstract.jp/" target="_blank" rel="noopener noreferrer" class="footer-link">
+          <span>INSTAGRAM</span>
+          <span class="arrow-icon" aria-hidden="true">↗</span>
+        </a>
+        <a href="/cdn-cgi/l/email-protection#cea6aba2a2a18ebaa6abafacbdbabcafadbae0a4be" class="footer-link">
+          <span class="btn-label-stack">
+            <span>CONTACT</span>
+            <span class="jp" lang="ja">お問い合わせ</span>
+          </span>
+          <span class="arrow-icon" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    /* ============================================================
+       SCROLLING TEXT BANNER — Single source of truth & component
+       ============================================================ */
+    (function renderScrollingBanner() {
+      const BANNER_PHRASES = [
+        {
+          en: 'Everybody is somebody. Nobody has to be anybody.',
+          jp: '誰もが何者かで、誰も何者かにならなくていい。'
+        },
+        {
+          en: 'It’s deep, but not that deep.',
+          jp: '深いようで、そこまで深くない。'
+        }
+      ];
+
+      const track = document.getElementById('scrollingBannerTrack');
+      if (!track) return;
+
+      function createBannerPhraseComponent(phraseObj) {
+        const item = document.createElement('span');
+        item.className = 'scrolling-banner-item';
+
+        const stack = document.createElement('span');
+        stack.className = 'banner-phrase-stack';
+
+        const enEl = document.createElement('span');
+        enEl.className = 'banner-phrase-text';
+        enEl.textContent = phraseObj.en;
+
+        const jpEl = document.createElement('span');
+        jpEl.className = 'banner-phrase-jp';
+        jpEl.setAttribute('lang', 'ja');
+        jpEl.textContent = phraseObj.jp;
+
+        stack.appendChild(enEl);
+        stack.appendChild(jpEl);
+
+        const dotEl = document.createElement('span');
+        dotEl.className = 'scrolling-banner-dot';
+
+        item.appendChild(stack);
+        item.appendChild(dotEl);
+        return item;
+      }
+
+      function createBannerGroup() {
+        const group = document.createElement('div');
+        group.className = 'scrolling-banner-group';
+        for (let repeat = 0; repeat < 2; repeat++) {
+          BANNER_PHRASES.forEach((phrase) => {
+            group.appendChild(createBannerPhraseComponent(phrase));
+          });
+        }
+        return group;
+      }
+
+      track.appendChild(createBannerGroup());
+      track.appendChild(createBannerGroup());
+    })();
+
+    /* ============================================================
+       NEXT EVENT CONFIGURATION — Edit here for future gatherings
+       ============================================================ */
+    const NEXT_EVENT_CONFIG = {
+      date: 'TBA',
+      dateJp: '近日公開',
+      time: 'TBA',
+      timeJp: '近日公開',
+      location: 'TBD',
+      locationJp: '調整中',
+      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Soho+House+Tokyo'
+    };
+
+    (function () {
+      /* Apply editable event configuration */
+      const dateEl = document.getElementById('eventDate');
+      const dateJpEl = document.getElementById('eventDateJp');
+      const timeEl = document.getElementById('eventTime');
+      const timeJpEl = document.getElementById('eventTimeJp');
+      const locEl = document.getElementById('eventLocation');
+      const locJpEl = document.getElementById('eventLocationJp');
+      const mapsEl = document.getElementById('eventMapsLink');
+
+      if (dateEl) dateEl.textContent = NEXT_EVENT_CONFIG.date;
+      if (dateJpEl) dateJpEl.textContent = NEXT_EVENT_CONFIG.dateJp;
+      if (timeEl) timeEl.textContent = NEXT_EVENT_CONFIG.time;
+      if (timeJpEl) timeJpEl.textContent = NEXT_EVENT_CONFIG.timeJp;
+      if (locEl) locEl.textContent = NEXT_EVENT_CONFIG.location;
+      if (locJpEl) locJpEl.textContent = NEXT_EVENT_CONFIG.locationJp;
+      if (mapsEl) mapsEl.href = NEXT_EVENT_CONFIG.mapsUrl;
+
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* 1. Navigation Menu Toggle */
+      const menuBtn = document.getElementById('menuBtn');
+      const menuPanel = document.getElementById('menuPanel');
+      const menuLinks = menuPanel ? menuPanel.querySelectorAll('.menu-link') : [];
+
+      function closeMenu() {
+        if (!menuPanel || !menuBtn) return;
+        menuPanel.classList.remove('is-open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      if (menuBtn && menuPanel) {
+        menuBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const isOpen = menuPanel.classList.toggle('is-open');
+          menuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        menuLinks.forEach((link) => link.addEventListener('click', closeMenu));
+
+        document.addEventListener('click', (e) => {
+          if (!menuPanel.contains(e.target) && e.target !== menuBtn) {
+            closeMenu();
+          }
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') closeMenu();
+        });
+      }
+
+      if (reducedMotion) return;
+
+      /* 2. Entrance & Scroll Choreography */
+      document.documentElement.classList.add('anim-ready');
+
+      const heroSection = document.querySelector('.hero-section');
+      const heroPieces = heroSection ? heroSection.querySelectorAll('.art-piece') : [];
+      const wmLines = document.querySelectorAll('.wordmark-line');
+      const heroFadeUps = heroSection ? heroSection.querySelectorAll('.fade-up') : [];
+
+      heroPieces.forEach((piece, idx) => {
+        setTimeout(() => piece.classList.add('is-in'), 60 + idx * 65);
+      });
+
+      wmLines.forEach((line, idx) => {
+        setTimeout(() => line.classList.add('is-in'), 140 + idx * 100);
+      });
+
+      heroFadeUps.forEach((el, idx) => {
+        setTimeout(() => el.classList.add('is-in'), 280 + idx * 85);
+      });
+
+      /* Scroll-triggered reveals */
+      const revealSections = document.querySelectorAll('#next-gathering, #lineup, #about');
+      const sectionObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const pieces = entry.target.querySelectorAll('.art-piece');
+          const fades = entry.target.querySelectorAll('.fade-up');
+
+          pieces.forEach((el, i) => {
+            setTimeout(() => el.classList.add('is-in'), i * 85);
+          });
+          fades.forEach((el, i) => {
+            setTimeout(() => el.classList.add('is-in'), 90 + i * 75);
+          });
+
+          obs.unobserve(entry.target);
+        });
+      }, { threshold: 0.14 });
+
+      revealSections.forEach((sec) => sectionObserver.observe(sec));
+
+      /* 3. Scroll-Driven Parallax on Hero & Kinetic Sculptures on Lineup / About */
+      const parallaxEls = document.querySelectorAll('[data-parallax]');
+      const kineticWraps = [
+        document.getElementById('lineupArt'),
+        document.querySelector('.about-art-wrap')
+      ].filter(Boolean);
+
+      let ticking = false;
+
+      function updateScrollAnimations() {
+        ticking = false;
+        const y = window.scrollY;
+        const vh = window.innerHeight || 1;
+
+        if (y <= 1000) {
+          parallaxEls.forEach((el) => {
+            if (!el.classList.contains('is-in')) return;
+            const speed = parseFloat(el.getAttribute('data-parallax')) || 0;
+            el.style.transform = 'translate3d(0, ' + (y * speed).toFixed(1) + 'px, 0)';
+          });
+        }
+
+        kineticWraps.forEach((wrap) => {
+          const rect = wrap.getBoundingClientRect();
+          const centerOffset = (rect.top + rect.height / 2 - vh / 2) / vh;
+          const clamped = Math.max(-1.2, Math.min(1.2, centerOffset));
+          const pieces = wrap.querySelectorAll('.kinetic-piece');
+
+          pieces.forEach((piece) => {
+            const dx = (parseFloat(piece.getAttribute('data-scroll-x')) || 0) * clamped;
+            const dy = (parseFloat(piece.getAttribute('data-scroll-y')) || 0) * clamped;
+            const rot = (parseFloat(piece.getAttribute('data-scroll-rot')) || 0) * clamped;
+            piece.style.transform =
+              'translate3d(' + dx.toFixed(2) + 'px, ' + dy.toFixed(2) + 'px, 0) rotate(' + rot.toFixed(2) + 'deg)';
+          });
+        });
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateScrollAnimations);
+        }
+      }, { passive: true });
+
+      updateScrollAnimations();
+
+      /* 4. Interactive Pigment Shift on Lineup Hover */
+      const lineupItems = document.querySelectorAll('#lineupList .lineup-item');
+      const lineupPlanes = document.querySelectorAll('#lineupArt .lineup-plane');
+      const shifts = [
+        ['-10,-6', '8,6', '-4,10', '8,-8'],
+        ['8,8', '-12,-6', '10,-4', '-6,8'],
+        ['-6,10', '8,-10', '-10,6', '10,4'],
+        ['10,-8', '-8,10', '6,8', '-10,-6'],
+        ['-8,-8', '10,4', '-8,-6', '6,10']
+      ];
+
+      lineupItems.forEach((item) => {
+        item.addEventListener('mouseenter', () => {
+          const idx = parseInt(item.getAttribute('data-shift'), 10) || 0;
+          const preset = shifts[idx % shifts.length];
+          lineupPlanes.forEach((plane, pIdx) => {
+            if (!plane.classList.contains('is-in')) return;
+            plane.style.transition = 'transform 520ms cubic-bezier(0.22, 1, 0.36, 1)';
+            plane.style.transform = 'translate(' + preset[pIdx].replace(',', 'px,') + 'px)';
+          });
+        });
+
+        item.addEventListener('mouseleave', () => {
+          lineupPlanes.forEach((plane) => {
+            if (!plane.classList.contains('is-in')) return;
+            plane.style.transform = 'translate(0px, 0px)';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
