@@ -1,0 +1,284 @@
+{
+ "p1-08-standalone": {
+  "fmt": "post",
+  "img": "08",
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 1080
+   },
+   "items": []
+  }
+ },
+ "p2-02-editorial": {
+  "fmt": "post",
+  "img": "02",
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 162,
+    "y": 340,
+    "s": 756
+   },
+   "items": [
+    {
+     "id": "stmt",
+     "type": "text",
+     "style": "display",
+     "en": "COME AS YOU ARE.",
+     "jp": "そのままの自分で。",
+     "size": 76,
+     "align": "left",
+     "color": "charcoal",
+     "x": 64,
+     "y": 96,
+     "width": 952,
+     "jpScale": 0.46,
+     "stop": true
+    }
+   ]
+  }
+ },
+ "p3-04-reel-cover": {
+  "fmt": "story",
+  "img": "04",
+  "d": {
+   "bg": "charcoal",
+   "storyFit": "plate",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 1080,
+    "story": {
+     "x": 60,
+     "y": 250,
+     "s": 880
+    }
+   },
+   "items": [
+    {
+     "id": "wm",
+     "type": "wordmark",
+     "lockup": "header",
+     "size": 30,
+     "align": "left",
+     "color": "ivory",
+     "x": 64,
+     "y": 150,
+     "story": {
+      "x": 60,
+      "y": 150
+     }
+    }
+   ]
+  }
+ },
+ "p4-01-carousel-1-cover": {
+  "fmt": "post",
+  "img": "01",
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 1080
+   },
+   "items": []
+  }
+ },
+ "p4-01-carousel-2-experiment": {
+  "fmt": "post",
+  "img": "01-c3",
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 586,
+    "y": 732,
+    "s": 430
+   },
+   "items": [
+    {
+     "id": "t",
+     "type": "text",
+     "style": "statement",
+     "en": "THE ABSTRACT is an experiment in getting people together.",
+     "jp": "人が集まること、そのものの実験。",
+     "size": 78,
+     "align": "left",
+     "color": "charcoal",
+     "x": 64,
+     "y": 96,
+     "width": 900,
+     "jpScale": 0.42,
+     "stop": true
+    }
+   ]
+  }
+ },
+ "p4-01-carousel-3-detail": {
+  "fmt": "post",
+  "img": "01-c1",
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 1080
+   },
+   "items": []
+  }
+ },
+ "p4-01-carousel-4-imagination": {
+  "fmt": "post",
+  "img": null,
+  "d": {
+   "bg": "charcoal",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 0
+   },
+   "items": [
+    {
+     "id": "t",
+     "type": "text",
+     "style": "display",
+     "en": "A LITTLE MORE\nIMAGINATION.\nA LITTLE LESS\nCONVENTION.",
+     "jp": "もう少し自由な発想を。 / 型にはまらずに。",
+     "size": 118,
+     "align": "left",
+     "color": "ivory",
+     "x": 64,
+     "y": 300,
+     "width": 960,
+     "jpScale": 0.3,
+     "stop": true
+    }
+   ]
+  }
+ },
+ "p4-01-carousel-5-detail": {
+  "fmt": "post",
+  "img": "01-c2",
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 1080
+   },
+   "items": []
+  }
+ },
+ "p4-01-carousel-6-end": {
+  "fmt": "post",
+  "img": null,
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 0
+   },
+   "items": [
+    {
+     "id": "t",
+     "type": "text",
+     "style": "statement",
+     "en": "Old friends. New friends.",
+     "jp": "昔からの仲間も、はじめましても。",
+     "size": 78,
+     "align": "left",
+     "color": "charcoal",
+     "x": 64,
+     "y": 96,
+     "width": 900,
+     "jpScale": 0.42,
+     "stop": true
+    },
+    {
+     "id": "wm",
+     "type": "wordmark",
+     "lockup": "stacked",
+     "size": 150,
+     "align": "left",
+     "color": "charcoal",
+     "x": 64,
+     "y": 990
+    },
+    {
+     "id": "l1",
+     "type": "text",
+     "style": "label",
+     "en": "MADE IN TOKYO.",
+     "jp": "東京発。",
+     "size": 22,
+     "align": "right",
+     "color": "charcoal",
+     "x": 1016,
+     "y": 1070,
+     "jpScale": 0.9
+    },
+    {
+     "id": "l2",
+     "type": "text",
+     "style": "label",
+     "en": "NEXT GATHERING: TBA",
+     "jp": "次回の開催：近日公開",
+     "size": 22,
+     "align": "right",
+     "color": "vermilion",
+     "x": 1016,
+     "y": 960,
+     "jpScale": 0.9
+    }
+   ]
+  }
+ },
+ "p5-06-editorial": {
+  "fmt": "post",
+  "img": "06",
+  "d": {
+   "bg": "charcoal",
+   "art": {
+    "x": 180,
+    "y": 212,
+    "s": 720
+   },
+   "items": [
+    {
+     "id": "a",
+     "type": "text",
+     "style": "display",
+     "en": "FAMILIAR FACES.",
+     "jp": "見慣れた顔。",
+     "size": 66,
+     "align": "left",
+     "color": "ivory",
+     "x": 64,
+     "y": 56,
+     "width": 900,
+     "jpScale": 0.5,
+     "stop": true
+    },
+    {
+     "id": "b",
+     "type": "text",
+     "style": "display",
+     "en": "UNFAMILIAR SOUNDS.",
+     "jp": "聴き慣れない音。",
+     "size": 66,
+     "align": "right",
+     "color": "ivory",
+     "x": 1016,
+     "y": 1132,
+     "width": 900,
+     "jpScale": 0.5,
+     "stop": true
+    }
+   ]
+  }
+ }
+}
