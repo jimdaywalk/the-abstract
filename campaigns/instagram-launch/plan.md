@@ -1,8 +1,7 @@
 # Campaign: Instagram launch sequence
 
-Status: **all five posts approved for content (D-084).** Nothing is
-published or scheduled. Before posting: native-speaker check of all Japanese
-(D-027) and the 02 originality review (D-080).
+Status: **all five posts Ready to Publish (D-084, D-085).** Native check done
+and the 02 originality review cleared. Nothing is published or scheduled.
 
 The owner approved the five pieces and their order on 2026-12-06 (D-077) and
 set the V2 direction the same day (D-080). No dates are set, and none are
@@ -48,9 +47,9 @@ the caption.
 |---|---|---|---|
 | 02 | COME AS YOU ARE. | そのままの自分で。 | Owner's line; JP not yet checked |
 | 01 slide 2 | THE ABSTRACT. is an experiment in getting people together. | 人が集まること、そのものの実験。 | Live line; full stop per D-081. Pending: D-019 |
-| 01 slide 4 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. | 想像力はもう少し。 / 常識はもう少し控えめに。 | Wording approved (D-082); native check pending |
+| 01 slide 4 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. | 想像力はもう少し。 / 常識はもう少し控えめに。 | Approved (D-082), native-checked (D-085) |
 | 01 slide 6 | Old friends. New friends. | 昔からの仲間も、はじめましても。 | Live line. NEXT GATHERING: TBA and MADE IN TOKYO removed |
-| 06 | FAMILIAR FACES. / UNFAMILIAR SOUNDS. | 見慣れた顔。 / 聴き慣れない音。 | Wording approved (D-082); native check pending |
+| 06 | FAMILIAR FACES. / UNFAMILIAR SOUNDS. | 見慣れた顔。 / 聴き慣れない音。 | Approved (D-082), native-checked (D-085) |
 
 ## 04 Balance Reel (prototype)
 
@@ -93,6 +92,4 @@ The six exports are Draft derivatives `social/…-carousel-v001` to `v006.png`.
 
 ## Open before anything is posted
 
-- Native-speaker check of every Japanese line, captions included (D-027).
-- 02: final originality review of the mask-like face.
 - The Krea commercial licence (D-032) and the profile icon (D-022).

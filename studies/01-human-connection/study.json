@@ -3,7 +3,7 @@
   "slug": "human-connection",
   "title": "Human Connection",
   "titleJp": "人と人",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "status": "approved",
   "development": "",
   "concept": "Three expressive figures spontaneously create artwork together. Their overlapping gestures and shared activity represent human connection through creativity, collaboration and play. The painted staircase references Study 07, establishing a recurring symbolic relationship across the collection. The artwork embodies our original intention for THE ABSTRACT.: creating more room for imagination and bringing interesting people together.",
@@ -93,13 +93,13 @@
   "captions": {
     "en": "Study 01. Human connection.\nA LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION.",
     "jp": "習作 01「人と人」\nもう少し自由な発想を。型にはまらずに。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "The English line is live (About). The owner’s Japanese here differs from the live About version (想像力はもう少し、常識はもう少し控えめに。): choose one (D-054). The study title in Japanese is a Claude draft"
   },
   "publication": {
     "post": {
-      "status": "approved",
-      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
+      "status": "ready",
+      "note": "Launch V2: approved (D-084); native check done and 02 originality review cleared by the owner (D-085). Ready to publish; nothing scheduled or posted"
     },
     "story": {
       "status": "draft"
@@ -343,6 +343,21 @@
       "date": "2026-12-06T15:56:50.637Z",
       "by": "Owner",
       "what": "Planned \"Brand introduction carousel\": Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T16:03:58.311Z",
+      "by": "Owner",
+      "what": "Publication (post): Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.311Z",
+      "by": "Owner",
+      "what": "Planned \"Brand introduction carousel\": Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085); launch carousel Ready to Publish"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -376,7 +391,7 @@
       "format": "carousel",
       "title": "Brand introduction carousel",
       "copy": null,
-      "status": "approved"
+      "status": "ready"
     },
     {
       "id": "reel",
@@ -488,14 +503,14 @@
     {
       "id": "launch-v2",
       "name": "Launch carousel V2 (post 4)",
-      "status": "approved",
+      "status": "ready",
       "plan": "campaigns/instagram-launch/plan.md",
       "caption": {
         "en": "Good things happen when nobody has the whole plan.",
         "jp": "誰も先を決めていないから、面白いことが起きる。",
-        "jpStatus": "draft"
+        "jpStatus": "checked"
       },
-      "note": "V2: NEXT GATHERING: TBA and the MADE IN TOKYO label removed; slide 4 Japanese is the owner-supplied draft (D-054 pending native review). Slides reference the master and crops only.",
+      "note": "V2: NEXT GATHERING: TBA and the MADE IN TOKYO label removed; slide 4 Japanese approved (D-082) and native-checked (D-085). Slides reference the master and crops only.",
       "slides": [
         {
           "id": "s1",

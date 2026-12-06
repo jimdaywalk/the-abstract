@@ -3,7 +3,7 @@
   "slug": "invitation-to-come-together",
   "title": "An Invitation to Come Together",
   "titleJp": "どうぞ、ご一緒に。",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "status": "approved",
   "development": "",
   "concept": "The artwork explores openness, curiosity and the invitation to enter a shared creative space. It represents the philosophy of THE ABSTRACT.: bringing people together without exclusivity, hierarchy or social expectations. The visual language draws from early-1980s downtown underground art, improvised street signage and experimental event flyers, balanced with Japanese spatial awareness.",
@@ -198,13 +198,13 @@
   "captions": {
     "en": "Study 02. An invitation.\nCOME AS YOU ARE.",
     "jp": "習作 02「どうぞ、ご一緒に。」\nそのままの自分で。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "The line and its Japanese are the owner’s. The Japanese study title is a Claude draft. Overlaps with the proposed 07 line “Come as you are. Leave as someone else.” (D-061)"
   },
   "publication": {
     "post": {
-      "status": "approved",
-      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
+      "status": "ready",
+      "note": "Launch V2: approved (D-084); native check done and 02 originality review cleared by the owner (D-085). Ready to publish; nothing scheduled or posted"
     },
     "story": {
       "status": "draft"
@@ -366,6 +366,21 @@
       "date": "2026-12-06T15:56:50.534Z",
       "by": "Owner",
       "what": "Planned \"Editorial post\": Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T16:03:58.192Z",
+      "by": "Owner",
+      "what": "Publication (post): Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.192Z",
+      "by": "Owner",
+      "what": "Planned \"Editorial post\": Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085)"
     }
   ],
   "conceptBy": "owner",
@@ -391,7 +406,7 @@
         "jp": "そのままの自分で。",
         "by": "owner"
       },
-      "status": "approved",
+      "status": "ready",
       "note": "Busy painting: Band layout (D-052)"
     },
     {

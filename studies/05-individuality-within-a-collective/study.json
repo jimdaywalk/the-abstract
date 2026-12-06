@@ -3,7 +3,7 @@
   "slug": "individuality-within-a-collective",
   "title": "Individuality Within a Collective",
   "titleJp": "みんなの中の、ひとり",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "status": "approved",
   "development": "",
   "concept": "A crowd where every mark is different. Together they make a room; each one still keeps its own edge.",
@@ -58,7 +58,7 @@
   "captions": {
     "en": "Study 05. Individuality within a collective.\nDifferent people. Same room.",
     "jp": "習作 05「みんなの中の、ひとり」\nちがう人たち、同じ部屋。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "Editorial line PENDING the owner’s decision (D-079): “Different people. Same room.” is a library draft, not approved. Japanese titles are drafts"
   },
   "publication": {
@@ -130,6 +130,11 @@
       "date": "2026-12-06T15:13:58.131Z",
       "by": "Claude",
       "what": "Captions edited"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085)"
     }
   ],
   "provenance": {

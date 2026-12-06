@@ -3,7 +3,7 @@
   "slug": "playfulness-and-absurdity",
   "title": "Playfulness and Absurdity",
   "titleJp": "遊びとナンセンス",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "status": "approved",
   "development": "",
   "concept": "An impossibly heavy black block balances on a tiny yellow banana. Handwritten annotations undermine the apparent seriousness of the composition. The work combines pop-art irreverence, downtown neo-expressionism and Japanese spatial restraint. It embodies our philosophy of taking creativity seriously without taking ourselves too seriously.",
@@ -103,7 +103,7 @@
   "captions": {
     "en": "Study 04. Playfulness and absurdity.\nMAKES PERFECT NONSENSE.",
     "jp": "習作 04「遊びとナンセンス」\n意味があるようで、ない。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "The line and its Japanese are the owner’s. The previous draft line (the imagination line) belongs to study 01. The Japanese study title is a Claude draft"
   },
   "publication": {
@@ -114,8 +114,8 @@
       "status": "draft"
     },
     "reel": {
-      "status": "approved",
-      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
+      "status": "ready",
+      "note": "Launch V2: approved (D-084); native check done and 02 originality review cleared by the owner (D-085). Ready to publish; nothing scheduled or posted"
     }
   },
   "social": {
@@ -244,6 +244,21 @@
       "date": "2026-12-06T15:56:50.582Z",
       "by": "Owner",
       "what": "Planned \"Reel: the block balancing precariously on the banana\": Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T16:03:58.258Z",
+      "by": "Owner",
+      "what": "Publication (reel): Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.258Z",
+      "by": "Owner",
+      "what": "Planned \"Reel: the block balancing precariously on the banana\": Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085)"
     }
   ],
   "conceptBy": "owner",
@@ -280,7 +295,7 @@
       "format": "reel",
       "title": "Reel: the block balancing precariously on the banana",
       "copy": null,
-      "status": "approved",
+      "status": "ready",
       "note": "A real wobble needs the block cut out as a separate layer (a new motion mode); Drift and Climb only travel across the painting"
     },
     {

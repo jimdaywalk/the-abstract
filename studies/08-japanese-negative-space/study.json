@@ -3,7 +3,7 @@
   "slug": "japanese-negative-space",
   "title": "Japanese Negative Space",
   "titleJp": "間",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "status": "approved",
   "development": "",
   "concept": "Two expressive painted compositions communicate across an expanse of empty canvas. The artwork balances raw 1980s downtown neo-expressionism with Japanese spatial restraint. The empty space is as meaningful as the painted elements.",
@@ -160,13 +160,13 @@
   "captions": {
     "en": "Study 08. Negative space.\nA LITTLE MORE ROOM.",
     "jp": "習作 08「間」\nもう少し、余白を。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "“A LITTLE MORE ROOM.” and もう少し、余白を。 are the owner’s lines (2026-12-06). The study title 習作 08「間」 is a Claude draft"
   },
   "publication": {
     "post": {
-      "status": "approved",
-      "note": "Launch V2 post approved by the owner 2026-12-06 (D-084); not yet published"
+      "status": "ready",
+      "note": "Launch V2: approved (D-084); native check done and 02 originality review cleared by the owner (D-085). Ready to publish; nothing scheduled or posted"
     },
     "story": {
       "status": "draft"
@@ -288,6 +288,21 @@
       "date": "2026-12-06T15:56:50.459Z",
       "by": "Owner",
       "what": "Planned \"Standalone artwork post\": Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T16:03:58.081Z",
+      "by": "Owner",
+      "what": "Publication (post): Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.082Z",
+      "by": "Owner",
+      "what": "Planned \"Standalone artwork post\": Approved → Ready to Publish"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085)"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -297,7 +312,7 @@
       "format": "post",
       "title": "Standalone artwork post",
       "copy": null,
-      "status": "approved"
+      "status": "ready"
     },
     {
       "id": "editorial",

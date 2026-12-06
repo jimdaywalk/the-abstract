@@ -52,8 +52,8 @@ window.THE_ABSTRACT_COPY = {
   sameRoom: {
     en: 'Different people. Same room.',
     jp: 'ちがう人たち、 / 同じ部屋。',
-    status: 'draft',
-    note: 'JP drafted by Claude. Needs native review.'
+    status: 'library',
+    note: 'JP drafted by Claude; native check done (D-085).'
   },
   sameCity: {
     en: 'Same city. Different world.',

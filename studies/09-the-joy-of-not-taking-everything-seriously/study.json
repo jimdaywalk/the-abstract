@@ -3,7 +3,7 @@
   "slug": "the-joy-of-not-taking-everything-seriously",
   "title": "The Joy of Not Taking Everything Seriously",
   "titleJp": "真剣になりすぎない、楽しさ",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "status": "approved",
   "development": "",
   "concept": "An absurd, contradictory social scene built around ladders, crossed-out instructions and visual mischief. The work captures the playful irreverence of THE ABSTRACT. through humor, contradiction and a refusal to behave logically. It should feel funny, human and a little ridiculous rather than polished or serious.",
@@ -73,7 +73,7 @@
   "captions": {
     "en": "Study 09. Not taking everything seriously.\nIT’S DEEP, BUT NOT THAT DEEP.",
     "jp": "習作 09「真剣になりすぎない、楽しさ」\n深いけど、そこまで深くない。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "The English line is live (banner). The owner’s Japanese here (深いけど…) differs from the live banner version (深いようで、そこまで深くない。): choose one (D-051). The study title in Japanese is a Claude draft"
   },
   "publication": {
@@ -140,6 +140,11 @@
       "date": "2026-12-06T15:03:30.809Z",
       "by": "Claude",
       "what": "Upscale received compressed: not imported (D-078)"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085)"
     }
   ],
   "conceptBy": "owner, 2026-12-06",

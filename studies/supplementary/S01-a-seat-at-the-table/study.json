@@ -3,7 +3,7 @@
   "slug": "a-seat-at-the-table",
   "title": "A Seat at the Table",
   "titleJp": "テーブルを囲んで",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "category": "FOOD / Community / Hospitality",
   "tags": [
     "food",
@@ -84,7 +84,7 @@
   "captions": {
     "en": "A seat at the table.\nGOOD THINGS HAPPEN AROUND A TABLE.",
     "jp": "「テーブルを囲んで」\nテーブルを囲めば、何かが始まる。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "The line and its Japanese are the owner’s. The Japanese title on the first line is a Claude draft"
   },
   "publication": {
@@ -201,6 +201,11 @@
       "date": "2026-12-06T15:14:16.340Z",
       "by": "Claude",
       "what": "Open item closed: approved by the owner (D-079)"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085)"
     }
   ],
   "purpose": "Strong unused Krea generation kept for future campaigns: food collaborator announcements, the FOOD slot and hospitality content",

@@ -3,7 +3,7 @@
   "slug": "movement-between-spaces",
   "title": "Movement Between Spaces",
   "titleJp": "空間から空間へ",
-  "titleJpStatus": "draft",
+  "titleJpStatus": "checked",
   "status": "approved",
   "development": "",
   "concept": "A night is a sequence of rooms. A painted staircase climbs out of one space toward another: every step a different colour, arrows pointing up, a building waiting at the top. Moving between spaces is how a gathering changes you.",
@@ -69,7 +69,7 @@
   "captions": {
     "en": "Study 07. Movement between spaces.\nGOING SOMEWHERE. SORT OF.",
     "jp": "習作 07「空間から空間へ」\nどこかへ。たぶん。",
-    "jpChecked": false,
+    "jpChecked": true,
     "note": "GOING SOMEWHERE. SORT OF. is the owner’s approved line (2026-12-06, D-079); it replaces the proposal “Come as you are. Leave as someone else.” (D-061). Japanese どこかへ。たぶん。 and the study title are drafts pending native review"
   },
   "publication": {
@@ -136,6 +136,11 @@
       "date": "2026-12-06T15:13:58.106Z",
       "by": "Owner",
       "what": "Captions edited"
+    },
+    {
+      "date": "2026-12-06T16:03:58.466Z",
+      "by": "Owner",
+      "what": "Japanese title and caption native-checked (D-085)"
     }
   ],
   "provenance": {

@@ -61,7 +61,7 @@ interior, New York, records, art on walls, exclusivity.
 | comeAsYouAre | COME AS YOU ARE. | そのままの自分で。 | owner line, **not yet published** | Study 02 editorial post and the first-gathering invitation (D-060) |
 | nonsense | MAKES PERFECT NONSENSE. | 意味があるようで、ない。 | owner line, **not yet published** | Study 04 brand philosophy editorial (D-066) |
 | table | GOOD THINGS HAPPEN AROUND A TABLE. | テーブルを囲めば、何かが始まる。 | owner line, **not yet published** | Supplementary S01 editorial post; food and hospitality content (D-056). Caps, like a kicker |
-| sameRoom | Different people. Same room. | ちがう人たち、同じ部屋。 | **draft JP** | Library |
+| sameRoom | Different people. Same room. | ちがう人たち、同じ部屋。 | library (JP native-checked, D-085) | Library |
 | sameCity | Same city. Different world. | 同じ街、ちがう世界。 | live | Hero lead. **Not in the banner** (X-001) |
 | taste | Good taste. No taste tests. | センスはある。でも、試される場所じゃない。 | live | About. **Not in the banner** (X-002) |
 
@@ -92,17 +92,17 @@ interior, New York, records, art on walls, exclusivity.
 Format: `Study NN. Title.` then one line from the library, then the
 Japanese beneath. No hashtag walls, no explanation of the references, no
 New York. Captions live in each `studies/NN-*/study.json` and are edited
-in the Studies dashboard. All Japanese titles are **drafts**.
+in the Studies dashboard. The Japanese titles and captions are native-checked (D-085).
 
-| Study | Title | Japanese (draft) | Caption line |
+| Study | Title | Japanese | Caption line |
 |---|---|---|---|
-| 01 | Human Connection | 人と人 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. / 想像力はもう少し。/ 常識はもう少し控えめに。 (approved wording D-082; native check pending) |
+| 01 | Human Connection | 人と人 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. / 想像力はもう少し。/ 常識はもう少し控えめに。 (approved wording D-082; native-checked, D-085) |
 | 02 | An Invitation to Come Together | どうぞ、ご一緒に。 | COME AS YOU ARE. / そのままの自分で。 (owner's lines, unpublished; overlaps the 07 proposal, D-061) |
-| 03 | Musical Rhythm and Improvisation | リズムと即興 | OFFBEAT. ON PURPOSE. / わざと、拍をずらして。 (owner's line, approved 2026-12-06, D-079; JP draft) |
+| 03 | Musical Rhythm and Improvisation | リズムと即興 | OFFBEAT. ON PURPOSE. / わざと、拍をずらして。 (owner's line, approved 2026-12-06, D-079; JP native-checked, D-085) |
 | 04 | Playfulness and Absurdity | 遊びとナンセンス | MAKES PERFECT NONSENSE. / 意味があるようで、ない。 (owner's lines, unpublished) |
 | 05 | Individuality Within a Collective | みんなの中の、ひとり | **Pending** (D-079). Different people. Same room. is a library draft, not approved |
-| 06 | Familiarity and Discovery | なじみと発見 | FAMILIAR FACES. UNFAMILIAR SOUNDS. / 見慣れた顔。/ 聴き慣れない音。 (approved wording D-082; native check pending; the website hero keeps its comma) |
-| 07 | Movement Between Spaces | 空間から空間へ | GOING SOMEWHERE. SORT OF. / どこかへ。たぶん。 (owner's line, approved 2026-12-06, D-079; JP draft) |
+| 06 | Familiarity and Discovery | なじみと発見 | FAMILIAR FACES. UNFAMILIAR SOUNDS. / 見慣れた顔。/ 聴き慣れない音。 (approved wording D-082; native-checked, D-085; the website hero keeps its comma) |
+| 07 | Movement Between Spaces | 空間から空間へ | GOING SOMEWHERE. SORT OF. / どこかへ。たぶん。 (owner's line, approved 2026-12-06, D-079; JP native-checked, D-085) |
 | 08 | Japanese Negative Space | 間 | A LITTLE MORE ROOM. / もう少し、余白を。 (owner's lines, unpublished) |
 | 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 (owner's version, unpublished; JP differs from the banner, D-051) |
 
