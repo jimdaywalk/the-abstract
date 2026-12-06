@@ -8,9 +8,29 @@
   "development": "",
   "concept": "A beat, then something off it. Repeated strokes keep time and one gesture breaks it, the way a sample is looped and a player answers it.",
   "symbolism": [],
-  "master": null,
-  "masters": [],
-  "versions": [],
+  "master": "masters/ta-03-musical-rhythm-and-improvisation-master-v001.png",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-03-musical-rhythm-and-improvisation-master-v001.png",
+      "from": 1,
+      "date": "2026-12-06",
+      "sha256": "e3f2bbc6d9e98079014b0519a9ce85c53d1e70cccc9387d93993fded23d4c983",
+      "note": "Owner instruction 2026-12-06, after visual verification against the recovered Rhythmic Abstraction prompts (D-072). Artwork status unchanged"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-03-musical-rhythm-and-improvisation-v001.png",
+      "date": "2026-12-06",
+      "source": "Krea (recovered evidence; copied from 08 ref-001)",
+      "sourceName": "krea-25ed09c6-d772-46ed-b0c8-e52c6ffb0d8c.png",
+      "sha256": "e3f2bbc6d9e98079014b0519a9ce85c53d1e70cccc9387d93993fded23d4c983",
+      "prompt": null,
+      "note": "Copied from study 08 ref-001, which stays in 08 unchanged. The same painting as the owner upload IMG_2535.jpeg and ChatGPT’s IMG_2535(1).jpeg (JPEG copies, not imported). Assigned to 03 on the owner’s instruction after a visual check against the recovered 03 refinement prompt: dominant cobalt-blue field, red diagonal brushstroke, repeated black arcs, surrounding collage (D-072)"
+    }
+  ],
   "references": [],
   "prompts": [],
   "captions": {
@@ -53,7 +73,144 @@
       "date": "2026-12-06T10:59:27.068Z",
       "by": "Claude",
       "what": "Captions edited"
+    },
+    {
+      "date": "2026-12-06T13:03:30.183Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Imported variation v001 from Krea (recovered evidence; copied from 08 ref-001): Copied from study 08 ref-001, which stays in 08 unchanged. The same painting as the owner upload IMG_2535.jpeg and ChatGPT’s IMG_2535(1).jpeg (JPEG copies, not imported). Assigned to 03 on the owner’s instruction after a visual check against the recovered 03 refinement prompt: dominant cobalt-blue field, red diagonal brushstroke, repeated black arcs, surrounding collage (D-072)"
+    },
+    {
+      "date": "2026-12-06T13:03:30.255Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Master m001 made from variation v001: Owner instruction 2026-12-06, after visual verification against the recovered Rhythmic Abstraction prompts (D-072). Artwork status unchanged"
+    },
+    {
+      "date": "2026-12-06T13:03:30.520Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.553Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
-  "awaiting": "Approved, but the master file has not been imported yet. Upload it with its prompt."
+  "awaiting": "Master assigned from recovered evidence (D-072); artwork status unchanged. Choose a caption line; upscale 4x.",
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "complete",
+    "masterPrompt": "likely",
+    "masterPromptNote": "The refinement prompt describes this painting (“preserving its composition, dominant cobalt blue field, red diagonal brushstroke”) as its starting point, so the master is most likely one of the four outputs of the generation prompt. No refinement output or final selection is recorded.",
+    "masterVerification": {
+      "status": "content-match",
+      "date": "2026-12-06",
+      "method": "Visual comparison of krea-25ed09c6 with both recovered 03 prompts",
+      "note": "Dominant cobalt-blue field, red diagonal stroke, repeated black arcs of varied size, collage and charcoal hatching at the edges, no staircase, red cross or instruments (all excluded by the 03 prompt)."
+    },
+    "sessions": [
+      {
+        "title": "Rhythmic Abstraction",
+        "link": "/agent/9f7bcdd4-398c-471b-98df-98f7bdeab6b5",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation + refinement",
+        "files": [
+          {
+            "uri": "file:31bec87c-9651-4cd9-94ad-49035d9bd08c",
+            "name": null
+          },
+          {
+            "uri": "file:94f7dcc1-656e-4dbc-b586-45109d38a006",
+            "name": null
+          },
+          {
+            "uri": "file:2f992186-291b-4998-a93e-59443f3891c3",
+            "name": null
+          },
+          {
+            "uri": "file:a1f4e22f-2993-4255-8171-145e72e0f1a1",
+            "name": null
+          },
+          {
+            "uri": "file:ccf1a6e4-a50a-4211-a0f0-9468f0b10c2a",
+            "name": null
+          },
+          {
+            "uri": "file:50d252d7-6dc7-468f-9bce-737c232bde67",
+            "name": null
+          }
+        ],
+        "model": null,
+        "settings": "Original/upscaled resolution and model/settings are not retained in the session summary. No job IDs or upscale record.",
+        "outputsNote": "Session lists six PNGs; one named output is `krea-14f9d576-d932-42ad-865c-e057ef1db6cc.png` (file:31bec87c-9651-4cd9-94ad-49035d9bd08c). Other listed files: file:94f7dcc1-656e-4dbc-b586-45109d38a006; file:2f992186-291b-4998-a93e-59443f3891c3; file:a1f4e22f-2993-4255-8171-145e72e0f1a1; file:ccf1a6e4-a50a-4211-a0f0-9468f0b10c2a; file:50d252d7-6dc7-468f-9bce-737c232bde67. Four initial variations were delivered; a refinement run was requested, but no final selection is documented. The last user message was “Just do 1”; the record says no subsequent generation/selection is recorded."
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Initial prompt",
+        "session": "Rhythmic Abstraction",
+        "tool": "Krea",
+        "text": "Create an entirely new companion painting to the uploaded artwork for THE ABSTRACT.\n\nTheme: Musical rhythm and improvisation.\n\nRaw 1982 downtown NYC neo-expressionism inspired by jazz percussion, Brooklyn hip-hop sampling and underground artist collectives.\n\nTranslate musical rhythm into repeated charcoal marks, interrupted patterns, aggressive oil stick strokes, thick acrylic impasto, fragmented diagrams, crossed-out handwritten annotations and overlapping collage.\n\nCreate a visual conversation between different painted elements. Some follow a rhythm, others deliberately break it.\n\nUse cadmium red, taxi yellow, cobalt blue, heavy charcoal black and exposed off-white linen.\n\nMake it spontaneous, joyful, mischievous and culturally alive. Balance raw expression with Japanese spatial restraint.\n\nUse the uploaded artwork as a reference for artistic technique and personality only. Create a completely different composition.\n\nNo staircase, no red cross, no literal musical instruments or records. No artificial aging or excessive surface scratches.\n\nGenerate four distinct variations in portrait 4:5 format. No brand title or logo.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "No staircase, no red cross, no literal musical instruments or records.",
+          "No artificial aging or excessive surface scratches.",
+          "No brand title or logo."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [
+      {
+        "id": "r2",
+        "kind": "refinement",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Refinement prompt",
+        "session": "Rhythmic Abstraction",
+        "tool": "Krea",
+        "text": "Refine this exact painting while preserving its composition, dominant cobalt blue field, red diagonal brushstroke and surrounding collage.\n\nMake the repeated black arcs feel more like improvised musical rhythm. Vary their size, spacing, intensity and orientation. Interrupt the pattern unexpectedly.\n\nIntroduce a few confident handwritten annotations, crossed-out rhythmic markings and spontaneous oil stick gestures.\n\nIncrease the contrast between thick acrylic paint, charcoal and exposed linen.\n\nPush the raw 1982 downtown NYC neo-expressionist energy, jazz improvisation and underground hip-hop culture.\n\nMore syncopation, visual sampling and artistic personality. Less decorative repetition.\n\nDo not add random scratches, artificial aging, new colors or excessive clutter.\n\nGenerate four refinements of this specific composition, ranging from subtle to highly expressive.\n\nPortrait 4:5. No logo.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "Do not add random scratches, artificial aging, new colors or excessive clutter.",
+          "No logo."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "outcome": "Requested; no refinement output or selection recorded (last user message “Just do 1”)",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "discrepancies": [
+      "Master assigned from recovered evidence (D-072): krea-25ed09c6 is not in the 03 session file list. It appears in the 08 and 09 session lists, probably as an uploaded reference",
+      "The session’s one named output, krea-14f9d576, is not in the library",
+      "Master 1824 × 2288: no upscale yet",
+      "No caption line yet (its earlier line moved to 06)"
+    ]
+  }
 }

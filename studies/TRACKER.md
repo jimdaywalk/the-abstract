@@ -1,38 +1,57 @@
 # Production tracker
 
 Generated from every `study.json` in `studies/` whenever a record changes. Do not edit by hand.
-Artwork approval and publication are separate tracks (D-041). Nothing is published from here.
+Five separate tracks, never inferred from each other (D-041, D-071):
+**artwork approval** (the owner's word), **master verification** (the master file checked against
+the recovered session record), **upscale** (master long side 3000 px or more), **prompt recovery**
+(a session prompt was recovered; "Master prompt" says whether it is known to be the prompt behind the
+master file) and **publication** (post / story / reel). Nothing is published from here.
+Recovered prompts are historical and are not used for new generations.
 
-| # | Study | Artwork | Master | Versions | Post | Story | Reel | Planned content |
-|---|---|---|---|---|---|---|---|---|
-| 01 | Human Connection | **Approved** | ta-01-human-connection-master-v002.png | 2 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Brand introduction carousel (Draft)<br>Animated reel exploring collective creativity (Draft) |
-| 02 | An Invitation to Come Together | **Approved** | ta-02-invitation-to-come-together-master-v002.png | 2 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Invitation to the first gathering (Draft)<br>Event announcement artwork (Draft)<br>Reel: movement, entry and gathering (Draft)<br>Story background for event details (Draft) |
-| 03 | Musical Rhythm and Improvisation | **Approved** | – | 0 | Draft | Draft | Draft | – |
-| 04 | Playfulness and Absurdity | **Approved** | ta-04-playfulness-and-absurdity-master-v002.png | 3 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Brand philosophy editorial post (Draft)<br>Reel: the block balancing precariously on the banana (Draft)<br>Playful Instagram Stories (Draft) |
-| 05 | Individuality Within a Collective | **Approved** | – | 0 | Draft | Draft | Draft | – |
-| 06 | Familiarity and Discovery | **Approved** | ta-06-familiarity-and-discovery-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Music discovery carousel (Draft)<br>Guest DJ announcements (Draft)<br>Reel: repetition, fragmentation and reconstruction (Draft) |
-| 07 | Movement Between Spaces | **Approved** | ta-07-movement-between-spaces-master-v001.png | 1 | Draft | Draft | Draft | – |
-| 08 | Japanese Negative Space | **Approved** | ta-08-japanese-negative-space-master-v002.png | 2 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Animated reel exploring silence, movement and pauses (Draft)<br>Background artwork for bilingual brand statements (Draft) |
-| 09 | The Joy of Not Taking Everything Seriously | **Approved** | ta-09-the-joy-of-not-taking-everything-seriously-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial typography post (Draft)<br>Animated reel: contradictory instructions appearing and disappearing (Draft)<br>Carousel about play, absurdity and not overthinking everything (Draft) |
+| # | Study | Artwork approval | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
+|---|---|---|---|---|---|---|---|---|---|
+| 01 | Human Connection | **Approved** | ta-01-human-connection-master-v002.png | Content matches prompt | Complete (3712 × 4608) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Brand introduction carousel (Draft)<br>Animated reel exploring collective creativity (Draft) |
+| 02 | An Invitation to Come Together | **Approved** | ta-02-invitation-to-come-together-master-v002.png | Not verified | Complete (3712 × 4608) | Missing | Unconfirmed | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Invitation to the first gathering (Draft)<br>Event announcement artwork (Draft)<br>Reel: movement, entry and gathering (Draft)<br>Story background for event details (Draft) |
+| 03 | Musical Rhythm and Improvisation | **Approved** | ta-03-musical-rhythm-and-improvisation-master-v001.png | Content matches prompt | Not done (1824 × 2288) | Complete (session prompt recovered) | Likely, not confirmed | Draft | – |
+| 04 | Playfulness and Absurdity | **Approved** | ta-04-playfulness-and-absurdity-master-v002.png | Content matches prompt | Complete (4096 × 5120) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Brand philosophy editorial post (Draft)<br>Reel: the block balancing precariously on the banana (Draft)<br>Playful Instagram Stories (Draft) |
+| 05 | Individuality Within a Collective | **Approved** | ta-05-individuality-within-a-collective-master-v001.png | Content matches prompt | Complete (3712 × 4608) | Complete (session prompt recovered) | Likely, not confirmed | Draft | – |
+| 06 | Familiarity and Discovery | **Approved** | ta-06-familiarity-and-discovery-master-v001.png | Content matches prompt | Not done (928 × 1152) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Music discovery carousel (Draft)<br>Guest DJ announcements (Draft)<br>Reel: repetition, fragmentation and reconstruction (Draft) |
+| 07 | Movement Between Spaces | **Approved** | ta-07-movement-between-spaces-master-v001.png | Content matches prompt | Not done (1824 × 2288) | Complete (session prompt recovered) | Likely, not confirmed | Draft | – |
+| 08 | Japanese Negative Space | **Approved** | ta-08-japanese-negative-space-master-v002.png | Verified (file named in record) | Complete (3264 × 4096) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Animated reel exploring silence, movement and pauses (Draft)<br>Background artwork for bilingual brand statements (Draft) |
+| 09 | The Joy of Not Taking Everything Seriously | **Approved** | ta-09-the-joy-of-not-taking-everything-seriously-master-v001.png | Content matches prompt | Not done (1824 × 2288) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial typography post (Draft)<br>Animated reel: contradictory instructions appearing and disappearing (Draft)<br>Carousel about play, absurdity and not overthinking everything (Draft) |
 
 ## Supplementary artwork
 
 Strong unused generations kept for future campaigns (`studies/supplementary/`), separate from the nine studies.
 
-| # | Artwork | Category | Tags | Artwork status | Master | Versions | Planned content |
-|---|---|---|---|---|---|---|---|
-| S01 | A Seat at the Table | FOOD / Community / Hospitality | food, community, hospitality, human connection | **Draft** | ta-s01-a-seat-at-the-table-master-v001.png | 2 | Food collaborator announcement (Draft)<br>Artwork for FOOD (SOUND & SELECTORS) (Draft)<br>Editorial post (Draft)<br>Hospitality carousel (Draft)<br>Animated artwork: shared food and conversation (Draft) |
+| # | Artwork | Category | Artwork approval | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
+|---|---|---|---|---|---|---|---|---|---|---|
+| S01 | A Seat at the Table | FOOD / Community / Hospitality | **Draft** | ta-s01-a-seat-at-the-table-master-v001.png | Content matches prompt | Complete (3712 × 4608) | Likely shared, unconfirmed | Unconfirmed | Draft | Food collaborator announcement (Draft)<br>Artwork for FOOD (SOUND & SELECTORS) (Draft)<br>Editorial post (Draft)<br>Hospitality carousel (Draft)<br>Animated artwork: shared food and conversation (Draft) |
 
 ## Open items
 
-- 01: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 01 --file prompt.txt
-- 02: The generation prompt for v001 was not supplied (it is not one of p2 to p5). Add it with: node studio/scripts/study.mjs prompt 02 --file prompt.txt
-- 03: Approved, but the master file has not been imported yet. Upload it with its prompt.
-- 04: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 04 --file prompt.txt
-- 05: Approved, but the master file has not been imported yet. Upload it with its prompt.
+- 01: Prompt recovered, but the 01 master file is not named in its session record (content match only)
+- 01: Its session lists krea-bf9bc794 (07) and krea-4913631e (09), probably uploaded technique references
+- 02: Original painted-generation prompt MISSING: no 02 painted session exists in the recovered records (2026-12-06). p1 to p5 are Claude’s proposals, not the original.
+- 02: The approved 02 master appears to be a Study 05 generation; the same painting is now the master of 02 and 05. Owner decision needed (D-074)
+- 03: Master assigned from recovered evidence (D-072); artwork status unchanged. Choose a caption line; upscale 4x.
+- 03: Master assigned from recovered evidence (D-072): krea-25ed09c6 is not in the 03 session file list. It appears in the 08 and 09 session lists, probably as an uploaded reference
+- 03: The session’s one named output, krea-14f9d576, is not in the library
+- 03: Master 1824 × 2288: no upscale yet
+- 03: No caption line yet (its earlier line moved to 06)
+- 04: The refinement’s source IMG_2524.png and the named output krea-b944c695 are not in the library
+- 04: The prompt that produced the refined source painting is unknown
+- 05: Master assigned from recovered evidence (D-073); artwork status unchanged. The same painting is 02’s master: decide D-074.
+- 05: Master assigned from recovered evidence (D-073). The same painting is 02’s approved master: owner decision needed (D-074)
+- 05: The session lists krea-bf9bc794 (07) and krea-0fef7401 (01), probably uploaded technique references
 - 06: Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)
-- 06: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 06 --file prompt.txt
-- 07: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 07 --file prompt.txt
-- 09: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 09 --file prompt.txt
+- 06: Master 928 × 1152: no upscale yet
+- 07: krea-bf9bc794 is not in its own session file list; the only named file there (krea-dc047004) is not in the library
+- 07: Refinement prompts not retained
+- 07: Master 1824 × 2288: no upscale yet
+- 08: Several “master” filenames in the session; the owner’s approval is not mapped to one of them
+- 08: ref-001 (krea-25ed09c6) is now also 03’s master; it stays here as a reference
+- 09: Master 1824 × 2288: no upscale yet
+- 09: Its session lists krea-bf9bc794 (07) and krea-25ed09c6 (03), probably uploaded references
 - S01: Master m001 is the 4x upscale (v002). Artwork status left at Draft: say the word to approve
-- S01: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt S01 --file prompt.txt
+- S01: Prompt provenance likely shared with 01, unconfirmed

@@ -120,6 +120,16 @@
       "date": "2026-12-06T10:59:23.519Z",
       "by": "Claude",
       "what": "Concept from the owner (previous concept: “A pattern you know, interrupted by something you don’t. The pleasure of a familiar place that still surprises you.”); symbolism, captions and five planned pieces (all Draft) recorded"
+    },
+    {
+      "date": "2026-12-06T13:03:30.642Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.627Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
   "conceptBy": "owner",
@@ -168,5 +178,83 @@
     }
   ],
   "resolutionNote": "Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)",
-  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 06 --file prompt.txt"
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "complete",
+    "masterPrompt": "likely",
+    "masterPromptNote": "Four outputs listed without names or mapping; no selection recorded. Matched by content.",
+    "masterVerification": {
+      "status": "content-match",
+      "date": "2026-12-06",
+      "method": "Visual comparison with the recovered 06 prompt",
+      "note": "Two pairs of near-identical broken rings, the second pair altered on closer inspection: “two visually related painted symbols that initially appear almost identical”. krea-faee70df is not named in the record."
+    },
+    "sessions": [
+      {
+        "title": "Neo-Expressionist Symbols",
+        "link": "/agent/88e24cbe-4c1d-4cf8-a166-f5ebf485f760",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation",
+        "files": [
+          {
+            "uri": "file:05ca4491-1523-4886-97dc-f2814065b059",
+            "name": null
+          },
+          {
+            "uri": "file:0669f3c0-09ab-4a3d-9e95-6493a3312980",
+            "name": null
+          },
+          {
+            "uri": "file:4286b7fd-c5d7-4739-9a75-e5ef6da82a10",
+            "name": null
+          },
+          {
+            "uri": "file:26d0590b-48fc-421a-b0aa-c5592229f9bc",
+            "name": null
+          }
+        ],
+        "model": "Krea 2 Medium",
+        "settings": "Model retained as **Krea 2 Medium**. Resolution beyond portrait 4:5 is not recorded. No upscale info or job IDs.",
+        "outputsNote": "Four distinct 4:5 paintings are reported; files listed without filenames or per-output mapping:\n- file:05ca4491-1523-4886-97dc-f2814065b059\n- file:0669f3c0-09ab-4a3d-9e95-6493a3312980\n- file:4286b7fd-c5d7-4739-9a75-e5ef6da82a10\n- file:26d0590b-48fc-421a-b0aa-c5592229f9bc\n\nNo single selected final vs alternatives is recorded."
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Original prompt",
+        "session": "Neo-Expressionist Symbols",
+        "tool": "Krea",
+        "text": "Create Study 06 for THE ABSTRACT: Familiarity and Discovery.\n\nRaw 1982 downtown NYC neo-expressionism, underground graffiti culture, jazz improvisation and golden-era Brooklyn hip-hop sampling.\n\nCreate two visually related painted symbols that initially appear almost identical. On closer inspection, one reveals unexpected anatomical fragments, altered gestures, hidden markings or a completely different internal structure.\n\nRepeat, fragment, cross out and reinterpret the original symbol, like a familiar musical sample transformed into something new.\n\nUse thick acrylic impasto, aggressive oil stick, expressive charcoal, torn-paper collage and spontaneous handwritten annotations.\n\nMake charcoal black and warm off-white dominant, with bold cadmium red and selective cobalt blue and taxi yellow accents.\n\nIntroduce visual wit, asymmetry and a sense of discovery.\n\nThe artwork should reward a second look. Familiar at first, strange upon closer inspection.\n\nAvoid conventional human figures, symmetrical layouts, literal mirrors, cute characters, artificial aging and excessive scratches.\n\nUse the attached artworks for artistic technique only. Create entirely new compositions.\n\nGenerate four distinct portrait 4:5 artworks. No brand title, signature or logo.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "Avoid conventional human figures, symmetrical layouts, literal mirrors, cute characters, artificial aging and excessive scratches.",
+          "No brand title, signature or logo."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)",
+          "graffiti (brief avoid list)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [],
+    "discrepancies": [
+      "Master 928 × 1152: no upscale yet"
+    ]
+  }
 }

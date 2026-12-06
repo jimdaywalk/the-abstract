@@ -327,7 +327,10 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
         </Section>
       )}
 
-      <Section title="Generation prompts">
+      <Provenance s={s} />
+
+      <Section title="Proposed and recorded prompts">
+        <p className="hint">Claude's proposals and prompts recorded here. The original session prompts are under Provenance above.</p>
         {(s.prompts || []).length === 0 && <p className="hint">No prompt recorded yet.</p>}
         {(s.prompts || []).map((p) => (
           <div key={p.id} className="st-prompt">
@@ -355,5 +358,50 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
         <ul className="st-list">{(s.revisions || []).slice().reverse().map((r, i) => <li key={i}><span>{r.what}</span><span>{r.date.slice(0, 16).replace('T', ' ')} · {r.by}</span></li>)}</ul>
       </Section>
     </section>
+  );
+}
+
+/* Provenance (D-071): what the recovered Krea session records say. Historical prompts are shown
+   for documentation only and have no Copy button: they are never reused for new generations. */
+const REC = { complete: 'Complete: session prompt recovered', likely: 'Likely shared, unconfirmed', missing: 'Missing' };
+const MP = { confirmed: 'Confirmed', likely: 'Likely, not confirmed', unconfirmed: 'Unconfirmed' };
+const MV = { verified: 'Verified: file named in the record', 'content-match': 'Content matches the prompt', unverified: 'Not verified' };
+function Provenance({ s }) {
+  const p = s.provenance;
+  if (!p) return null;
+  const Hist = ({ q }) => (
+    <div className="st-prompt st-hist">
+      <header><b>{q.id}</b> {q.kind} · {q.session} · <em className="chip c-draft">historical, do not reuse</em>{q.sharedFrom ? ` · from study ${q.sharedFrom} (unconfirmed)` : ''}</header>
+      <p className="mono">{q.text}</p>
+      <p className="hint">Separate negative prompt: none retained. Embedded constraints: {q.embeddedConstraints?.length ? q.embeddedConstraints.join(' ') : 'none'}</p>
+      {q.rejectedDevices?.length > 0 && <p className="hint">Uses devices the current rules reject: {q.rejectedDevices.join('; ')}.</p>}
+      {q.outcome && <p className="hint">Outcome: {q.outcome}</p>}
+    </div>
+  );
+  return (
+    <Section title="Provenance">
+      <dl className="st-sym">
+        <dt>Prompt recovery</dt><dd>{REC[p.promptRecovery]}</dd>
+        <dt>Master prompt</dt><dd>{MP[p.masterPrompt]}. {p.masterPromptNote}</dd>
+        <dt>Master verification</dt><dd>{MV[p.masterVerification?.status]}. {p.masterVerification?.note}</dd>
+        {p.correction && <><dt>Correction</dt><dd>{p.correction}</dd></>}
+      </dl>
+      {(p.discrepancies || []).length > 0 && <p className="st-note">{p.discrepancies.join(' · ')}</p>}
+      <p className="hint">{p.generation?.length ? 'Original generation prompts' : 'No original generation prompt recovered.'}</p>
+      {(p.generation || []).map((q) => <Hist key={'g' + q.id} q={q} />)}
+      {p.refinement?.length > 0 && <p className="hint">Refinement prompts</p>}
+      {(p.refinement || []).map((q) => <Hist key={'r' + q.id} q={q} />)}
+      {p.refinementNote && <p className="hint">{p.refinementNote}</p>}
+      {(p.sessions || []).map((x, i) => (
+        <details key={i} className="st-add">
+          <summary>Session: {x.title} ({x.role}) · {x.link}</summary>
+          {x.model && <p className="hint">Model: {x.model}</p>}
+          {x.settings && <p className="hint">Settings: {x.settings}</p>}
+          {x.outputsNote && <p className="hint">Record: {x.outputsNote}</p>}
+          <ul className="st-list">{(x.files || []).map((f) => <li key={f.uri}><span className="mono">{f.uri}</span><span>{f.name || 'no file name'}{f.note ? ' · ' + f.note : ''}</span></li>)}</ul>
+        </details>
+      ))}
+      <p className="hint">Evidence: {p.evidence}</p>
+    </Section>
   );
 }

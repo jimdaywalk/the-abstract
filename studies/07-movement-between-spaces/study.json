@@ -111,7 +111,159 @@
       "date": "2026-12-06T09:52:15.991Z",
       "by": "Claude",
       "what": "Master m001 made from variation v001: Owner approved study 07 in the same message; this is the only 07 artwork supplied"
+    },
+    {
+      "date": "2026-12-06T13:03:30.679Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.666Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
-  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 07 --file prompt.txt"
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "complete",
+    "masterPrompt": "likely",
+    "masterPromptNote": "The prompt asks for one artwork; the session later describes a refined image and four refinements whose prompts were not retained. The master may be a refinement output.",
+    "masterVerification": {
+      "status": "content-match",
+      "date": "2026-12-06",
+      "method": "Visual comparison with the recovered 07 prompt",
+      "note": "A roughly painted staircase connecting two areas, fragmented geometric forms, gestural lines. Supporting evidence: krea-bf9bc794 appears in the 01, 05, 08 and 09 session file lists (apparently as the uploaded technique reference), and the 03 prompt excludes “staircase” and “red cross”, both present in this painting. This supports the 07 numbering, which the owner has not yet confirmed."
+    },
+    "sessions": [
+      {
+        "title": "Movement Between Spaces",
+        "link": "/agent/ab857ad7-ec8a-4f26-a4e4-d9f5d621ae04",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation + refinements",
+        "files": [
+          {
+            "uri": "file:7cef020e-d93d-435c-9f72-9122e27ac06d",
+            "name": "krea-dc047004-ce73-4a88-a680-de8764abf189.png"
+          },
+          {
+            "uri": "file:4f358e54-9559-4953-925e-b62ff81f1072",
+            "name": null
+          },
+          {
+            "uri": "file:ea93c36a-7c35-492e-a734-5471594006cd",
+            "name": null
+          },
+          {
+            "uri": "file:ca9b9347-2713-4e6f-ac34-5e4d07582400",
+            "name": null
+          },
+          {
+            "uri": "file:dfc75923-fe77-4298-b59a-895d395a53f7",
+            "name": null
+          },
+          {
+            "uri": "file:a7819f85-dccf-4e24-bda8-60937516312a",
+            "name": null
+          },
+          {
+            "uri": "file:335dafcf-165d-4461-9ca2-818ddd343187",
+            "name": null
+          },
+          {
+            "uri": "file:8ab1f3ad-ac65-4ad6-9642-0d936e7ce129",
+            "name": null
+          },
+          {
+            "uri": "file:c0886d5d-ab5b-46bc-84c5-a0c5d01f59d0",
+            "name": null
+          },
+          {
+            "uri": "file:01d3b7db-8a3e-4019-a702-db8bfec6b2f1",
+            "name": null
+          },
+          {
+            "uri": "file:0343433a-14c7-4672-9831-553c78962279",
+            "name": null
+          },
+          {
+            "uri": "file:add41cc1-759c-4357-8df5-0f02780b809f",
+            "name": null
+          },
+          {
+            "uri": "file:42ac42b5-986d-4ed7-8ce6-62257e58e78c",
+            "name": null
+          },
+          {
+            "uri": "file:0303ac06-7020-4c98-8142-e44abe1aed3a",
+            "name": null
+          },
+          {
+            "uri": "file:428049bd-44c6-40c1-b26f-86d4652ec6b4",
+            "name": null
+          },
+          {
+            "uri": "file:78a5f863-a7a4-486e-9513-eb0d85692a72",
+            "name": null
+          },
+          {
+            "uri": "file:e3dd0ce0-23d4-48d9-831a-a06fcadf0fde",
+            "name": null
+          },
+          {
+            "uri": "file:a6d9b99f-128d-42c7-989a-5ab0d7c8e587",
+            "name": null
+          },
+          {
+            "uri": "file:063b27d9-ddb7-4a5d-8b7d-b4b91eb90836",
+            "name": null
+          },
+          {
+            "uri": "file:547893cc-0cee-4180-954f-0fdba5c3d3fa",
+            "name": null
+          }
+        ],
+        "settings": "No model, original/upscaled resolution, or job IDs retained. The prompt requests portrait 4:5, one original artwork. No upscaling details are available.",
+        "outputsNote": "Session final state describes four portrait refinements, after an earlier single refined image. Twenty PNG files are listed, but the conversation does not map individual files to outputs or state which image was selected. Only named file: file:7cef020e-d93d-435c-9f72-9122e27ac06d — `krea-dc047004-ce73-4a88-a680-de8764abf189.png`; the other 19 URIs are file:4f358e54-9559-4953-925e-b62ff81f1072; file:ea93c36a-7c35-492e-a734-5471594006cd; file:ca9b9347-2713-4e6f-ac34-5e4d07582400; file:dfc75923-fe77-4298-b59a-895d395a53f7; file:a7819f85-dccf-4e24-bda8-60937516312a; file:335dafcf-165d-4461-9ca2-818ddd343187; file:8ab1f3ad-ac65-4ad6-9642-0d936e7ce129; file:c0886d5d-ab5b-46bc-84c5-a0c5d01f59d0; file:01d3b7db-8a3e-4019-a702-db8bfec6b2f1; file:0343433a-14c7-4672-9831-553c78962279; file:add41cc1-759c-4357-8df5-0f02780b809f; file:42ac42b5-986d-4ed7-8ce6-62257e58e78c; file:0303ac06-7020-4c98-8142-e44abe1aed3a; file:428049bd-44c6-40c1-b26f-86d4652ec6b4; file:78a5f863-a7a4-486e-9513-eb0d85692a72; file:e3dd0ce0-23d4-48d9-831a-a06fcadf0fde; file:a6d9b99f-128d-42c7-989a-5ab0d7c8e587; file:063b27d9-ddb7-4a5d-8b7d-b4b91eb90836; file:547893cc-0cee-4180-954f-0fdba5c3d3fa."
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Original prompt",
+        "session": "Movement Between Spaces",
+        "tool": "Krea",
+        "text": "Create an original mixed-media artwork for an independent Tokyo underground music and arts collective called THE ABSTRACT.\n\nEarly-1980s downtown Manhattan neo-expressionism meets Japanese experimental graphic composition.\n\nRaw oil stick, thick acrylic brushwork, charcoal marks, exposed canvas, handwritten annotations, rough collage fragments, crossed-out words and spontaneous visual symbols.\n\nThe subject is movement between spaces. A roughly painted staircase connects two contrasting worlds. Surround it with fragmented geometric forms, gestural lines, unexpected symbols and playful visual interruptions.\n\nCadmium red, taxi yellow, deep cobalt blue, charcoal black and warm off-white.\n\nUrgent, joyful, imperfect, mischievous and culturally alive.\n\nCombine the energy of underground artist studios, jazz improvisation, hip-hop sampling and DIY downtown event flyers.\n\nUse the references for artistic methods and atmosphere, not to reproduce specific artworks or recognizable artist signatures.\n\nThis is a new artwork created today, not an artificially aged historical artifact.\n\nNo sepia filters, fake vintage distressing, polished vector graphics, corporate abstraction or generic nightclub imagery.\n\nPortrait 4:5. One original artwork.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "No sepia filters, fake vintage distressing, polished vector graphics, corporate abstraction or generic nightclub imagery."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [],
+    "refinementNote": "The session refined the image and produced four refinements, but no refinement prompt text was retained.",
+    "discrepancies": [
+      "krea-bf9bc794 is not in its own session file list; the only named file there (krea-dc047004) is not in the library",
+      "Refinement prompts not retained",
+      "Master 1824 × 2288: no upscale yet"
+    ]
+  }
 }

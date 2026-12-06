@@ -171,3 +171,5 @@
 .st-plan-copy { display: flex; gap: 10px; align-items: center; margin-top: 4px; font-weight: 700; }
 .st-plan-copy span { font-weight: 400; color: var(--dim); }
 .st-plans li > span { display: flex; flex-direction: column; }
+.st-hist { border-style: dashed; }
+.st-hist p.mono { white-space: pre-wrap; }

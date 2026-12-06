@@ -262,6 +262,16 @@
       "date": "2026-12-06T12:02:07.187Z",
       "by": "owner",
       "what": "Master m002 made from variation v002: Owner instruction 2026-12-06: the 4x upscale (v002) becomes the master; m001 archived"
+    },
+    {
+      "date": "2026-12-06T13:03:30.715Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.692Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -298,5 +308,122 @@
       "copy": null,
       "status": "draft"
     }
-  ]
+  ],
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "complete",
+    "masterPrompt": "likely",
+    "masterPromptNote": "The master’s source file is named in this session. Which prompt run produced it is not stated, and the approval is not mapped to a file.",
+    "masterVerification": {
+      "status": "verified",
+      "date": "2026-12-06",
+      "method": "File name match plus visual check",
+      "note": "IMG_2477.webp (v001, source of the current m002 upscale IMG_2532) is named in the Ma: Charged Emptiness file list. Content: two asymmetrical areas across mostly empty linen."
+    },
+    "sessions": [
+      {
+        "title": "Ma: Charged Emptiness",
+        "link": "/agent/f0aec1af-fdc9-4e6a-badf-830888aaf244",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation",
+        "files": [
+          {
+            "uri": "file:1774601e-e92b-4d51-bdb7-64b12e547d30",
+            "name": "master-artwork-study-08-hi-res.png"
+          },
+          {
+            "uri": "file:e16b6ab7-7edb-4999-bb5d-5f69cb1c8894",
+            "name": null,
+            "note": "unnamed PNG"
+          },
+          {
+            "uri": "file:263e3cf9-0738-465d-ac51-f06c0ae7327c",
+            "name": "master-artwork-study-08.png"
+          },
+          {
+            "uri": "file:88185bd9-31e1-4b5a-94d6-0a96461fe099",
+            "name": "master-artwork-study-08.webp"
+          },
+          {
+            "uri": "file:8e941ef9-cb9e-46be-b87e-95b91e300ef0",
+            "name": "the-abstract-08-japanese-negative-space-master.webp"
+          },
+          {
+            "uri": "file:5a974406-f543-4825-b6f9-b2012531face",
+            "name": "master-study-08.webp"
+          },
+          {
+            "uri": "file:056ecee0-aaa3-4550-8d8c-262f5431f742",
+            "name": "IMG_2477.webp"
+          },
+          {
+            "uri": "file:bd21b5ff-124f-49f0-b7e5-f26600f9aa7e",
+            "name": null,
+            "note": "unnamed PNG"
+          },
+          {
+            "uri": "file:ab99416b-784c-4d02-af0c-49fd9329cf42",
+            "name": null,
+            "note": "unnamed PNG"
+          },
+          {
+            "uri": "file:9773775d-ec8c-4b44-b433-d1a753894995",
+            "name": null,
+            "note": "unnamed PNG"
+          },
+          {
+            "uri": "file:4c07ca81-409c-4947-bc02-3c540a294465",
+            "name": null,
+            "note": "unnamed PNG"
+          },
+          {
+            "uri": "file:b675e0bd-1c3c-41db-8d23-ca46bcad4d4b",
+            "name": "krea-25ed09c6-d772-46ed-b0c8-e52c6ffb0d8c.png"
+          },
+          {
+            "uri": "file:21446776-3973-49a7-93a0-bb38e9688371",
+            "name": "krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png"
+          }
+        ],
+        "settings": "Original and upscaled pixel dimensions, model/settings and job IDs are not retained. No confirmed upscaled resolution.",
+        "outputsNote": "Files listed:\n- file:1774601e-e92b-4d51-bdb7-64b12e547d30 — `master-artwork-study-08-hi-res.png`\n- file:e16b6ab7-7edb-4999-bb5d-5f69cb1c8894 — unnamed PNG\n- file:263e3cf9-0738-465d-ac51-f06c0ae7327c — `master-artwork-study-08.png`\n- file:88185bd9-31e1-4b5a-94d6-0a96461fe099 — `master-artwork-study-08.webp`\n- file:8e941ef9-cb9e-46be-b87e-95b91e300ef0 — `the-abstract-08-japanese-negative-space-master.webp`\n- file:5a974406-f543-4825-b6f9-b2012531face — `master-study-08.webp`\n- file:056ecee0-aaa3-4550-8d8c-262f5431f742 — `IMG_2477.webp`\n- file:bd21b5ff-124f-49f0-b7e5-f26600f9aa7e — unnamed PNG\n- file:ab99416b-784c-4d02-af0c-49fd9329cf42 — unnamed PNG\n- file:9773775d-ec8c-4b44-b433-d1a753894995 — unnamed PNG\n- file:4c07ca81-409c-4947-bc02-3c540a294465 — unnamed PNG\n- file:b675e0bd-1c3c-41db-8d23-ca46bcad4d4b — `krea-25ed09c6-d772-46ed-b0c8-e52c6ffb0d8c.png`\n- file:21446776-3973-49a7-93a0-bb38e9688371 — `krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png`\n\nThe user approved a “master artwork” but the record does not map that approval to a specific file. Multiple filenames contain “master”; none is proven to be the selected final. The `hi-res` filename alone does not document pixel dimensions or an upscale operation."
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Original prompt",
+        "session": "Ma: Charged Emptiness",
+        "tool": "Krea",
+        "text": "Create a new companion painting for THE ABSTRACT exploring the Japanese concept of ma (間).\n\nCombine raw 1982 downtown NYC neo-expressionism with Japanese spatial intelligence.\n\nLeave approximately 60% of the composition as exposed off-white linen.\n\nConcentrate expressive acrylic brushwork, oil stick, torn-paper collage and handwritten charcoal symbols into two asymmetrical areas that appear to communicate across the empty canvas.\n\nUse cadmium red, taxi yellow, cobalt blue and charcoal black sparingly.\n\nThe empty space should feel charged, intentional and slightly mischievous.\n\nPreserve the artistic personality of the references without reproducing their compositions.\n\nNo traditional Japanese imagery, clean vector graphics, artificial aging or logo.\n\nGenerate four distinct portrait 4:5 compositions.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "No traditional Japanese imagery, clean vector graphics, artificial aging or logo."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [],
+    "discrepancies": [
+      "Several “master” filenames in the session; the owner’s approval is not mapped to one of them",
+      "ref-001 (krea-25ed09c6) is now also 03’s master; it stays here as a reference"
+    ]
+  }
 }

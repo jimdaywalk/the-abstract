@@ -120,6 +120,16 @@
       "date": "2026-12-06T10:20:00.000Z",
       "by": "Claude",
       "what": "Concept from the owner; symbolism, captions and four planned pieces (all Draft) recorded"
+    },
+    {
+      "date": "2026-12-06T13:03:30.756Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.729Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -157,5 +167,90 @@
       "status": "draft"
     }
   ],
-  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 09 --file prompt.txt"
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "complete",
+    "masterPrompt": "likely",
+    "masterPromptNote": "Four studies described (chair-balancing, rope-pull, lemon seesaw, upside-down ladder); no file mapping or selection. Matched by content.",
+    "masterVerification": {
+      "status": "content-match",
+      "date": "2026-12-06",
+      "method": "Visual comparison with the recovered 09 prompt",
+      "note": "Three painted figures, a ladder balancing act, crossed-out instruction (PLEASE USE THE STAIRS / NO STAIRS), contradictory arrows: matches the prompt and the ladder variation. krea-4913631e is not named in the record."
+    },
+    "sessions": [
+      {
+        "title": "Absurd NYC Interaction",
+        "link": "/agent/c997d533-39b3-46a5-9ccb-3cfdf858f9d6",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation",
+        "files": [
+          {
+            "uri": "file:6e0abc15-670d-40c1-ae95-077560c25f91",
+            "name": null
+          },
+          {
+            "uri": "file:157ccdea-c08f-415f-ab6b-55127e15c81d",
+            "name": null
+          },
+          {
+            "uri": "file:07bb8808-cd73-46be-8de2-e95fe8182106",
+            "name": null
+          },
+          {
+            "uri": "file:1c299543-dfca-4b99-9010-6d30777ae49b",
+            "name": null
+          },
+          {
+            "uri": "file:3bee78f3-6ad0-4bd1-834e-5c17cd8a4eb2",
+            "name": "krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png"
+          },
+          {
+            "uri": "file:99404c46-141a-48e6-8e38-35a7c3308d04",
+            "name": "krea-25ed09c6-d772-46ed-b0c8-e52c6ffb0d8c.png"
+          }
+        ],
+        "settings": "Prompt requests portrait 4:5. Model, pixel resolution, upscaling, settings and job IDs are not retained.",
+        "outputsNote": "Four distinct studies described as “the chair-balancing act, the rope-pull, the lemon seesaw, the upside-down ladder.” No file-to-variant map or single selected final is recorded. Files:\n- file:6e0abc15-670d-40c1-ae95-077560c25f91\n- file:157ccdea-c08f-415f-ab6b-55127e15c81d\n- file:07bb8808-cd73-46be-8de2-e95fe8182106\n- file:1c299543-dfca-4b99-9010-6d30777ae49b\n- file:3bee78f3-6ad0-4bd1-834e-5c17cd8a4eb2 — `krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png`\n- file:99404c46-141a-48e6-8e38-35a7c3308d04 — `krea-25ed09c6-d772-46ed-b0c8-e52c6ffb0d8c.png`"
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Original prompt",
+        "session": "Absurd NYC Interaction",
+        "tool": "Krea",
+        "text": "Create Study 09 for THE ABSTRACT: The Joy of Not Taking Everything Seriously.\n\nRaw 1982 downtown NYC neo-expressionism meets the playful irreverence of Brooklyn hip-hop, experimental club flyers and underground artist collectives.\n\nCreate an absurd interaction between three expressive painted figures or symbolic forms. An impossible balancing act, exaggerated proportions, contradictory arrows and crossed-out instructions.\n\nIntroduce a genuine visual joke. Make the artwork feel mischievous, spontaneous and slightly rebellious.\n\nUse thick acrylic impasto, aggressive oil stick, charcoal, torn-paper collage and confident handwritten annotations.\n\nMake cadmium red and taxi yellow dominant, with cobalt blue, charcoal black and exposed off-white linen.\n\nLess existential angst, more underground humor. Intelligent but not intellectualized.\n\nAvoid cute cartoon characters, emoji faces, generic decorative abstraction, artificial aging and excessive scratches.\n\nUse the attached paintings for artistic technique and personality only. Create entirely new compositions.\n\nGenerate four distinct portrait 4:5 artworks. No brand title or logo.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "Avoid cute cartoon characters, emoji faces, generic decorative abstraction, artificial aging and excessive scratches.",
+          "No brand title or logo."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [],
+    "discrepancies": [
+      "Master 1824 × 2288: no upscale yet",
+      "Its session lists krea-bf9bc794 (07) and krea-25ed09c6 (03), probably uploaded references"
+    ]
+  }
 }

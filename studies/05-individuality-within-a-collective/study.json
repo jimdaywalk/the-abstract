@@ -8,9 +8,39 @@
   "development": "",
   "concept": "A crowd where every mark is different. Together they make a room; each one still keeps its own edge.",
   "symbolism": [],
-  "master": null,
-  "masters": [],
-  "versions": [],
+  "master": "masters/ta-05-individuality-within-a-collective-master-v001.png",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-05-individuality-within-a-collective-master-v001.png",
+      "from": 2,
+      "date": "2026-12-06",
+      "sha256": "9e00e21d2b8707c1c54cb5365e18825ef94bb439e816c6d019a6f67ae6b2d53f",
+      "note": "Owner instruction 2026-12-06, after visual verification against the recovered NYC Neo-Expressionism prompt (D-073). The same painting remains 02’s master until the owner decides (D-074). Artwork status unchanged"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-05-individuality-within-a-collective-v001.png",
+      "date": "2026-12-06",
+      "source": "Krea (recovered evidence; copied from 02 v001)",
+      "sourceName": "krea-c24f638f (02 v001)",
+      "sha256": "03ff7f94577d1e795a1e4ffc77275eed06f2fcb46504e2b91f2e95d1b9998989",
+      "prompt": null,
+      "note": "Copied from study 02 v001, which stays in 02 unchanged. Matches the recovered NYC Neo-Expressionism (Study 05) prompt: five expressive symbols on one canvas (D-073)"
+    },
+    {
+      "v": 2,
+      "file": "variations/ta-05-individuality-within-a-collective-v002.png",
+      "date": "2026-12-06",
+      "source": "Krea (upscale; copied from 02 v002)",
+      "sourceName": "IMG_2539.png (02 v002)",
+      "sha256": "9e00e21d2b8707c1c54cb5365e18825ef94bb439e816c6d019a6f67ae6b2d53f",
+      "prompt": null,
+      "note": "Copied from study 02 v002 (the owner’s 4x upscale, 3712 × 4608). ChatGPT holds it as IMG_2539(1).jpeg. 02 is unchanged (D-073, D-074)"
+    }
+  ],
   "references": [],
   "prompts": [
     {
@@ -60,7 +90,137 @@
       "date": "2026-12-06T10:43:54.596Z",
       "by": "owner",
       "what": "Artwork status set to Approved (owner message, 2026-12-06: “Studies 01, 02, 03, 05, 07, 08 and 09 are now approved”). No master in the library yet"
+    },
+    {
+      "date": "2026-12-06T13:03:30.294Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Imported variation v001 from Krea (recovered evidence; copied from 02 v001): Copied from study 02 v001, which stays in 02 unchanged. Matches the recovered NYC Neo-Expressionism (Study 05) prompt: five expressive symbols on one canvas (D-073)"
+    },
+    {
+      "date": "2026-12-06T13:03:30.359Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Imported variation v002 from Krea (upscale; copied from 02 v002): Copied from study 02 v002 (the owner’s 4x upscale, 3712 × 4608). ChatGPT holds it as IMG_2539(1).jpeg. 02 is unchanged (D-073, D-074)"
+    },
+    {
+      "date": "2026-12-06T13:03:30.403Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Master m001 made from variation v002: Owner instruction 2026-12-06, after visual verification against the recovered NYC Neo-Expressionism prompt (D-073). The same painting remains 02’s master until the owner decides (D-074). Artwork status unchanged"
+    },
+    {
+      "date": "2026-12-06T13:03:30.609Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.603Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
-  "awaiting": "Approved, but the master file has not been imported yet. Upload it with its prompt."
+  "awaiting": "Master assigned from recovered evidence (D-073); artwork status unchanged. The same painting is 02’s master: decide D-074.",
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "complete",
+    "masterPrompt": "likely",
+    "masterPromptNote": "The session says four works were ready and selects none. The master is matched by content.",
+    "masterVerification": {
+      "status": "content-match",
+      "date": "2026-12-06",
+      "method": "Visual comparison of krea-c24f638f with the recovered 05 prompt",
+      "note": "Five distinct symbols on one canvas: a fragmented anatomical drawing (top left), an irregular silhouette outlined in red and blue, an ambiguous mask (top right), a spontaneous charcoal figure (bottom left) and an abstract painted form (bottom right). Taxi yellow and charcoal black dominant."
+    },
+    "sessions": [
+      {
+        "title": "NYC Neo-Expressionism",
+        "link": "/agent/f610fab6-630d-4819-aa66-d1a96f4be126",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation",
+        "files": [
+          {
+            "uri": "file:0ea11426-389f-48fc-a945-c20248ddcd34",
+            "name": null
+          },
+          {
+            "uri": "file:9a9bd05f-7d6b-4ed1-a31f-10a879fbd229",
+            "name": null
+          },
+          {
+            "uri": "file:6e210ff7-98f5-496e-9c9d-cbbd74577e90",
+            "name": null
+          },
+          {
+            "uri": "file:469892aa-4783-4bed-9d01-3ad4d9d9d522",
+            "name": null
+          },
+          {
+            "uri": "file:4121fa6b-6a35-4c78-9b0c-5c0379b4243a",
+            "name": "krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png"
+          },
+          {
+            "uri": "file:7fb30ce1-7121-4928-8b19-3c45e272f7fc",
+            "name": "krea-0fef7401-1d44-4217-b897-9afb97f329ed.png"
+          }
+        ],
+        "model": "Krea 2 Medium",
+        "settings": "Model retained as **Krea 2 Medium at 1K** after the planned Krea 3 option exceeded available compute. The conversation does not explicitly give pixel dimensions for the final files or any upscale; no job IDs or further settings retained.",
+        "outputsNote": "Session says four distinct Study 05 artworks are ready. Files listed:\n- file:0ea11426-389f-48fc-a945-c20248ddcd34\n- file:9a9bd05f-7d6b-4ed1-a31f-10a879fbd229\n- file:6e210ff7-98f5-496e-9c9d-cbbd74577e90\n- file:469892aa-4783-4bed-9d01-3ad4d9d9d522\n- file:4121fa6b-6a35-4c78-9b0c-5c0379b4243a — `krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png`\n- file:7fb30ce1-7121-4928-8b19-3c45e272f7fc — `krea-0fef7401-1d44-4217-b897-9afb97f329ed.png`\n\nThe file-to-output mapping and selected-final-vs-alternatives are not recorded."
+      },
+      {
+        "title": "The Abstract Art Collection",
+        "link": "/agent/ec75d0eb-9bfa-4d39-bfda-d78e6b681b58",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "vector-collection (not painted)",
+        "files": [
+          {
+            "uri": "file:0381cb99-cbfe-4133-9878-7522c898af45",
+            "name": "the-abstract-05-individuality-within-a-collective.png"
+          },
+          {
+            "uri": "file:26e753fd-e81f-4761-8cef-6304f4a0a1b2",
+            "name": "the-abstract-05-individuality-within-a-collective.svg"
+          }
+        ],
+        "outputsNote": "The older collection session includes `the-abstract-05-individuality-within-a-collective.png` and `.svg` (file:0381cb99-cbfe-4133-9878-7522c898af45 and file:26e753fd-e81f-4761-8cef-6304f4a0a1b2). That session says the collection was rebuilt as clean vector compositions. These are not the painted final. No single painted final is identifiable from the session records."
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Original prompt",
+        "session": "NYC Neo-Expressionism",
+        "tool": "Krea",
+        "text": "Create Study 05 for THE ABSTRACT: Individuality Within a Collective.\n\nRaw 1982 downtown NYC neo-expressionism, underground artist collectives and Brooklyn hip-hop sampling culture.\n\nCreate five radically different expressive symbols sharing the same canvas: a fragmented anatomical drawing, an irregular human silhouette, an ambiguous mask, a spontaneous charcoal figure and an abstract painted form.\n\nEach should have a distinctive personality. Connect them through overlapping gestures, rough annotations, crossed-out markings and torn-paper collage.\n\nExpress individuality without hierarchy.\n\nMake taxi yellow and heavy charcoal black dominant, with selective cadmium red, cobalt blue and exposed off-white linen.\n\nUse thick acrylic impasto, aggressive oil stick, confident brushwork and spontaneous visual corrections.\n\nRaw, mischievous, socially intelligent and distinctly downtown NYC.\n\nAvoid conventional group portraits, identical primary-colored people, cute characters, artificial aging and excessive scratching.\n\nUse the attached paintings for artistic technique only. Create an entirely new composition.\n\nGenerate four distinct portrait 4:5 artworks. No brand title, signature or logo.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "Avoid conventional group portraits, identical primary-colored people, cute characters, artificial aging and excessive scratching.",
+          "No brand title, signature or logo."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)",
+          "a mask face (signature device, design-system §6)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [],
+    "discrepancies": [
+      "Master assigned from recovered evidence (D-073). The same painting is 02’s approved master: owner decision needed (D-074)",
+      "The session lists krea-bf9bc794 (07) and krea-0fef7401 (01), probably uploaded technique references"
+    ]
+  }
 }

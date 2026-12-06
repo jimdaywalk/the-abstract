@@ -75,6 +75,38 @@ Or in the dashboard: open the study, **Import version**, then
 **Make master** and the status controls as instructed. Then check the
 concept and symbolism in `study.json` against the new image.
 
+## Provenance: recovered session prompts (D-071)
+
+`studies/provenance/` holds the owner's recovered Krea session records,
+verbatim and read-only (`krea-session-records-2026-12-06.md`). Each
+`study.json` has a `provenance` block built from that record, kept apart from
+Claude's proposed prompts in `prompts`:
+
+- `generation[]` and `refinement[]`: the original prompts, **verbatim**, with
+  their session, tool and model where retained. Stored separately.
+- No separate negative prompt was retained by any session. Nothing is
+  invented: `negative` is null, and the avoid sentences written inside a prompt
+  are listed as `embeddedConstraints`.
+- `sessions[]`: session title, Krea Agent link, model and settings, and every
+  Krea file reference (`file:…`), exactly as recorded.
+- `discrepancies[]`: what the record does not settle. They appear under Open
+  items in `TRACKER.md`.
+
+Five tracks, never inferred from each other:
+
+| Track | Values |
+|---|---|
+| Artwork approval | Draft, Under Review, Approved (owner only) |
+| Master verification | Verified (file named in the record), Content matches prompt, Not verified |
+| Upscale | Complete when the master's long side is 3000 px or more |
+| Prompt recovery | Complete, Likely shared (unconfirmed), Missing; plus **Master prompt**: Confirmed, Likely, Unconfirmed (is it the prompt behind the master *file*?) |
+| Publication | Draft to Published, per format |
+
+**Historical prompts are documentation, not instructions.** They name a city,
+ask for crossed-out words and masks, and use other devices the current rules
+reject (design-system §6, brief Amendment 1). The dashboard shows them without a
+Copy button. New generations start from the rules, never from these.
+
 ## Supplementary artwork
 
 `studies/supplementary/` keeps strong Krea generations that are not one of

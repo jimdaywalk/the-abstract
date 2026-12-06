@@ -165,6 +165,16 @@
       "date": "2026-12-06T12:42:43.462Z",
       "by": "owner",
       "what": "Master m002 made from variation v003: Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master"
+    },
+    {
+      "date": "2026-12-06T13:03:30.568Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.579Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
   "conceptBy": "owner",
@@ -213,5 +223,145 @@
       "note": "e.g. one painted instruction per frame; polls and stickers in Instagram"
     }
   ],
-  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 04 --file prompt.txt"
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "complete",
+    "masterPrompt": "likely",
+    "masterPromptNote": "The master matches the refinement prompt closely: the three annotations VERY IMPORTANT. / NOTHING SERIOUS. / DO NOT OVERTHINK., IMPORTANT struck through in red, a small banana under an enormous block. The generation prompt’s own session did not complete, so the prompt behind the refined source (IMG_2524.png) is unknown.",
+    "masterVerification": {
+      "status": "content-match",
+      "date": "2026-12-06",
+      "method": "Visual comparison with the recovered refinement prompt",
+      "note": "Exact match on the three required annotations and the red strike-through. The master files (IMG_2527.webp, krea-51da0715, IMG_2541) are not named in the session record."
+    },
+    "sessions": [
+      {
+        "title": "Absurd Invention Art",
+        "link": "/agent/8469047f-9095-478c-8dea-89a1970d9220",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation (did not complete: insufficient compute)",
+        "files": [
+          {
+            "uri": "file:45535197-c889-4440-8f1c-11b44aaf0b17",
+            "name": null
+          },
+          {
+            "uri": "file:b770cac4-a991-4a24-b4ee-c1bb29ca67a1",
+            "name": null
+          },
+          {
+            "uri": "file:f00b8c9b-cf56-4843-9959-822da6519eaa",
+            "name": null
+          },
+          {
+            "uri": "file:3e662e97-f010-45f1-a101-865f771ebf90",
+            "name": null
+          }
+        ],
+        "settings": "Original/upscaled resolution, model, settings, and job IDs are not recorded.",
+        "outputsNote": "Absurd Invention Art reports generation did not complete because of insufficient compute. Its listed files (file:45535197-c889-4440-8f1c-11b44aaf0b17, file:b770cac4-a991-4a24-b4ee-c1bb29ca67a1, file:f00b8c9b-cf56-4843-9959-822da6519eaa, file:3e662e97-f010-45f1-a101-865f771ebf90) are not documented as generated outputs."
+      },
+      {
+        "title": "Banana and Black Block",
+        "link": "/agent/5fc93f57-0a9b-4daa-b507-3d843e15c37f",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "refinement",
+        "files": [
+          {
+            "uri": "file:54529f59-be8d-4905-b3b0-2d82c0f2497d",
+            "name": null
+          },
+          {
+            "uri": "file:fd9832e1-7352-4c07-8127-47a527fa618e",
+            "name": null
+          },
+          {
+            "uri": "file:65a612cc-195c-4881-bd09-e7b9e21ff2bc",
+            "name": null
+          },
+          {
+            "uri": "file:b2d578e6-6734-47b1-b868-a9c8827a504c",
+            "name": null
+          },
+          {
+            "uri": "file:0da70fba-fccd-4f3a-bb6e-3309a8a40ae1",
+            "name": "IMG_2524.png",
+            "note": "identified in the session as likely source artwork"
+          },
+          {
+            "uri": "file:caea9f68-17a7-4e82-96ec-020c07436b36",
+            "name": "krea-b944c695-2c36-4e28-a04f-9d21c945ebff.png"
+          }
+        ],
+        "settings": "Original/upscaled resolution, model, settings, and job IDs are not recorded.",
+        "outputsNote": "The Banana and Black Block session says four 4:5 refinements were generated, but it does not label a selected final or map files to versions. Files listed:\n- file:54529f59-be8d-4905-b3b0-2d82c0f2497d\n- file:fd9832e1-7352-4c07-8127-47a527fa618e\n- file:65a612cc-195c-4881-bd09-e7b9e21ff2bc\n- file:b2d578e6-6734-47b1-b868-a9c8827a504c\n- file:0da70fba-fccd-4f3a-bb6e-3309a8a40ae1 — `IMG_2524.png` (identified in the session as likely source artwork)\n- file:caea9f68-17a7-4e82-96ec-020c07436b36 — `krea-b944c695-2c36-4e28-a04f-9d21c945ebff.png`"
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Original creation prompt from Absurd Invention Art",
+        "session": "Absurd Invention Art",
+        "tool": "Krea",
+        "text": "Create an original neo-expressionist painting for THE ABSTRACT.\n\nStudy 04 — Playfulness and Absurdity.\n\nImagine a ridiculous invention drawn by an eccentric artist in downtown Manhattan in 1982.\n\nA banana supporting an enormous black block, an upside-down chair floating above a tiny ladder or an impossible machine that serves absolutely no purpose.\n\nUse contradictory arrows, crossed-out instructions, absurd handwritten annotations and expressive painted symbols.\n\nRaw acrylic impasto, aggressive oil stick, charcoal and torn-paper collage.\n\nDominant taxi yellow, cadmium red and heavy black against exposed off-white canvas. Minimal blue.\n\nMake it genuinely funny, culturally intelligent and irreverent.\n\nUse the attached references for painting technique only.\n\nDo not reproduce their compositions. No repeated circular patterns, conventional human figures or generic abstract brushwork.\n\nGenerate four substantially different portrait 4:5 artworks. No logo or signature.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "Do not reproduce their compositions.",
+          "No repeated circular patterns, conventional human figures or generic abstract brushwork.",
+          "No logo or signature."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "outcome": "Generation did not complete (insufficient compute)",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [
+      {
+        "id": "r2",
+        "kind": "refinement",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Banana and Black Block refinement prompt",
+        "session": "Banana and Black Block",
+        "tool": "Krea",
+        "text": "Refine this exact artwork for THE ABSTRACT. Preserve the concept of an impossibly heavy black block balancing on a banana.\n\nMake the banana smaller and the black block disproportionately enormous. Exaggerate the ridiculousness of the relationship.\n\nReplace all nonsensical handwritten text with only these three short, handwritten annotations:\n\nVERY IMPORTANT.\nNOTHING SERIOUS.\nDO NOT OVERTHINK.\n\nCross out the word IMPORTANT with a confident red oil stick gesture.\n\nIntroduce thick acrylic impasto, aggressive charcoal contours, exposed off-white linen, torn-paper collage and spontaneous painted corrections.\n\nMake taxi yellow, charcoal black and cadmium red dominant.\n\nRemove excessive background scratches, meaningless writing and unnecessary decorative marks.\n\nCapture the irreverence of New York pop art combined with raw 1982 downtown neo-expressionism and Japanese spatial restraint.\n\nMake it feel like a clever visual joke disguised as a serious artistic experiment.\n\nLess illustration. More painting. Less explanation. More absurdity.\n\nGenerate four refinements of this specific artwork, varying the scale, brushwork and placement of annotations.\n\nPortrait 4:5. No border, signature, logo or polished typography.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "No border, signature, logo or polished typography."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out words or markings (signature device, design-system §6)",
+          "pop-art banana context (D-067)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "discrepancies": [
+      "The refinement’s source IMG_2524.png and the named output krea-b944c695 are not in the library",
+      "The prompt that produced the refined source painting is unknown"
+    ]
+  }
 }

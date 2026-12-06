@@ -176,10 +176,112 @@
       "date": "2026-12-06T12:42:43.573Z",
       "by": "owner",
       "what": "Master m001 made from variation v002: Owner instruction 2026-12-06 (use these): the 4x upscale becomes the first master; artwork status unchanged (Draft)"
+    },
+    {
+      "date": "2026-12-06T13:03:30.804Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.757Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
   "purpose": "Strong unused Krea generation kept for future campaigns: food collaborator announcements, the FOOD slot and hospitality content",
   "awaiting": "Master m001 is the 4x upscale (v002). Artwork status left at Draft: say the word to approve",
-  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt S01 --file prompt.txt",
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "likely",
+    "masterPrompt": "unconfirmed",
+    "sharedWith": "01",
+    "masterPromptNote": "Likely the 01 session prompt (Expressive Urban Connection), which reports a “shared-meal” variation. The record never names A Seat at the Table and maps no file to it: unconfirmed.",
+    "masterVerification": {
+      "status": "content-match",
+      "date": "2026-12-06",
+      "method": "Visual comparison with the 01 prompt",
+      "note": "Figures sharing food and drink across a table, in the same hand and palette as 01: consistent with the “shared-meal” variation. krea-7cee9b49 is not named in the record."
+    },
+    "sessions": [
+      {
+        "title": "Expressive Urban Connection",
+        "link": "/agent/e0f3296a-5a92-4230-89e4-12ffc334f3b9",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "generation (shared with 01, unconfirmed)",
+        "files": [
+          {
+            "uri": "file:e9304db6-33f1-4284-b953-fa5e0f847f9e",
+            "name": null
+          },
+          {
+            "uri": "file:b08a3d4e-6c0d-4fe6-9e52-39466684d5af",
+            "name": null
+          },
+          {
+            "uri": "file:70ca6af4-f4d9-4f41-a07e-dc301794fb12",
+            "name": null
+          },
+          {
+            "uri": "file:4aded539-ac14-49d1-816b-442793c7302f",
+            "name": null
+          },
+          {
+            "uri": "file:4c759494-ffa8-4102-bf85-08f7a68c5d78",
+            "name": null
+          },
+          {
+            "uri": "file:e9546b41-98bb-4c39-9aa8-344acc4bea44",
+            "name": "krea-bf9bc794-2d43-46b3-a077-76530ae4d2db.png"
+          },
+          {
+            "uri": "file:d358cd8e-41c8-41b9-8e02-241ff22ea547",
+            "name": "krea-4913631e-1efb-48d2-b686-00a821cb6667.png"
+          }
+        ],
+        "model": "Krea 2 Medium",
+        "settings": "Conversation says **Krea 2 Medium at 1K**. The earlier idea of four 2K Krea 3 renders was changed due to compute. No upscaled resolution or job IDs retained.",
+        "outputsNote": "The shared-meal variation may be thematically related, but the session never calls it “A Seat at the Table,” maps it to a specific file, or says it was selected. No separate A Seat at the Table session/file was found."
+      }
+    ],
+    "generation": [
+      {
+        "id": "g1",
+        "kind": "generation",
+        "status": "historical",
+        "provenance": "recovered-session",
+        "verbatim": true,
+        "recordHeading": "Original prompt",
+        "session": "Expressive Urban Connection",
+        "tool": "Krea",
+        "text": "Create Study 01 for THE ABSTRACT: Human Connection.\n\nRaw 1982 downtown NYC neo-expressionism, underground artist collectives and the warmth of golden-era Brooklyn hip-hop culture.\n\nDepict two or three distorted, expressive human figures sharing an intimate social moment. Their bodies, gestures and painted outlines partially overlap, creating an unexpected shared form.\n\nExpress connection through physical gestures, fragmented anatomy, intersecting charcoal lines and spontaneous handwritten annotations.\n\nIntroduce a small visual contradiction or playful detail. The figures should feel like interesting strangers becoming friends, not romantic partners.\n\nUse thick acrylic impasto, aggressive oil stick, expressive charcoal, torn-paper collage and exposed linen.\n\nMake cadmium red and warm off-white dominant, with selective taxi yellow, cobalt blue and charcoal black.\n\nThe composition should feel warm, spontaneous, intimate, slightly strange and culturally alive.\n\nCapture the energy of people coming together in a downtown artist’s studio in 1982.\n\nAvoid sentimental imagery, hearts, handshakes, cute cartoon characters, realistic portraits, artificial aging and excessive scratches.\n\nUse the uploaded artwork for artistic technique and personality only. Do not reproduce its composition.\n\nGenerate four distinct portrait 4:5 artworks. No brand title or logo.",
+        "negative": null,
+        "negativeNote": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "Avoid sentimental imagery, hearts, handshakes, cute cartoon characters, realistic portraits, artificial aging and excessive scratches.",
+          "Do not reproduce its composition.",
+          "No brand title or logo."
+        ],
+        "rejectedDevices": [
+          "a named city (current rule: no New York, no named places or artists in prompts)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "recorded": "2026-12-06",
+        "sharedFrom": "01",
+        "confirmed": false,
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+      }
+    ],
+    "refinement": [],
+    "discrepancies": [
+      "Prompt provenance likely shared with 01, unconfirmed"
+    ]
+  },
   "collection": "supplementary"
 }

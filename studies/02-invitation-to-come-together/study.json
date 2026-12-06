@@ -275,6 +275,16 @@
       "date": "2026-12-06T12:42:43.497Z",
       "by": "owner",
       "what": "Master m002 made from variation v002: Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master"
+    },
+    {
+      "date": "2026-12-06T13:03:30.478Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance from the recovered Krea session records (D-071)"
+    },
+    {
+      "date": "2026-12-06T13:03:45.497Z",
+      "by": "Claude (owner instruction 2026-12-06: recovered Krea session records)",
+      "what": "Provenance: notes tidied"
     }
   ],
   "conceptBy": "owner",
@@ -335,5 +345,48 @@
       "note": "Painting as Plate in story with the details in a clear band; never type over the faces"
     }
   ],
-  "promptMissing": "The generation prompt for v001 was not supplied (it is not one of p2 to p5). Add it with: node studio/scripts/study.mjs prompt 02 --file prompt.txt"
+  "promptMissing": "Original painted-generation prompt MISSING: no 02 painted session exists in the recovered records (2026-12-06). p1 to p5 are Claude’s proposals, not the original.",
+  "provenance": {
+    "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
+    "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
+    "recorded": "2026-12-06",
+    "negativePrompt": {
+      "separateFieldRetained": false,
+      "note": "No separate negative-prompt field or text was retained in the session record. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created."
+    },
+    "promptRecovery": "missing",
+    "masterPrompt": "unconfirmed",
+    "masterPromptNote": "No painted-generation session for 02 was found in the recovered records. The original painted-generation prompt stays MISSING.",
+    "masterVerification": {
+      "status": "unverified",
+      "date": "2026-12-06",
+      "method": "Visual comparison with every recovered prompt",
+      "note": "The current master (krea-c24f638f, upscale IMG_2539) matches the Study 05 prompt (five expressive symbols: anatomical drawing, silhouette, mask, charcoal figure, abstract form), not an 02 prompt. It is now also 05’s master (D-073)."
+    },
+    "sessions": [
+      {
+        "title": "The Abstract Art Collection",
+        "link": "/agent/ec75d0eb-9bfa-4d39-bfda-d78e6b681b58",
+        "linkNote": "Relative Krea Agent link exactly as given in the record; base URL not retained",
+        "role": "vector-collection (not painted)",
+        "files": [
+          {
+            "uri": "file:bf64b36d-0b8d-4314-8c79-f0ebc420d13a",
+            "name": "the-abstract-02-invitation-to-come-together.png"
+          },
+          {
+            "uri": "file:34d94982-d271-421d-a0f9-a59b10302902",
+            "name": "the-abstract-02-invitation-to-come-together.svg"
+          }
+        ],
+        "outputsNote": "No distinct painted generation session matching this name was located. The search result titled “NYC Neo-Expressionism” is actually Study 05, **Individuality Within a Collective** (see section 9), not Invitation to Come Together.\n\nThe earlier [The Abstract Art Collection](/agent/ec75d0eb-9bfa-4d39-bfda-d78e6b681b58) session contains these later collection masters:\n- file:bf64b36d-0b8d-4314-8c79-f0ebc420d13a — `the-abstract-02-invitation-to-come-together.png`\n- file:34d94982-d271-421d-a0f9-a59b10302902 — `the-abstract-02-invitation-to-come-together.svg`\n\nThat session explicitly says the final collection was rebuilt as clean, animation-ready vector compositions. It has no original prompt, negative prompt, painted source/final, alternatives mapping, model/settings, or job IDs for the painted version. The named PNG/SVG are **vector-collection masters**, not evidence of a painted final."
+      }
+    ],
+    "generation": [],
+    "refinement": [],
+    "correction": "An earlier handoff note (THE-ABSTRACT-full-update-2026-12-06.md, outside the project) mapped the Krea chat “NYC Neo-Expressionism” to 02. That was wrong: it is the Study 05 session.",
+    "discrepancies": [
+      "The approved 02 master appears to be a Study 05 generation; the same painting is now the master of 02 and 05. Owner decision needed (D-074)"
+    ]
+  }
 }

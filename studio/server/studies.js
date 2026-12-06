@@ -69,28 +69,40 @@ export function writeTracker() {
   const core = all.filter((s) => s.collection === 'core'), supp = all.filter((s) => s.collection === 'supplementary');
   const pub = (s, f) => PUB_STATUS[s.publication?.[f]?.status || 'draft'];
   const plans = (s) => ((s.plans || []).length ? s.plans.map((p) => `${p.title} (${PUB_STATUS[p.status]})`).join('<br>') : '–');
-  const suppRows = supp.map((s) => `| ${s.number} | ${s.title} | ${s.category || '–'} | ${(s.tags || []).join(', ') || '–'} | **${ART_STATUS[s.status]}** | ${s.master ? s.master.split('/').pop() : '–'} | ${(s.versions || []).length} | ${plans(s)} |`);
-  const rows = core.map((s) => `| ${s.number} | ${s.title} | **${ART_STATUS[s.status]}** | ${s.master ? s.master.split('/').pop() : '–'} | ${(s.versions || []).length} | ${pub(s, 'post')} | ${pub(s, 'story')} | ${pub(s, 'reel')} | ${plans(s)} |`);
+  const pv = (s) => s.provenance || {};
+  const rec = (s) => PROMPT_RECOVERY[pv(s).promptRecovery] || (s.promptMissing ? 'Missing' : '–');
+  const mp = (s) => (s.master ? MASTER_PROMPT[pv(s).masterPrompt] || 'Unconfirmed' : '–');
+  const mv = (s) => (s.master ? MASTER_CHECK[pv(s).masterVerification?.status] || 'Not verified' : '–');
+  const pubAll = (s) => [...new Set(PUB_FORMATS.map((f) => pub(s, f)))].join(' / ');
+  const master = (s) => (s.master ? `${s.master.split('/').pop()}` : '**none**');
+  const suppRows = supp.map((s) => `| ${s.number} | ${s.title} | ${s.category || '–'} | **${ART_STATUS[s.status]}** | ${master(s)} | ${mv(s)} | ${upscaleState(s).label} | ${rec(s)} | ${mp(s)} | ${pubAll(s)} | ${plans(s)} |`);
+  const rows = core.map((s) => `| ${s.number} | ${s.title} | **${ART_STATUS[s.status]}** | ${master(s)} | ${mv(s)} | ${upscaleState(s).label} | ${rec(s)} | ${mp(s)} | ${pubAll(s)} | ${plans(s)} |`);
   const todo = all.flatMap((s) => [
     s.awaiting ? `- ${s.number}: ${s.awaiting}` : null,
     s.resolutionNote ? `- ${s.number}: ${s.resolutionNote}` : null,
-    s.promptMissing ? `- ${s.number}: ${s.promptMissing}` : null
+    s.promptMissing ? `- ${s.number}: ${s.promptMissing}` : null,
+    ...(pv(s).discrepancies || []).map((d) => `- ${s.number}: ${d}`)
   ].filter(Boolean));
   const md = `# Production tracker
 
 Generated from every \`study.json\` in \`studies/\` whenever a record changes. Do not edit by hand.
-Artwork approval and publication are separate tracks (D-041). Nothing is published from here.
+Five separate tracks, never inferred from each other (D-041, D-071):
+**artwork approval** (the owner's word), **master verification** (the master file checked against
+the recovered session record), **upscale** (master long side 3000 px or more), **prompt recovery**
+(a session prompt was recovered; "Master prompt" says whether it is known to be the prompt behind the
+master file) and **publication** (post / story / reel). Nothing is published from here.
+Recovered prompts are historical and are not used for new generations.
 
-| # | Study | Artwork | Master | Versions | Post | Story | Reel | Planned content |
-|---|---|---|---|---|---|---|---|---|
+| # | Study | Artwork approval | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
+|---|---|---|---|---|---|---|---|---|---|
 ${rows.join('\n')}
 
 ## Supplementary artwork
 
 Strong unused generations kept for future campaigns (\`studies/supplementary/\`), separate from the nine studies.
 
-${suppRows.length ? `| # | Artwork | Category | Tags | Artwork status | Master | Versions | Planned content |
-|---|---|---|---|---|---|---|---|
+${suppRows.length ? `| # | Artwork | Category | Artwork approval | Master | Master verification | Upscale | Prompt recovery | Master prompt | Publication | Planned content |
+|---|---|---|---|---|---|---|---|---|---|---|
 ${suppRows.join('\n')}` : 'None yet.'}
 
 ## Open items
@@ -232,6 +244,62 @@ export function registerDerivative(number, entry, by = 'dashboard') {
 }
 
 /* Explicit edits only. Status changes are logged with who made them. */
+/* ---------- Provenance (D-071) ----------
+   study.provenance keeps what the owner's recovered Krea session records say, apart from Claude's
+   proposed prompts (study.prompts):
+     promptRecovery     complete | missing | likely      was a session prompt recovered for this study?
+     masterPrompt       confirmed | likely | unconfirmed  is it known to be the prompt behind the master FILE?
+     masterVerification verified | content-match | unverified   was the master file checked against the record?
+     generation[], refinement[]   verbatim historical prompts, stored separately, reuse: false
+     sessions[]         session title, link, model and settings, every Krea file reference
+     discrepancies[]    what the evidence does not settle
+   Historical prompts are documentation only: several use devices the current rules reject
+   (a named city, crossed-out words, masks). Never paste them into a new generation. */
+export const PROMPT_RECOVERY = { complete: 'Complete (session prompt recovered)', likely: 'Likely shared, unconfirmed', missing: 'Missing' };
+export const MASTER_PROMPT = { confirmed: 'Confirmed', likely: 'Likely, not confirmed', unconfirmed: 'Unconfirmed' };
+export const MASTER_CHECK = { verified: 'Verified (file named in record)', 'content-match': 'Content matches prompt', unverified: 'Not verified' };
+export const HISTORICAL_NOTE = 'Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.';
+
+export function setProvenance(number, provenance, by = 'Claude', what = 'Provenance recorded', notes = {}) {
+  const s = readStudy(number);
+  s.provenance = { ...(s.provenance || {}), ...provenance };
+  /* open-item notes only; statuses are never touched here */
+  for (const k of ['awaiting', 'promptMissing']) if (k in notes) { if (notes[k]) s[k] = notes[k]; else delete s[k]; }
+  log(s, by, what);
+  return writeStudy(s);
+}
+
+/* Pixel size from the file header (PNG, JPEG, WebP), for the upscale column. null if unknown. */
+export function imageSize(file) {
+  try {
+    const b = fs.readFileSync(file);
+    if (b.readUInt32BE(0) === 0x89504e47) return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+    if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const t = b.toString('ascii', 12, 16);
+      if (t === 'VP8X') return { w: 1 + b.readUIntLE(24, 3), h: 1 + b.readUIntLE(27, 3) };
+      if (t === 'VP8 ') return { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff };
+      if (t === 'VP8L') { const n = b.readUInt32LE(21); return { w: (n & 0x3fff) + 1, h: ((n >> 14) & 0x3fff) + 1 }; }
+    }
+    if (b[0] === 0xff && b[1] === 0xd8) {
+      for (let i = 2; i < b.length - 9;) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const mk = b[i + 1], len = b.readUInt16BE(i + 2);
+        if (mk >= 0xc0 && mk <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(mk)) return { w: b.readUInt16BE(i + 7), h: b.readUInt16BE(i + 5) };
+        i += 2 + len;
+      }
+    }
+  } catch {}
+  return null;
+}
+/* Upscale is complete when the master's long side reaches 3000 px (the 4x upscales are 3264 to 5120) */
+export function upscaleState(s) {
+  if (!s.master) return { done: false, label: 'No master' };
+  const d = imageSize(path.join(STUDIES, s.dir, s.master));
+  if (!d) return { done: false, label: 'Unknown size' };
+  const done = Math.max(d.w, d.h) >= 3000;
+  return { done, label: `${done ? 'Complete' : 'Not done'} (${d.w} × ${d.h})`, ...d };
+}
+
 export function patchStudy(number, patch, by = 'dashboard') {
   const s = readStudy(number);
   if (patch.status !== undefined && patch.status !== s.status) {
@@ -272,6 +340,8 @@ export function verify() {
   for (const s of listStudies()) {
     for (const v of s.versions || []) { const f = path.join(STUDIES, s.dir, v.file); if (!fs.existsSync(f)) problems.push(`${s.number} missing ${v.file}`); else if (sha256(f) !== v.sha256) problems.push(`${s.number} changed ${v.file}`); }
     for (const m of s.masters || []) { const f = path.join(STUDIES, s.dir, m.file); if (!fs.existsSync(f)) problems.push(`${s.number} missing ${m.file}`); else if (sha256(f) !== m.sha256) problems.push(`${s.number} changed ${m.file}`); }
+    const ev = s.provenance?.evidence;
+    if (ev) { const f = path.join(ROOT, ev); if (!fs.existsSync(f)) problems.push(`${s.number} missing evidence ${ev}`); else if (sha256(f) !== s.provenance.evidenceSha256) problems.push(`${s.number} evidence changed ${ev}`); }
   }
   return problems;
 }
