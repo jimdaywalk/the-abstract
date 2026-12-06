@@ -5,23 +5,115 @@
   "titleJp": "どうぞ、ご一緒に。",
   "titleJpStatus": "draft",
   "status": "draft",
-  "development": "In development",
-  "concept": "An open door rather than a velvet rope. The painting should feel like being waved in: a threshold, a path and room for one more.",
-  "symbolism": [],
+  "development": "Four compositions proposed (p2 to p5), awaiting generation",
+  "concept": "A large, irregular painted opening: an abstract threshold surrounded by fragmented arrows, improvised signs, expressive charcoal gestures, torn-paper collage and symbolic pathways converging toward a shared space. The opening represents an invitation, curiosity and accessibility. It should feel welcoming, mysterious, spontaneous and culturally alive, with a small visual contradiction or mischievous detail from underground DIY culture.",
+  "symbolism": [
+    {
+      "mark": "An irregular opening left in the paint",
+      "meaning": "The invitation: a way in that is made, not built. Never a literal door"
+    },
+    {
+      "mark": "Arrows and pathways converging from different edges",
+      "meaning": "People arriving from different places toward one shared space"
+    },
+    {
+      "mark": "Improvised signs and flyer scraps",
+      "meaning": "Word of mouth: hand-made, passed on, not advertised"
+    },
+    {
+      "mark": "The mischievous detail (one per composition): a cut rope (A), an arrow escaping its map (B), a plus-one sticker (C), hazard stripes bent into an arrow (D)",
+      "meaning": "Accessibility with a wink: the barrier is undone, the rule bent"
+    }
+  ],
   "master": null,
   "masters": [],
   "versions": [],
-  "references": [],
+  "references": [
+    {
+      "r": 1,
+      "file": "references/ta-02-invitation-to-come-together-ref-001-krea-64343813-bb22-4650-b265-a2d196670acd.png",
+      "date": "2026-12-06",
+      "note": "Owner reference for study 02 (Krea, 928 x 1152): technique only, not composition. Thick impasto, oil stick, charcoal, torn kraft paper on linen. Its mask face, figures and scrawled crossed-out words are signature devices to keep out (D-043, D-059)"
+    },
+    {
+      "r": 2,
+      "file": "references/ta-02-invitation-to-come-together-ref-002-invitation-layout-a.png",
+      "date": "2026-12-06",
+      "note": "Composition plan A by Claude (A, Cut rope). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    },
+    {
+      "r": 3,
+      "file": "references/ta-02-invitation-to-come-together-ref-003-invitation-layout-b.png",
+      "date": "2026-12-06",
+      "note": "Composition plan B by Claude (B, Converging paths). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    },
+    {
+      "r": 4,
+      "file": "references/ta-02-invitation-to-come-together-ref-004-invitation-layout-c.png",
+      "date": "2026-12-06",
+      "note": "Composition plan C by Claude (C, Stuck open). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    },
+    {
+      "r": 5,
+      "file": "references/ta-02-invitation-to-come-together-ref-005-invitation-layout-d.png",
+      "date": "2026-12-06",
+      "note": "Composition plan D by Claude (D, Split). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    }
+  ],
   "prompts": [
     {
       "id": "p1",
       "date": "2026-12-06",
-      "status": "proposed",
+      "status": "superseded",
       "tool": "Krea",
       "text": "an open doorway painted in cobalt blue with a yellow staircase leading into it, hand-drawn arrows pointing inward, a lot of bare canvas around the door, raw expressive painting on exposed warm off-white canvas, acrylic impasto and oil stick, charcoal drawing, a little torn paper collage, quick hand-drawn arrows and marks, spontaneous gestures, early 1980s downtown painting energy made today, freshly made, large areas of untouched canvas, asymmetric composition with Japanese restraint and negative space, palette limited to cadmium red, taxi yellow, cobalt blue, charcoal black and warm off-white, 4:5 portrait",
       "negative": "copyright symbol, crown, skull, crossed-out words, legible text, letters, words, numbers, signature, named artists, Basquiat, Haring, graffiti tags, spray paint, drips, aged or stained paper, sepia, vintage filter, film grain, frame, gallery wall, photo of a room, 3D render, gradients, neon, Japanese flag, red sun, realistic people",
       "forVersion": null,
-      "note": "Proposed by Claude for the next generation; not used yet. Avoids the signature devices noted in the 07 review.",
+      "note": "Proposed by Claude for the next generation; not used yet. Avoids the signature devices noted in the 07 review. | Superseded 2026-12-06 by the owner’s brief, which rules out literal doorways (p2 to p5)",
+      "by": "Claude"
+    },
+    {
+      "id": "p2",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Invitation A, Cut rope. A huge field of cadmium red impasto covers most of the canvas, dragged and layered, with a large irregular opening of bare off-white canvas left unpainted in the upper right: a ragged, lopsided gap in the red, not a door. A rope of thick charcoal oil stick hangs across the opening and is cut in the middle, both loose ends dangling. Fragmented charcoal arrows climb from the lower left toward the gap, heavy black oil-stick strokes pile up in the lower-left corner, a torn kraft-paper scrap with a small hand-drawn arrow is stuck near the opening, one patch of cobalt in the lower-right corner and a quick dab of taxi yellow at the top left. Parts of the red edge around the opening have been painted over and redrawn, the corrections left visible. raw expressive painting on warm off-white primed canvas, early 1980s downtown painting energy made today, crossed with the cut-and-paste rawness of an experimental underground club flyer and contemporary Japanese spatial awareness, thick acrylic impasto, aggressive oil stick, heavy charcoal gestures, torn-paper and photocopy collage, visible painted-over corrections, confident handwritten marks and arrows, cadmium red dominant, heavy charcoal black, warm off-white, small selective accents of taxi yellow and cobalt blue, asymmetric, welcoming, mysterious, spontaneous, culturally alive, freshly painted, portrait 4:5",
+      "negative": "doorway, door, door frame, arch, window, realistic architecture, building, room interior, corridor, perspective, human figures, people, faces, masks, eyes, symmetrical composition, centred composition, red circle, red sun, flag, crossed-out words, scribbled pseudo-words, legible text, letters, words, signature, logo, brand name, copyright symbol, crown, skull, named artists, graffiti tags, spray paint, drips, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, excessive scratches, clean vector graphics, flat graphic shapes, gradients, neon, 3D render, frame, gallery wall, photo of a room",
+      "forVersion": null,
+      "note": "Study 02 composition A. Style reference: ref-001 (the owner's painting), low to medium strength, technique only. Layout plan: ref invitation-layout-a",
+      "by": "Claude"
+    },
+    {
+      "id": "p3",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Invitation B, Converging paths. A small irregular opening of bare canvas near the top left edge, ringed by thick, broken cadmium red impasto. Several improvised pathways rise from the bottom edge, each starting at a different point and converging on the opening: a heavy charcoal track, a strip of bare canvas scraped through red paint, a cobalt oil-stick line and a thin wandering black line. The lower half of the canvas is a dense cadmium red ground, the upper right left almost bare. A torn photocopied scrap like a fragment of a hand-made flyer is pasted on the right, with a tiny charcoal map whose arrows all point to the same spot, except one arrow that runs off the paper and keeps going in red paint on the canvas. A small dab of taxi yellow beside the opening. raw expressive painting on warm off-white primed canvas, early 1980s downtown painting energy made today, crossed with the cut-and-paste rawness of an experimental underground club flyer and contemporary Japanese spatial awareness, thick acrylic impasto, aggressive oil stick, heavy charcoal gestures, torn-paper and photocopy collage, visible painted-over corrections, confident handwritten marks and arrows, cadmium red dominant, heavy charcoal black, warm off-white, small selective accents of taxi yellow and cobalt blue, asymmetric, welcoming, mysterious, spontaneous, culturally alive, freshly painted, portrait 4:5",
+      "negative": "doorway, door, door frame, arch, window, realistic architecture, building, room interior, corridor, perspective, human figures, people, faces, masks, eyes, symmetrical composition, centred composition, red circle, red sun, flag, crossed-out words, scribbled pseudo-words, legible text, letters, words, signature, logo, brand name, copyright symbol, crown, skull, named artists, graffiti tags, spray paint, drips, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, excessive scratches, clean vector graphics, flat graphic shapes, gradients, neon, 3D render, frame, gallery wall, photo of a room",
+      "forVersion": null,
+      "note": "Study 02 composition B. Style reference: ref-001 (the owner's painting), low to medium strength, technique only. Layout plan: ref invitation-layout-b",
+      "by": "Claude"
+    },
+    {
+      "id": "p4",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Invitation C, Stuck open. On the left, a large ragged loop of cadmium red impasto, thick and lopsided, open on its right side like something that was meant to close and was left open on purpose; its inside is bare canvas. Down the right edge, a loose column of improvised signs: torn kraft paper, a black painted panel, a cobalt panel, each with a rough charcoal arrow pointing toward the gap in the loop. Stuck at the edge of the gap, a small taxi yellow round sticker with a hand-drawn plus one on it, like a guest-list mark. A red wash runs along the bottom, heavy charcoal strokes in the lower-left corner, charcoal marks and corrections all over the loop. The loop is irregular and angular, never a circle. raw expressive painting on warm off-white primed canvas, early 1980s downtown painting energy made today, crossed with the cut-and-paste rawness of an experimental underground club flyer and contemporary Japanese spatial awareness, thick acrylic impasto, aggressive oil stick, heavy charcoal gestures, torn-paper and photocopy collage, visible painted-over corrections, confident handwritten marks and arrows, cadmium red dominant, heavy charcoal black, warm off-white, small selective accents of taxi yellow and cobalt blue, asymmetric, welcoming, mysterious, spontaneous, culturally alive, freshly painted, portrait 4:5",
+      "negative": "doorway, door, door frame, arch, window, realistic architecture, building, room interior, corridor, perspective, human figures, people, faces, masks, eyes, symmetrical composition, centred composition, red circle, red sun, flag, crossed-out words, scribbled pseudo-words, legible text, letters, words, signature, logo, brand name, copyright symbol, crown, skull, named artists, graffiti tags, spray paint, drips, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, excessive scratches, clean vector graphics, flat graphic shapes, gradients, neon, 3D render, frame, gallery wall, photo of a room",
+      "forVersion": null,
+      "note": "Study 02 composition C. Style reference: ref-001 (the owner's painting), low to medium strength, technique only. Layout plan: ref invitation-layout-c",
+      "by": "Claude"
+    },
+    {
+      "id": "p5",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Invitation D, Split. Two heavy masses push in from the sides and leave an irregular diagonal opening of bare canvas between them, widening toward the bottom: on the left a large cadmium red field slashed with black oil stick, on the right a dense charcoal-black mass with cadmium red impasto dragged through it. Inside the opening, low down, a short barrier of hand-painted taxi yellow and black hazard stripes, bent out of line so that it turns into an arrow pointing in. A thin charcoal arrow rises through the gap, a patch of cobalt in the top right corner, torn paper fragments and painted-over corrections along both edges of the opening. Not a road, not a street: a gap between two painted masses. raw expressive painting on warm off-white primed canvas, early 1980s downtown painting energy made today, crossed with the cut-and-paste rawness of an experimental underground club flyer and contemporary Japanese spatial awareness, thick acrylic impasto, aggressive oil stick, heavy charcoal gestures, torn-paper and photocopy collage, visible painted-over corrections, confident handwritten marks and arrows, cadmium red dominant, heavy charcoal black, warm off-white, small selective accents of taxi yellow and cobalt blue, asymmetric, welcoming, mysterious, spontaneous, culturally alive, freshly painted, portrait 4:5",
+      "negative": "doorway, door, door frame, arch, window, realistic architecture, building, room interior, corridor, perspective, human figures, people, faces, masks, eyes, symmetrical composition, centred composition, red circle, red sun, flag, crossed-out words, scribbled pseudo-words, legible text, letters, words, signature, logo, brand name, copyright symbol, crown, skull, named artists, graffiti tags, spray paint, drips, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, excessive scratches, clean vector graphics, flat graphic shapes, gradients, neon, 3D render, frame, gallery wall, photo of a room",
+      "forVersion": null,
+      "note": "Study 02 composition D. Style reference: ref-001 (the owner's painting), low to medium strength, technique only. Layout plan: ref invitation-layout-d",
       "by": "Claude"
     }
   ],
@@ -55,6 +147,63 @@
       "date": "2026-12-06T09:50:00.000Z",
       "by": "Claude",
       "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T10:41:41.248Z",
+      "by": "Claude",
+      "what": "Reference 001 added"
+    },
+    {
+      "date": "2026-12-06T10:41:41.291Z",
+      "by": "Claude",
+      "what": "Reference 002 added"
+    },
+    {
+      "date": "2026-12-06T10:41:41.330Z",
+      "by": "Claude",
+      "what": "Reference 003 added"
+    },
+    {
+      "date": "2026-12-06T10:41:41.370Z",
+      "by": "Claude",
+      "what": "Reference 004 added"
+    },
+    {
+      "date": "2026-12-06T10:41:41.413Z",
+      "by": "Claude",
+      "what": "Reference 005 added"
+    },
+    {
+      "date": "2026-12-06T10:41:41.445Z",
+      "by": "Claude",
+      "what": "Prompt p2 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:41:41.481Z",
+      "by": "Claude",
+      "what": "Prompt p3 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:41:41.516Z",
+      "by": "Claude",
+      "what": "Prompt p4 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:41:41.547Z",
+      "by": "Claude",
+      "what": "Prompt p5 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:41:55.620Z",
+      "by": "Claude",
+      "what": "Owner brief recorded as the concept (previous concept: “An open door rather than a velvet rope. The painting should feel like being waved in: a threshold, a path and room for one more.”). Reference ref-001 (owner, technique only), four layout plans and four proposed prompts added; p1 superseded. Status unchanged (Draft)"
     }
-  ]
+  ],
+  "conceptBy": "owner",
+  "brief": {
+    "date": "2026-12-06",
+    "by": "owner",
+    "text": "Raw early-1980s downtown neo-expressionism meets experimental underground club flyers and contemporary Japanese spatial awareness. A large, irregular painted opening or abstract threshold, surrounded by fragmented arrows, improvised signs, expressive charcoal gestures, torn-paper collage and symbolic pathways converging toward a shared space. The opening represents an invitation, curiosity and accessibility. Cadmium red dominant, heavy charcoal black, warm off-white, selective taxi yellow and cobalt blue accents. Thick acrylic impasto, aggressive oil stick, visible artistic corrections, confident handwritten markings. A small visual contradiction or mischievous detail inspired by underground DIY culture. Welcoming, mysterious, spontaneous, culturally alive. Avoid realistic architecture, literal doorways, conventional human figures, symmetrical compositions, artificial aging and excessive scratches. Attached artwork for technique only, not composition. Four substantially different portrait 4:5 artworks. No brand title, signature or logo."
+  },
+  "awaiting": "Four compositions are ready to generate in Krea (prompts p2 to p5, layout plans ref-002 to ref-005). Send back the ones you like: each is imported as a new version, master and approval only on your word"
 }

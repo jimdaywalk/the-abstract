@@ -314,11 +314,24 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
         )}
       </Section>
 
+      {(s.references || []).length > 0 && (
+        <Section title="References">
+          <div className="st-versions">
+            {s.references.map((r) => (
+              <figure key={r.r}>
+                <a href={fileUrl(s, r.file)} target="_blank" rel="noreferrer"><img src={fileUrl(s, r.file)} alt="" loading="lazy" /></a>
+                <figcaption><b>ref-{pad(r.r)}</b> {r.date}{r.note && <span>{r.note}</span>}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </Section>
+      )}
+
       <Section title="Generation prompts">
         {(s.prompts || []).length === 0 && <p className="hint">No prompt recorded yet.</p>}
         {(s.prompts || []).map((p) => (
           <div key={p.id} className="st-prompt">
-            <header><b>{p.id}</b> {p.date} · {p.tool} · <em className={'chip c-' + (p.status === 'used' ? 'approved' : 'draft')}>{p.status === 'used' ? 'used' : 'proposed'}</em>{p.forVersion ? ` · v${pad(p.forVersion)}` : ''} <Btn quiet onClick={() => { navigator.clipboard.writeText(p.text); say('Prompt copied'); }}>Copy</Btn></header>
+            <header><b>{p.id}</b> {p.date} · {p.tool} · <em className={'chip c-' + (p.status === 'used' ? 'approved' : 'draft')}>{p.status === 'used' ? 'used' : p.status === 'superseded' ? 'superseded' : 'proposed'}</em>{p.forVersion ? ` · v${pad(p.forVersion)}` : ''} <Btn quiet onClick={() => { navigator.clipboard.writeText(p.text); say('Prompt copied'); }}>Copy</Btn>{p.negative && <Btn quiet onClick={() => { navigator.clipboard.writeText(p.negative); say('Negative prompt copied'); }}>Copy negative</Btn>}</header>
             <p className="mono">{p.text}</p>
             {p.negative && <p className="mono dim">Negative: {p.negative}</p>}
             {p.note && <p className="hint">{p.note}</p>}
