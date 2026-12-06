@@ -43,7 +43,8 @@
       "sha256": "28328c11f6a5ddc710f7e327706812dddfafee5c276606b7ebec7dd3ee2d65db",
       "note": "Owner instruction: approved master for study 06",
       "superseded": "2026-12-06",
-      "supersededBy": 2
+      "supersededBy": 2,
+      "source": "krea-faee70df (928 × 1152), archived"
     },
     {
       "m": 2,
@@ -51,7 +52,8 @@
       "from": 2,
       "date": "2026-12-06",
       "sha256": "fd4f33b66575a7c15c3d7b54f0ba3c9a791f24cfb444e2d19e395f43e651e312",
-      "note": "Owner instruction 2026-12-06: the 4x upscale becomes the master; m001 archived (D-078)"
+      "note": "Owner instruction 2026-12-06: the 4x upscale becomes the master; m001 archived (D-078)",
+      "source": "Owner’s 4x upscale of v001 (krea-faee70df), received as study-06-four-broken-rings-upscaled-4x.png"
     }
   ],
   "versions": [
@@ -63,7 +65,7 @@
       "sourceName": "krea-faee70df-4db8-4221-b7c8-864433da3193.png",
       "sha256": "28328c11f6a5ddc710f7e327706812dddfafee5c276606b7ebec7dd3ee2d65db",
       "prompt": null,
-      "note": "Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of a full Krea download: replace with the full-resolution file"
+      "note": "Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of a full Krea download: replace with the full-resolution file (Resolved 2026-12-06: v002 is the 4x upscale, 3712 × 4608, now master m002, D-078)"
     },
     {
       "v": 2,
@@ -175,6 +177,11 @@
       "date": "2026-12-06T15:03:24.318Z",
       "by": "Claude",
       "what": "Open items closed: upscale received and verified (D-078)"
+    },
+    {
+      "date": "2026-12-06T15:13:58.213Z",
+      "by": "Claude",
+      "what": "Master source metadata corrected (D-079)"
     }
   ],
   "conceptBy": "owner",
@@ -238,7 +245,12 @@
       "status": "content-match",
       "date": "2026-12-06",
       "method": "Visual comparison with the recovered 06 prompt",
-      "note": "Two pairs of near-identical broken rings, the second pair altered on closer inspection: “two visually related painted symbols that initially appear almost identical”. krea-faee70df is not named in the record."
+      "note": "Two pairs of near-identical broken rings, the second pair altered on closer inspection: “two visually related painted symbols that initially appear almost identical”. krea-faee70df is not named in the record.",
+      "upscale": {
+        "date": "2026-12-06",
+        "method": "Pixel comparison of m002 (downscaled 4x) with m001",
+        "note": "Exactly 4x; mean difference 1.6/255; no region above 2.5 (D-078)"
+      }
     },
     "sessions": [
       {
@@ -305,6 +317,7 @@
       "description": "Four broken rings with repeating zigzags (owner’s description)",
       "file": "krea-faee70df; its 4x upscale study-06-four-broken-rings-upscaled-4x.png (3712 × 4608, now v002 and master m002). IMG_2551.jpeg (ChatGPT’s name) not received separately",
       "method": "Visual check of the local master; the 4x upscale verified against it pixel by pixel at master size (mean difference 1.6/255)"
-    }
+    },
+    "masterSource": "m002: owner’s 4x upscale of krea-faee70df (v001), received as study-06-four-broken-rings-upscaled-4x.png, 3712 × 4608 PNG, sha256 fd4f33b6…"
   }
 }

@@ -345,6 +345,16 @@
       "date": "2026-12-06T13:47:07.091Z",
       "by": "Claude",
       "what": "Provenance: stale symbolism flagged"
+    },
+    {
+      "date": "2026-12-06T15:13:58.178Z",
+      "by": "Owner",
+      "what": "Missing-prompt investigation closed; prompt remains unavailable (D-079)"
+    },
+    {
+      "date": "2026-12-06T15:14:16.404Z",
+      "by": "Claude",
+      "what": "Open item reworded: investigation closed (D-079)"
     }
   ],
   "conceptBy": "owner",
@@ -405,7 +415,7 @@
       "note": "Painting as Plate in story with the details in a clear band; never type over the faces"
     }
   ],
-  "promptMissing": "Original painted-generation prompt MISSING: no 02 painted session exists in the recovered records (2026-12-06). p1 to p5 are Claude’s proposals, not the original.",
+  "promptMissing": "Original painted-generation prompt unavailable. Investigation closed by the owner (D-079); not to be fabricated. p1 to p5 are Claude’s proposals, not the original.",
   "provenance": {
     "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
     "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
@@ -456,6 +466,11 @@
       "description": "Five expressive figures and a central multicoloured abstract face (owner’s description)",
       "file": "krea-64343813 / IMG_2540 upscale (ChatGPT: IMG_2540(1).jpeg)",
       "method": "Owner identification; IMG_2540 checked against krea-64343813 pixel by pixel"
+    },
+    "investigationClosed": {
+      "date": "2026-12-06",
+      "by": "Owner",
+      "note": "Investigation into the missing original prompt closed by the owner (D-079). The prompt remains unavailable; no further search."
     }
   }
 }

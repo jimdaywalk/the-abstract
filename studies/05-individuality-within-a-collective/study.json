@@ -59,7 +59,7 @@
     "en": "Study 05. Individuality within a collective.\nDifferent people. Same room.",
     "jp": "習作 05「みんなの中の、ひとり」\nちがう人たち、同じ部屋。",
     "jpChecked": false,
-    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+    "note": "Editorial line PENDING the owner’s decision (D-079): “Different people. Same room.” is a library draft, not approved. Japanese titles are drafts"
   },
   "publication": {
     "post": {
@@ -125,6 +125,11 @@
       "date": "2026-12-06T14:23:40.425Z",
       "by": "Owner",
       "what": "Image-model generation prompt added as historical record (g2), separate from the session prompt (g1)"
+    },
+    {
+      "date": "2026-12-06T15:13:58.131Z",
+      "by": "Claude",
+      "what": "Captions edited"
     }
   ],
   "provenance": {

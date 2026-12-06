@@ -34,10 +34,10 @@
   "references": [],
   "prompts": [],
   "captions": {
-    "en": "Study 03. Rhythm and improvisation.",
-    "jp": "習作 03「リズムと即興」",
+    "en": "Study 03. Rhythm and improvisation.\nOFFBEAT. ON PURPOSE.",
+    "jp": "習作 03「リズムと即興」\nわざと、拍をずらして。",
     "jpChecked": false,
-    "note": "Line to be chosen: “Familiar faces. Unfamiliar sounds.” now belongs to study 06 (D-064). Japanese title is a draft"
+    "note": "OFFBEAT. ON PURPOSE. is the owner’s approved line (2026-12-06, D-079). Japanese わざと、拍をずらして。 and the study title are drafts pending native review"
   },
   "publication": {
     "post": {
@@ -103,9 +103,19 @@
       "date": "2026-12-06T15:03:30.698Z",
       "by": "Claude",
       "what": "Upscale received compressed: not imported (D-078)"
+    },
+    {
+      "date": "2026-12-06T15:13:58.049Z",
+      "by": "Owner",
+      "what": "Captions edited"
+    },
+    {
+      "date": "2026-12-06T15:14:16.267Z",
+      "by": "Claude",
+      "what": "Caption line approved (D-079)"
     }
   ],
-  "awaiting": "Master assigned from recovered evidence (D-072); artwork status unchanged. Choose a caption line; upscale 4x.",
+  "awaiting": "Master assigned from recovered evidence (D-072); artwork status unchanged. Upscale 4x received compressed; waiting for the 7296 × 9152 PNG.",
   "provenance": {
     "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
     "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
@@ -220,7 +230,6 @@
       "Master assigned from recovered evidence (D-072): krea-25ed09c6 is not in the 03 session file list. It appears in the 08 and 09 session lists, probably as an uploaded reference",
       "The session’s one named output, krea-14f9d576, is not in the library",
       "Master 1824 × 2288: no upscale yet",
-      "No caption line yet (its earlier line moved to 06)",
       "Upscale sent 2026-12-06 arrived as a 1824 × 2288 JPEG (compressed in transfer, the size of the current master), not the 7296 × 9152 PNG described: not imported. Send the full-size PNG by file transfer, not chat (D-078)"
     ],
     "identification": {

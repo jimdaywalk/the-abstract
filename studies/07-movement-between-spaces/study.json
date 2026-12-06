@@ -67,10 +67,10 @@
   "references": [],
   "prompts": [],
   "captions": {
-    "en": "Study 07. Movement between spaces.\nCome as you are. Leave as someone else.",
-    "jp": "習作 07「空間から空間へ」\nそのままで来て、少しちがう自分で帰る。",
+    "en": "Study 07. Movement between spaces.\nGOING SOMEWHERE. SORT OF.",
+    "jp": "習作 07「空間から空間へ」\nどこかへ。たぶん。",
     "jpChecked": false,
-    "note": "“Come as you are. Leave as someone else.” is a proposed line (copy library), not yet approved. Japanese is a draft"
+    "note": "GOING SOMEWHERE. SORT OF. is the owner’s approved line (2026-12-06, D-079); it replaces the proposal “Come as you are. Leave as someone else.” (D-061). Japanese どこかへ。たぶん。 and the study title are drafts pending native review"
   },
   "publication": {
     "post": {
@@ -131,6 +131,11 @@
       "date": "2026-12-06T15:03:30.770Z",
       "by": "Claude",
       "what": "Upscale received compressed: not imported (D-078)"
+    },
+    {
+      "date": "2026-12-06T15:13:58.106Z",
+      "by": "Owner",
+      "what": "Captions edited"
     }
   ],
   "provenance": {

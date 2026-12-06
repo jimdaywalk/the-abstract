@@ -11,7 +11,7 @@
     "hospitality",
     "human connection"
   ],
-  "status": "draft",
+  "status": "approved",
   "concept": "Three expressive figures share food, drinks and conversation around a table. The overlapping gestures, spontaneous brushwork and intimate composition represent the warmth of bringing people together. The small ladder motif connects the artwork to our recurring visual symbolism. This piece reinforces that THE ABSTRACT is more than a music event. Food, conversation, creativity and human connection are equally important.",
   "conceptBy": "owner",
   "symbolism": [
@@ -191,10 +191,19 @@
       "date": "2026-12-06T13:46:14.553Z",
       "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
       "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T15:13:57.505Z",
+      "by": "Owner",
+      "what": "Artwork status: Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T15:14:16.340Z",
+      "by": "Claude",
+      "what": "Open item closed: approved by the owner (D-079)"
     }
   ],
   "purpose": "Strong unused Krea generation kept for future campaigns: food collaborator announcements, the FOOD slot and hospitality content",
-  "awaiting": "Master m001 is the 4x upscale (v002). Artwork status left at Draft: say the word to approve",
   "provenance": {
     "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
     "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",

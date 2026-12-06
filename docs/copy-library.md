@@ -98,11 +98,11 @@ in the Studies dashboard. All Japanese titles are **drafts**.
 |---|---|---|---|
 | 01 | Human Connection | 人と人 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. / もう少し自由な発想を。型にはまらずに。 (owner's version, unpublished; JP differs from the About line, D-054) |
 | 02 | An Invitation to Come Together | どうぞ、ご一緒に。 | COME AS YOU ARE. / そのままの自分で。 (owner's lines, unpublished; overlaps the 07 proposal, D-061) |
-| 03 | Musical Rhythm and Improvisation | リズムと即興 | To be chosen: its line now belongs to 06 (D-064) |
+| 03 | Musical Rhythm and Improvisation | リズムと即興 | OFFBEAT. ON PURPOSE. / わざと、拍をずらして。 (owner's line, approved 2026-12-06, D-079; JP draft) |
 | 04 | Playfulness and Absurdity | 遊びとナンセンス | MAKES PERFECT NONSENSE. / 意味があるようで、ない。 (owner's lines, unpublished) |
-| 05 | Individuality Within a Collective | みんなの中の、ひとり | Different people. Same room. (draft JP) |
+| 05 | Individuality Within a Collective | みんなの中の、ひとり | **Pending** (D-079). Different people. Same room. is a library draft, not approved |
 | 06 | Familiarity and Discovery | なじみと発見 | FAMILIAR FACES. UNFAMILIAR SOUNDS. / 見慣れた顔。聴き慣れない音。 (owner's version, unpublished; JP punctuation differs from the hero, D-064) |
-| 07 | Movement Between Spaces | 空間から空間へ | Come as you are. Leave as someone else. (**proposed line**, below) |
+| 07 | Movement Between Spaces | 空間から空間へ | GOING SOMEWHERE. SORT OF. / どこかへ。たぶん。 (owner's line, approved 2026-12-06, D-079; JP draft) |
 | 08 | Japanese Negative Space | 間 | A LITTLE MORE ROOM. / もう少し、余白を。 (owner's lines, unpublished) |
 | 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 (owner's version, unpublished; JP differs from the banner, D-051) |
 
@@ -120,6 +120,6 @@ Ideas only: they are not used anywhere until the owner approves them.
 |---|---|---|
 | TOKYO, SOMETIMES. | 東京、ときどき。 | Replacement kicker (O-07). Honest about no schedule |
 | A ROOM IN TOKYO. | 東京の、ある部屋で。 | Replacement kicker |
-| Come as you are. Leave as someone else. | そのままで来て、少しちがう自分で帰る。 | Slightly absurd; about the experience, not the people. Drafted into study 07's caption; needs approval before publishing |
+| Come as you are. Leave as someone else. | そのままで来て、少しちがう自分で帰る。 | Slightly absurd; about the experience, not the people. No longer 07's caption: 07 has its own line (D-079) |
 | No dress code. Some code. | ドレスコードなし。気分のコードはあり。 | Wordplay; possibly too cute. Test it |
 | Bring a friend. Leave with two. | 友だちと来て、もう一人と帰る。 | The social experiment in six words |
