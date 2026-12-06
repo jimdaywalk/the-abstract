@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../public/assets/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="_shared/template.css">
+<script src="../public/event.js"></script>
+<script src="../brand/compositions.js"></script>
+<script src="../brand/copy.js"></script>
+<script src="_shared/engine.js"></script>
+<title>share</title>
+<!--
+  LINK PREVIEW IMAGE (Open Graph, 1200 x 630). Rendered to public/assets/brand/share.png
+  ?comp=stoop|...   ?bg=charcoal|...
+-->
+</head>
+<body>
+<div class="frame share" id="frame"></div>
+<script>
+  const { frame, ground } = TA.setupFrame({ name: 'share', format: 'share' });
+  const L = TA.COPY.imagination;
+  frame.innerHTML =
+    '<div><div class="wordmark"><span class="l">THE</span><span class="l">ABSTRACT<span class="full-stop">.</span></span></div>' +
+    '<div class="tagline">' + TA.esc(L.en) + TA.jp(L.jp) + '</div>' +
+    '<div class="handle">Tokyo · @theabstract.jp</div></div>' +
+    '<div class="art-box">' + TA.art(TA.params.get('comp') || 'stoop', { ground }) + '</div>';
+  TA.ready();
+</script>
+</body>
+</html>

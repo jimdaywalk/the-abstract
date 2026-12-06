@@ -1,0 +1,96 @@
+# Copy library & voice
+
+The **live website is the source of truth** for approved copy (brief §11).
+This page is the reference library; `brand/copy.js` is the same list in a
+form the templates can read. Keep both in sync.
+
+---
+
+## Voice in one breath
+
+An independent artist collective talking to its friends. Short, human,
+playful, poetic, slightly irreverent, occasionally absurd. Smart without
+showing off. Serious about the gathering, not about ourselves.
+
+**Moves that work:** small contradictions ("deep, but not that deep"),
+pairs ("Old friends. New friends."), plain observations, a wink.
+
+**Never:** corporate or luxury language, nightlife slogans, inspirational
+filler, slang put on for effect, underground posturing, explaining the
+references, describing the audience by demographics, describing the venue's
+interior, New York, records, art on walls, exclusivity.
+
+## Mechanics
+
+- **THE ABSTRACT** is always in capitals. The vermilion full stop belongs to
+  the wordmark; whether it also appears mid-sentence is pending (D-025).
+- **No em dashes.** Use a full stop, a comma or a line break.
+- **No Oxford commas.** "Music, ideas and a reminder…"
+- Curly apostrophes in published copy (’).
+- Event details are facts: TBA / TBD until confirmed (`近日公開`, `調整中`,
+  `近日発表`). Never a guess.
+- Don't say "quarterly" (or any schedule) in public.
+
+## Japanese
+
+- Japanese sits beneath meaningful English copy: secondary, but readable.
+- Write it for Japanese readers. Keep the rhythm, humour and intention
+  rather than the literal words.
+- Don't duplicate brand or artist names in Japanese. Names stay as the artist
+  writes them. Translate roles (Special Guest / 特別ゲスト), not names.
+- Break lines between phrases only. In `event.js` and `copy.js`, mark break
+  points with ` / `. On the site use `<span class="jp-chunk">`.
+- Not every English line needs Japanese: labels like DJ need none.
+- Anything Claude drafts is marked `draft` and needs a native speaker
+  (D-027).
+
+---
+
+## Lines
+
+| Key | English | Japanese | Status | Where |
+|---|---|---|---|---|
+| experiment | THE ABSTRACT is an experiment in getting people together. | 人が集まること、そのものの実験。 | live | About lead (site JP currently repeats the brand, D-019) |
+| imagination | A little more imagination. A little less convention. | 想像力はもう少し、常識はもう少し控えめに。 | live | About; share image |
+| everybody | Everybody is somebody. Nobody has to be anybody. | 誰もが何者かで、誰も何者かにならなくていい。 | live | **Banner only** |
+| deep | It’s deep, but not that deep. | 深いようで、そこまで深くない。 | live | Banner |
+| familiar | Familiar faces. Unfamiliar sounds. | 見慣れた顔、聴き慣れない音。 | live | Hero |
+| friends | Old friends. New friends. | 昔からの仲間も、はじめましても。 | live | Hero |
+| somewhere | Somewhere you’ve never been before. | まだ誰も知らない、どこかの夜へ。 | live | Hero |
+| sameRoom | Different people. Same room. | ちがう人たち、同じ部屋。 | **draft JP** | Library |
+| sameCity | Same city. Different world. | 同じ街、ちがう世界。 | live | Hero lead. **Not in the banner** (X-001) |
+| taste | Good taste. No taste tests. | センスはある。でも、試される場所じゃない。 | live | About. **Not in the banner** (X-002) |
+
+### Site labels (live)
+
+| English | Japanese |
+|---|---|
+| TOKYO AFTER DARK. (pending D-024) | 夜の東京、その先へ。 |
+| NEXT GATHERING | 次回の開催 |
+| THE NEXT HAPPENING. | 次回の開催 |
+| SOUND & SELECTORS. | 音楽とセレクター |
+| ABOUT | この場所について |
+| FIND US | アクセス |
+| RESERVE | 予約 |
+| CONTACT | お問い合わせ |
+| MADE IN TOKYO. | 東京発。 |
+| Date / Time / Location / Venue / Admission | 日程 / 時間 / 場所 / 会場 / 料金 |
+| TBA | 近日公開 |
+| TBD (place) | 調整中 |
+| TBD + TO BE ANNOUNCED (people) | 近日発表 |
+| VJ / FOOD | 映像 / フード |
+| Special Guest | 特別ゲスト |
+
+---
+
+## Proposed lines (not approved)
+
+Ideas only: they are not used anywhere until the owner approves them.
+
+| English | Japanese (draft) | Thinking |
+|---|---|---|
+| TOKYO, SOMETIMES. | 東京、ときどき。 | Replacement kicker (O-07). Honest about no schedule |
+| A ROOM IN TOKYO. | 東京の、ある部屋で。 | Replacement kicker |
+| Come as you are. Leave as someone else. | そのままで来て、少しちがう自分で帰る。 | Slightly absurd; about the experience, not the people |
+| No dress code. Some code. | ドレスコードなし。気分のコードはあり。 | Wordplay; possibly too cute. Test it |
+| Bring a friend. Leave with two. | 友だちと来て、もう一人と帰る。 | The social experiment in six words |

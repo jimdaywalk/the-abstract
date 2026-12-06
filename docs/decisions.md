@@ -1,0 +1,73 @@
+# Creative & technical decisions
+
+The memory of the project. Check here **before suggesting anything**:
+if an idea is under *Rejected*, do not suggest it again unless the owner
+reopens it. If it is *Pending*, it needs the owner's answer before work starts.
+
+Format: ID · date · decision · why · who decided.
+Statuses: **Approved** · **Pending** (needs owner) · **Rejected** (do not re-suggest) · **Superseded**.
+
+---
+
+## Approved
+
+| ID | Date | Decision | Why | By |
+|---|---|---|---|---|
+| D-001 | 2026-12-06 | The imported Juice AI site is the visual baseline. Improve it; no redesign without approval | Preserve the character that already works | Owner |
+| D-002 | 2026-12-06 | Static site: HTML/CSS/JS in `public/`, no framework, build step, database or backend. GitHub plus Cloudflare Pages | Lightweight, no proprietary builder, cheap to run | Owner |
+| D-003 | 2026-12-06 | Self-host every asset. Contact is a plain `mailto:hello@theabstract.jp` | The Juice copy hotlinked its flyer and carried broken Cloudflare email markup | Claude, accepted |
+| D-004 | 2026-12-06 | All per-event content lives in `public/event.js` and is rendered into the page | One file to edit; website and templates cannot disagree | Owner request |
+| D-005 | 2026-12-06 | Domain `theabstract.jp`; Instagram `@theabstract.jp` | Owner | Owner |
+| D-006 | 2026-12-06 | iPhone performance pass: no per-shape `will-change`, on-screen-only scroll work, banner paused off-screen, unused font weights dropped, flyer 351 → 222 KB, cache headers | Owner request; visually identical | Owner request |
+| D-007 | 2026-12-06 | FIND US button hidden until a venue is entered in `event.js` | The Soho House link pointed at a dummy venue | Owner (remove Soho House); Claude (hide) |
+| D-008 | 2026-12-06 | Design tokens in `public/assets/brand/tokens.css`. The site's audited values are canonical (`#E5D0A8`, `#B83F2D`, `#294768`), not the brief's alternative references | Brief §07: audit, preserve, consolidate. Pixel-identical | Brief |
+| D-009 | 2026-12-06 | Creative toolkit: motif library, compositions, HTML templates, renderer (`tools/render.js`) for posts, stories, flyers, share image, profile icon and video loops. Exports are not committed | Brief: creative infrastructure beyond the website | Brief |
+| D-010 | 2026-12-06 | SOUND & SELECTORS is organised as DJ / VJ / FOOD, each with an indigo tag. FOOD is not a section or nav item | Brief §14, §16 | Brief |
+| D-011 | 2026-12-06 | Unconfirmed VJ and FOOD show `TBD` + `TO BE ANNOUNCED` + `近日発表` | Brief §16 | Brief |
+| D-012 | 2026-12-06 | Optional event fields: edition, venue, admission, reservation link. Each stays hidden until filled in | Brief §16; never show placeholders as confirmed | Brief |
+| D-013 | 2026-12-06 | Social metadata (Open Graph, Twitter card), 1200 × 630 share image rendered from the `share` template, full-stop favicon (vermilion dot on charcoal) | Brief §17. The favicon uses only the approved wordmark dot, not an unapproved icon concept | Brief |
+| D-014 | 2026-12-06 | Page title `THE ABSTRACT. Tokyo After Dark` (em dash removed) | Brief §10: no em dashes | Brief |
+| D-015 | 2026-12-06 | The blue banner scrolls continuously; every phrase uses identical typography; current phrases are "Everybody is somebody. Nobody has to be anybody." and "It’s deep, but not that deep." | Brief §11, §15 | Brief |
+
+## Pending (needs the owner)
+
+| ID | Raised | Question | Claude's recommendation |
+|---|---|---|---|
+| D-016 | 2026-12-06 | The hero artwork plays a timed entrance on page load. The brief says shapes move only with scroll | Start the hero fully assembled. Keep scroll parallax. Optionally let the first 200px of scroll do the "assembly" instead (see O-03) |
+| D-017 | 2026-12-06 | Lineup artwork shifts on hover, and sticks after a tap on iPhone | Remove the hover shift; the scroll motion already brings that artwork to life |
+| D-018 | 2026-12-06 | The current flyer (from Juice) shows a pagoda, torii, cherry blossom, a big red sun and a Basquiat-like face | Replace it. It hits four items on the brief's avoid list (Japanese flag shortcut, direct Basquiat echo, AI-generated look, Japan clichés). Use a composition-based flyer from `templates/announce.html` instead |
+| D-019 | 2026-12-06 | The Japanese About line repeats the brand: "THE ABSTRACT. は、人が集まること…" | Drop the brand: "人が集まること、そのものの実験。" The English line above already names it |
+| D-020 | 2026-12-06 | The hero crown is a closed, three-pointed crown: close to Basquiat's signature crown, which the brief warns against | Evolve it into the open crown (posts of different heights, open at the top) while keeping its position, colour and size |
+| D-021 | 2026-12-06 | Five near-identical ivory transparencies (68 to 88%) | Merge into two tokens (secondary, secondary-on-colour). Tiny visual change |
+| D-022 | 2026-12-06 | Instagram profile icon | **Concept A, `profileStoop`**: staircase plus full stop. Clearest at 32px and carries the staircase motif. B (`profileCrown`) is bold but reads as a trophy |
+| D-023 | 2026-12-06 | Are "Special Guest", Yutaka Ushiro and Takumi Watanabe confirmed for the next gathering? | If not confirmed, show DayWalk and Redog plus "Special Guest / 特別ゲスト" only |
+| D-024 | 2026-12-06 | "TOKYO AFTER DARK." (hero kicker and page title) reads like a generic nightlife slogan, and the brief says this is not a nightclub | Consider "TOKYO, SOMETIMES." (playful, and commits to no schedule) or "A ROOM IN TOKYO." See O-07 |
+| D-025 | 2026-12-06 | The full stop in running copy: the site writes "THE ABSTRACT. is an experiment…"; the brief writes "THE ABSTRACT is an experiment…" | Keep the full stop in the wordmark and lockups; drop it mid-sentence |
+| D-026 | 2026-12-06 | Primary button hover is 12px ivory on vermilion (3.68:1, fails WCAG AA) | Hover to charcoal text on vermilion, or keep ivory and lift the label to 14px / 500 |
+| D-027 | 2026-12-06 | Japanese drafted by Claude (e.g. "ちがう人たち、同じ部屋。") | A native speaker reviews every `draft` line in `brand/copy.js` before publishing |
+
+## Rejected (do not suggest again)
+
+| ID | Date | Idea | Why |
+|---|---|---|---|
+| X-001 | before 2026-12 | "Same city. Different world." in the blue banner | Removed by the owner. It may stay in the hero |
+| X-002 | before 2026-12 | "Good taste. No taste tests." in the blue banner | Removed by the owner. It may stay in About |
+| X-003 | before 2026-12 | Repeating "Everybody is somebody. Nobody has to be anybody." in a red section | It belongs to the banner |
+| X-004 | 2026-12-06 | Soho House Tokyo as the location or map link | It was a dummy location |
+| X-005 | before 2026-12 | Listing Daniel Valencia | From an earlier draft; not part of the lineup |
+| X-006 | before 2026-12 | "FOOD BY", "KITCHEN", a standalone Food section or Food nav item | Brief §14, §16 |
+| X-007 | before 2026-12 | Publicly committing to a quarterly schedule | Brief §01. Applies to all public copy, including the README if the repo is public |
+| X-008 | before 2026-12 | Mentioning New York, records or art on walls in public copy | Brief §05, §10 |
+| X-009 | 2026-12-06 | Profile icon concept "step crown": three posts rising left to right | Reads as a business bar chart even with thin cuts |
+| X-010 | before 2026-12 | Everything on the brief's visual avoid list: vintage filters, sepia, grain, paper distressing, neon, gradients, graffiti clichés, record discs, coat of arms, flag imagery, Basquiat/Haring copies | Brief §06. Not repeated here in full |
+| X-011 | before 2026-12 | Founders as the face of the brand | Brief §01: the experience matters more than the personalities |
+| X-012 | 2026-12-06 | Animating or announcing "TBA" in video and social posts | Placeholders are fine on the website, but a teaser should not shout "TBA". The loop template only shows a date once it is confirmed |
+| X-013 | 2026-12-06 | Rebuilding in a framework, CMS or site builder | D-002 |
+
+---
+
+## How to add an entry
+
+1. Next free ID (D-028, X-014…).
+2. One line: what was decided, why, who.
+3. When a Pending item is answered, move it to Approved or Rejected with the date. Do not delete it.

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../public/assets/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="_shared/template.css">
+<script src="../public/event.js"></script>
+<script src="../brand/compositions.js"></script>
+<script src="../brand/copy.js"></script>
+<script src="_shared/engine.js"></script>
+<title>study</title>
+<!--
+  VISUAL STUDY (abstract posts with no event information)
+  ?comp=sample|interlock|...   ?n=01 (study number)   ?bg=charcoal|...   ?format=post|square|story
+-->
+</head>
+<body>
+<div class="frame study" id="frame"></div>
+<script>
+  const { frame, ground } = TA.setupFrame({ name: 'study', format: 'post' });
+  const comp = TA.params.get('comp') || 'sample';
+  const n = TA.params.get('n') || '01';
+  frame.innerHTML =
+    '<div class="art-box">' + TA.art(comp, { ground }) + '</div>' +
+    '<div class="foot"><div><div class="eyebrow">Study ' + TA.esc(n) + '</div>' + TA.jp('習作 ' + n) + '</div>' + TA.wordmark() + '</div>';
+  TA.ready();
+</script>
+</body>
+</html>

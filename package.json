@@ -1,0 +1,13 @@
+{
+  "name": "the-abstract",
+  "private": true,
+  "description": "THE ABSTRACT. website and creative toolkit. The website itself needs no build step.",
+  "scripts": {
+    "preview": "cd public && python3 -m http.server 8080",
+    "render": "node tools/render.js",
+    "postinstall": "playwright install chromium"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

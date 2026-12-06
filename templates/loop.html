@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../public/assets/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="_shared/template.css">
+<script src="../public/event.js"></script>
+<script src="../brand/compositions.js"></script>
+<script src="../brand/copy.js"></script>
+<script src="_shared/engine.js"></script>
+<title>loop</title>
+<!--
+  MOTION LOOP (moving graphic design, seamless loop)
+  Shapes assemble from beyond the frame, hold still, then separate.
+  Kinetic type rises in line by line. Deterministic: frame N always looks the same.
+  ?comp=stoop|...   ?line=deep|...|event   ?format=story|post|square   ?seconds=8   ?bg=charcoal|...
+  Preview: open in a browser. Render to MP4: node tools/render.mjs loop --format story
+-->
+</head>
+<body>
+<div class="frame loop" id="frame"></div>
+<script>
+  const { frame, ground } = TA.setupFrame({ name: 'loop', format: 'story' });
+  const D = parseFloat(TA.params.get('seconds') || '8');
+  const lineId = TA.params.get('line') || 'deep';
+  let lines, jpText;
+  if (lineId === 'event') {
+    lines = ['The next', 'happening<span class="full-stop">.</span>'];
+    /* Only show the date once it is confirmed (never animate "TBA") */
+    const d = TA.EVENT.date || {};
+    const confirmed = d.en && !/^(TBA|TBD)$/i.test(d.en);
+    jpText = '次回の開催';
+    if (confirmed) lines.push('<span class="k-date">' + TA.esc(d.en) + '</span>');
+  } else {
+    const L = TA.COPY[lineId];
+    if (!L) throw new Error('Unknown line: ' + lineId);
+    lines = L.en.split(/(?<=\.)\s+/).map(TA.esc);
+    jpText = L.jp;
+  }
+  frame.innerHTML =
+    '<div class="top">' + TA.wordmark() + '<span class="handle">@theabstract.jp</span></div>' +
+    '<div class="art-box">' + TA.art(TA.params.get('comp') || 'stoop', { ground }) + '</div>' +
+    '<div class="kinetic">' + lines.map((l) => '<span class="k-wrap"><span class="k-line">' + l + '</span></span>').join('') +
+      TA.jp(jpText) + '</div>';
+
+  /* ---- Timeline (fractions of D) ---- */
+  const ENTER = [0.0, 0.42], HOLD_END = 0.70, EXIT = [0.70, 0.98];
+  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+  const easeIn = (x) => x * x * x;
+  const pieces = Array.from(frame.querySelectorAll('.piece')).map((g, i, all) => {
+    const cx = +g.dataset.cx, cy = +g.dataset.cy;
+    let vx = cx - 500, vy = cy - 500;
+    const len = Math.hypot(vx, vy) || 1;
+    if (len < 60) { vx = 0; vy = -1; } else { vx /= len; vy /= len; }
+    return { g, cx, cy, vx, vy, i, n: all.length, spin: (i % 2 ? 1 : -1) * (8 + (i * 7) % 9) };
+  });
+  const kLines = Array.from(frame.querySelectorAll('.k-line'));
+  const kJp = frame.querySelector('.kinetic .jp');
+
+  function setTime(t) {
+    const f = ((t % D) + D) % D / D;
+    pieces.forEach((p) => {
+      const stagger = 0.045 * p.i;
+      let k; /* 0 = in place, 1 = fully off-frame */
+      if (f < HOLD_END) {
+        k = 1 - easeOut(clamp((f - ENTER[0] - stagger) / (ENTER[1] - ENTER[0] - 0.045 * (p.n - 1))));
+      } else {
+        const s2 = 0.03 * (p.n - 1 - p.i);
+        k = easeIn(clamp((f - EXIT[0] - s2) / (EXIT[1] - EXIT[0] - 0.03 * (p.n - 1))));
+      }
+      const dist = 1300 * k;
+      const rot = p.spin * k;
+      p.g.setAttribute('transform', 'translate(' + (p.vx * dist).toFixed(2) + ' ' + (p.vy * dist).toFixed(2) + ') rotate(' + rot.toFixed(2) + ' ' + p.cx + ' ' + p.cy + ')');
+    });
+    kLines.forEach((el, i) => {
+      const inK = easeOut(clamp((f - 0.16 - i * 0.05) / 0.16));
+      const outK = easeIn(clamp((f - 0.72 - i * 0.03) / 0.12));
+      el.style.transform = 'translateY(' + ((1 - inK) * 110 - outK * 110).toFixed(2) + '%)';
+    });
+    if (kJp) kJp.style.opacity = (0.72 * clamp((f - 0.34) / 0.08) * (1 - clamp((f - 0.72) / 0.06))).toFixed(3);
+  }
+  window.__setTime = setTime;
+  window.__DURATION = D;
+  setTime(0);
+  TA.ready();
+
+  if (!TA.params.has('render')) {
+    const start = performance.now();
+    (function tick(now) { setTime((now - start) / 1000); requestAnimationFrame(tick); })(start);
+  }
+</script>
+</body>
+</html>

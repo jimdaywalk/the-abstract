@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../public/assets/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="_shared/template.css">
+<script src="../public/event.js"></script>
+<script src="../brand/compositions.js"></script>
+<script src="../brand/copy.js"></script>
+<script src="_shared/engine.js"></script>
+<title>icon</title>
+<!--
+  PROFILE ICON (1080 x 1080, designed for a circular crop)
+  ?comp=profileStoop|profileCrown   ?bg overrides the composition's own ground
+-->
+</head>
+<body>
+<div class="frame icon" id="frame"></div>
+<script>
+  const compId = TA.params.get('comp') || 'profileStoop';
+  const comp = TA.COMPS[compId];
+  const { frame, ground } = TA.setupFrame({ name: 'icon', format: 'icon', bg: (comp && comp.bg) || 'charcoal' });
+  frame.innerHTML = '<div class="art-box">' + TA.art(compId, { ground }) + '</div>';
+  TA.ready();
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../public/assets/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="_shared/template.css">
+<script src="../public/event.js"></script>
+<script src="../brand/compositions.js"></script>
+<script src="../brand/copy.js"></script>
+<script src="_shared/engine.js"></script>
+<title>announce</title>
+<!--
+  EVENT ANNOUNCEMENT / FLYER
+  Uses the live event details from public/event.js, so it can never
+  disagree with the website. Unconfirmed details show as TBA / TBD.
+  ?format=post|post45|story|flyer|a5   ?comp=stoop|openCrown|...   ?bg=charcoal|indigo|vermilion|ivory|ochre
+-->
+</head>
+<body>
+<div class="frame announce" id="frame"></div>
+<script>
+  const { frame, ground } = TA.setupFrame({ name: 'announce', format: 'post' });
+  const E = TA.EVENT;
+  const comp = TA.params.get('comp') || 'stoop';
+  const edition = E.edition && E.edition.en ? E.edition.en : 'Next Gathering';
+  frame.innerHTML =
+    '<div class="top">' + TA.wordmark() + '<span class="handle">@theabstract.jp</span></div>' +
+    '<div class="art-box">' + TA.art(comp, { ground }) + '</div>' +
+    '<div class="info">' +
+      '<div><div class="eyebrow">' + TA.esc(edition) + '</div>' +
+      '<h1 class="headline">The Next Happening<span class="full-stop">.</span>' + TA.jp('次回の開催') + '</h1></div>' +
+      '<div class="rows">' + TA.eventRows() + '</div>' +
+      '<div class="crews">' + TA.contributors() + '</div>' +
+    '</div>';
+  TA.ready();
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="../public/assets/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="_shared/template.css">
+<script src="../public/event.js"></script>
+<script src="../brand/compositions.js"></script>
+<script src="../brand/copy.js"></script>
+<script src="_shared/engine.js"></script>
+<title>statement</title>
+<!--
+  SHORT POETIC STATEMENT
+  One line from brand/copy.js with its Japanese, a small composition and lots of ma.
+  ?line=deep|imagination|familiar|friends|somewhere|sameRoom|everybody|experiment
+  ?comp=ma|stoop|...   ?bg=charcoal|ivory|indigo|vermilion|ochre   ?format=post|post45|square|story
+-->
+</head>
+<body>
+<div class="frame statement" id="frame"></div>
+<script>
+  const { frame, ground } = TA.setupFrame({ name: 'statement', format: 'post', bg: 'ivory' });
+  const id = TA.params.get('line') || 'deep';
+  const line = TA.COPY[id];
+  if (!line) throw new Error('Unknown line: ' + id + '. Options: ' + Object.keys(TA.COPY).join(', '));
+  frame.innerHTML =
+    '<div class="art-box">' + TA.art(TA.params.get('comp') || 'ma', { ground }) + '</div>' +
+    '<div class="line"><div class="en">' + TA.esc(line.en) + '</div>' + TA.jp(line.jp) + '</div>' +
+    '<div class="foot">' + TA.wordmark() + '<span class="handle">@theabstract.jp</span></div>';
+  TA.ready();
+</script>
+</body>
+</html>
