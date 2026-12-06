@@ -15,7 +15,7 @@ Recovered prompts are historical and are not used for new generations.
 | 03 | Musical Rhythm and Improvisation | **Approved** | Provisional | ta-03-musical-rhythm-and-improvisation-master-v001.png | Content matches prompt | Not done (1824 × 2288) | Complete (session prompt recovered) | Likely, not confirmed | Draft | – |
 | 04 | Playfulness and Absurdity | **Approved** | Provisional | ta-04-playfulness-and-absurdity-master-v002.png | Content matches prompt | Complete (4096 × 5120) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Brand philosophy editorial post (Draft)<br>Reel: the block balancing precariously on the banana (Draft)<br>Playful Instagram Stories (Draft) |
 | 05 | Individuality Within a Collective | **Approved** | Provisional | ta-05-individuality-within-a-collective-master-v001.png | Content matches prompt | Complete (3712 × 4608) | Complete (session prompt recovered) | Likely, not confirmed | Draft | – |
-| 06 | Familiarity and Discovery | **Approved** | Provisional (file pending) | ta-06-familiarity-and-discovery-master-v001.png | Content matches prompt | Not done (928 × 1152) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Music discovery carousel (Draft)<br>Guest DJ announcements (Draft)<br>Reel: repetition, fragmentation and reconstruction (Draft) |
+| 06 | Familiarity and Discovery | **Approved** | Provisional | ta-06-familiarity-and-discovery-master-v002.png | Content matches prompt | Complete (3712 × 4608) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Music discovery carousel (Draft)<br>Guest DJ announcements (Draft)<br>Reel: repetition, fragmentation and reconstruction (Draft) |
 | 07 | Movement Between Spaces | **Approved** | Provisional | ta-07-movement-between-spaces-master-v001.png | Content matches prompt | Not done (1824 × 2288) | Complete (session prompt recovered) | Likely, not confirmed | Draft | – |
 | 08 | Japanese Negative Space | **Approved** | Provisional | ta-08-japanese-negative-space-master-v002.png | Verified (file named in record) | Complete (3264 × 4096) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Animated reel exploring silence, movement and pauses (Draft)<br>Background artwork for bilingual brand statements (Draft) |
 | 09 | The Joy of Not Taking Everything Seriously | **Approved** | Provisional | ta-09-the-joy-of-not-taking-everything-seriously-master-v001.png | Content matches prompt | Not done (1824 × 2288) | Complete (session prompt recovered) | Likely, not confirmed | Draft | Standalone artwork post (Draft)<br>Editorial typography post (Draft)<br>Animated reel: contradictory instructions appearing and disappearing (Draft)<br>Carousel about play, absurdity and not overthinking everything (Draft) |
@@ -41,20 +41,21 @@ Strong unused generations kept for future campaigns (`studies/supplementary/`), 
 - 03: The session’s one named output, krea-14f9d576, is not in the library
 - 03: Master 1824 × 2288: no upscale yet
 - 03: No caption line yet (its earlier line moved to 06)
+- 03: Upscale sent 2026-12-06 arrived as a 1824 × 2288 JPEG (compressed in transfer, the size of the current master), not the 7296 × 9152 PNG described: not imported. Send the full-size PNG by file transfer, not chat (D-078)
 - 04: The refinement’s source IMG_2524.png and the named output krea-b944c695 are not in the library
 - 04: The prompt that produced the refined source painting is unknown
 - 05: The session lists krea-bf9bc794 (07) and krea-0fef7401 (01), probably uploaded technique references
 - 05: The earlier 02 masters m001 and m002 (archived) are this painting; 02 now has its own (D-074)
 - 05: Image-model prompt g2 reportedly produced all four variations; which variation became the master is unverified
-- 06: Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)
-- 06: Master 928 × 1152: no upscale yet
-- 06: IMG_2551.jpeg (named by the owner as 06) has not been received; the library still holds only the 928 × 1152 master
+- 06: Master m002 is the owner’s 4x upscale (3712 × 4608), verified against m001 (D-078). m001 (928 × 1152) archived, not deleted. Watch the white scratch on the torn paper (bottom left): at full size it reads like a handwritten character (D-065)
 - 07: krea-bf9bc794 is not in its own session file list; the only named file there (krea-dc047004) is not in the library
 - 07: Refinement prompts not retained
 - 07: Master 1824 × 2288: no upscale yet
+- 07: Upscale sent 2026-12-06 arrived as a 1824 × 2288 JPEG (compressed in transfer, the size of the current master), not the 7296 × 9152 PNG described: not imported. Send the full-size PNG by file transfer, not chat (D-078)
 - 08: Several “master” filenames in the session; the owner’s approval is not mapped to one of them
 - 08: ref-001 (krea-25ed09c6) is now also 03’s master; it stays here as a reference
 - 09: Master 1824 × 2288: no upscale yet
 - 09: Its session lists krea-bf9bc794 (07) and krea-25ed09c6 (03), probably uploaded references
+- 09: Upscale sent 2026-12-06 arrived as a 1824 × 2288 JPEG (compressed in transfer, the size of the current master), not the 7296 × 9152 PNG described: not imported. Send the full-size PNG by file transfer, not chat (D-078)
 - S01: Master m001 is the 4x upscale (v002). Artwork status left at Draft: say the word to approve
 - S01: Prompt provenance likely shared with 01, unconfirmed

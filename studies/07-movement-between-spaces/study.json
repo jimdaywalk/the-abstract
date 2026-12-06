@@ -126,6 +126,11 @@
       "date": "2026-12-06T13:46:14.426Z",
       "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
       "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T15:03:30.770Z",
+      "by": "Claude",
+      "what": "Upscale received compressed: not imported (D-078)"
     }
   ],
   "provenance": {
@@ -268,7 +273,8 @@
     "discrepancies": [
       "krea-bf9bc794 is not in its own session file list; the only named file there (krea-dc047004) is not in the library",
       "Refinement prompts not retained",
-      "Master 1824 × 2288: no upscale yet"
+      "Master 1824 × 2288: no upscale yet",
+      "Upscale sent 2026-12-06 arrived as a 1824 × 2288 JPEG (compressed in transfer, the size of the current master), not the 7296 × 9152 PNG described: not imported. Send the full-size PNG by file transfer, not chat (D-078)"
     ],
     "identification": {
       "status": "provisional",

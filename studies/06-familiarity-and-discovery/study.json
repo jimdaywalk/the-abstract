@@ -33,7 +33,7 @@
       "meaning": "An improvised tag of energy, deliberately illegible"
     }
   ],
-  "master": "masters/ta-06-familiarity-and-discovery-master-v001.png",
+  "master": "masters/ta-06-familiarity-and-discovery-master-v002.png",
   "masters": [
     {
       "m": 1,
@@ -41,7 +41,17 @@
       "from": 1,
       "date": "2026-12-06",
       "sha256": "28328c11f6a5ddc710f7e327706812dddfafee5c276606b7ebec7dd3ee2d65db",
-      "note": "Owner instruction: approved master for study 06"
+      "note": "Owner instruction: approved master for study 06",
+      "superseded": "2026-12-06",
+      "supersededBy": 2
+    },
+    {
+      "m": 2,
+      "file": "masters/ta-06-familiarity-and-discovery-master-v002.png",
+      "from": 2,
+      "date": "2026-12-06",
+      "sha256": "fd4f33b66575a7c15c3d7b54f0ba3c9a791f24cfb444e2d19e395f43e651e312",
+      "note": "Owner instruction 2026-12-06: the 4x upscale becomes the master; m001 archived (D-078)"
     }
   ],
   "versions": [
@@ -54,6 +64,16 @@
       "sha256": "28328c11f6a5ddc710f7e327706812dddfafee5c276606b7ebec7dd3ee2d65db",
       "prompt": null,
       "note": "Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of a full Krea download: replace with the full-resolution file"
+    },
+    {
+      "v": 2,
+      "file": "variations/ta-06-familiarity-and-discovery-v002.png",
+      "date": "2026-12-06",
+      "source": "Owner upscale (4x)",
+      "sourceName": "study-06-four-broken-rings-upscaled-4x.png",
+      "sha256": "fd4f33b66575a7c15c3d7b54f0ba3c9a791f24cfb444e2d19e395f43e651e312",
+      "prompt": null,
+      "note": "Owner's 4x upscale of v001 (study-06-four-broken-rings-upscaled-4x.png). Verified 2026-12-06: exactly 4x, mean difference 1.6/255 against v001 at master size, no region over 2.5; same composition"
     }
   ],
   "references": [],
@@ -135,6 +155,26 @@
       "date": "2026-12-06T13:46:14.387Z",
       "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
       "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T15:02:50.979Z",
+      "by": "Claude",
+      "what": "Imported variation v002 from Owner upscale (4x): Owner's 4x upscale of v001 (study-06-four-broken-rings-upscaled-4x.png). Verified 2026-12-06: exactly 4x, mean difference 1.6/255 against v001 at master size, no region over 2.5; same composition"
+    },
+    {
+      "date": "2026-12-06T15:02:53.858Z",
+      "by": "Owner",
+      "what": "Master m002 made from variation v002: Owner instruction 2026-12-06: the 4x upscale becomes the master; m001 archived (D-078)"
+    },
+    {
+      "date": "2026-12-06T15:03:04.559Z",
+      "by": "Claude",
+      "what": "Identification updated: 4x upscale received and verified"
+    },
+    {
+      "date": "2026-12-06T15:03:24.318Z",
+      "by": "Claude",
+      "what": "Open items closed: upscale received and verified (D-078)"
     }
   ],
   "conceptBy": "owner",
@@ -182,7 +222,7 @@
       "note": "The four rings suit a cut sequence: one ring at a time, then the whole"
     }
   ],
-  "resolutionNote": "Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)",
+  "resolutionNote": "Master m002 is the owner’s 4x upscale (3712 × 4608), verified against m001 (D-078). m001 (928 × 1152) archived, not deleted. Watch the white scratch on the torn paper (bottom left): at full size it reads like a handwritten character (D-065)",
   "provenance": {
     "evidence": "studies/provenance/krea-session-records-2026-12-06.md",
     "evidenceSha256": "a3597c562ecd798b87a9e00ec64ac244884719fe579c856da1f3384fea33f0cf",
@@ -258,17 +298,13 @@
       }
     ],
     "refinement": [],
-    "discrepancies": [
-      "Master 928 × 1152: no upscale yet",
-      "IMG_2551.jpeg (named by the owner as 06) has not been received; the library still holds only the 928 × 1152 master"
-    ],
+    "discrepancies": [],
     "identification": {
       "status": "provisional",
       "date": "2026-12-06",
       "description": "Four broken rings with repeating zigzags (owner’s description)",
-      "file": "krea-faee70df; IMG_2551.jpeg named by the owner but not received",
-      "method": "Visual check of the local master",
-      "pendingFile": "IMG_2551.jpeg (not received: size, and whether it is an upscale, unknown)"
+      "file": "krea-faee70df; its 4x upscale study-06-four-broken-rings-upscaled-4x.png (3712 × 4608, now v002 and master m002). IMG_2551.jpeg (ChatGPT’s name) not received separately",
+      "method": "Visual check of the local master; the 4x upscale verified against it pixel by pixel at master size (mean difference 1.6/255)"
     }
   }
 }
