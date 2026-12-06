@@ -116,6 +116,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-088 | 2026-12-06 | Study 05 editorial line: five options (ODD ONES IN. / NOBODY MATCHES. NOBODY MINDS. / SAME ROOM. DIFFERENT PLANETS. / ASSEMBLY NOT REQUIRED. / ONE OF EACH.) | Owner chooses. Claude's view: ASSEMBLY NOT REQUIRED. or NOBODY MATCHES. NOBODY MINDS. |
 | D-089 | 2026-12-06 | Announcement flyer route: A Arrival (indigo, 07), B Ticket (12.18., 09 detail), C The room (05, charcoal band) | A: ties the paintings to the website's blue and reads best on a phone |
 | D-090 | 2026-12-06 | Launch posts start one day earlier: 08 on Sun 6, 02 on Mon 7, Reel on Tue 8, 01 on Wed 9, 06 on Thu 10. The owner posts by hand | Owner: build followers now and have a proper landing page | Owner |
+| D-091 | 2026-12-06 | Website lineup for 18 December: Redog, DayWalk, then More TBA. Special Guest, Yutaka Ushiro and Takumi Watanabe removed until confirmed (resolves the website side of D-023) | Owner instruction | Owner |
 
 ## Rejected (do not suggest again)
 

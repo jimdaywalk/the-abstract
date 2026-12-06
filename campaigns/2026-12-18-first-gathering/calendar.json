@@ -20,7 +20,12 @@
       "VJ",
       "FOOD"
     ],
-    "time": "23:00 till late"
+    "time": "23:00 till late",
+    "lineup": [
+      "Redog",
+      "DayWalk",
+      "More TBA"
+    ]
   },
   "channels": {
     "feed": "Feed post or carousel",

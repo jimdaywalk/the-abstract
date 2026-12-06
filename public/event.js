@@ -53,11 +53,9 @@ window.THE_ABSTRACT_EVENT = {
 
   /* ---------- DJs / selectors (shown in this order) ---------- */
   lineup: [
-    { name: 'Special Guest', jp: '特別ゲスト' },
-    { name: 'DayWalk',         jp: '' },
-    { name: 'Redog',           jp: '' },
-    { name: 'Yutaka Ushiro',   jp: '' },
-    { name: 'Takumi Watanabe', jp: '' }
+    { name: 'Redog',    jp: '' },
+    { name: 'DayWalk',  jp: '' },
+    { name: 'More TBA', jp: '近日発表' }
   ],
 
   /* ---------- VJ ----------
