@@ -11,6 +11,7 @@ import { PostCanvas, renderPng } from './PostCanvas.jsx';
 import { Stage, ItemInspector, ArtInspector, Colors } from './Editor.jsx';
 import { Section, Row, Seg, Btn } from '../ui/controls.jsx';
 import { StudiesView } from './Studies.jsx';
+import { CalendarView } from './Calendar.jsx';
 
 const KEY = 'the-abstract-plates:v2';
 const OLD_KEYS = ['the-abstract-plates:v1'];
@@ -170,7 +171,7 @@ function Plates({ boot }) {
   /* ---------- Keys ---------- */
   useEffect(() => {
     const onKey = (e) => {
-      if (typing(e) || view === 'studies') return;
+      if (typing(e) || view === 'studies' || view === 'calendar') return;
       const k = e.key.toLowerCase();
       if ((e.metaKey || e.ctrlKey) && k === 'z') { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
       if (e.metaKey || e.ctrlKey) return;
@@ -205,10 +206,10 @@ function Plates({ boot }) {
   return (
     <div className={'app plates view-' + view}>
       <header className="top">
-        <div className="brand">THE ABSTRACT<i>.</i> <span>{view === 'studies' ? 'STUDIES 習作' : 'PLATES 図版 · GEOMETRIC'}</span></div>
-        <Seg options={{ studies: 'Studies', grid: 'Plates grid', edit: 'Plate editor', artworks: 'Geometric archive' }} value={view} onChange={setView} />
-        {view !== 'studies' && <Seg options={{ post: '4:5 Post', story: '9:16 Story' }} value={format} onChange={(f) => { setFormat(f); setSel(null); }} />}
-        {view !== 'studies' && <div className="top-r">
+        <div className="brand">THE ABSTRACT<i>.</i> <span>{view === 'studies' ? 'STUDIES 習作' : view === 'calendar' ? 'CALENDAR 予定' : 'PLATES 図版 · GEOMETRIC'}</span></div>
+        <Seg options={{ studies: 'Studies', calendar: 'Calendar', grid: 'Plates grid', edit: 'Plate editor', artworks: 'Geometric archive' }} value={view} onChange={setView} />
+        {view !== 'studies' && view !== 'calendar' && <Seg options={{ post: '4:5 Post', story: '9:16 Story' }} value={format} onChange={(f) => { setFormat(f); setSel(null); }} />}
+        {view !== 'studies' && view !== 'calendar' && <div className="top-r">
           <Btn quiet onClick={undo} disabled={!H.canUndo}>Undo</Btn>
           <Btn quiet onClick={redo} disabled={!H.canRedo}>Redo</Btn>
           <Btn quiet onClick={exportAll} title="Every plate in grid order, 1080 px wide">Export all</Btn>
@@ -216,6 +217,7 @@ function Plates({ boot }) {
       </header>
 
       {view === 'studies' && <StudiesView palette={palette} fontsVersion={fontsVersion} />}
+      {view === 'calendar' && <CalendarView />}
 
       {view === 'grid' && (
         <main className="profile">

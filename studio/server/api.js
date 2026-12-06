@@ -142,7 +142,7 @@ async function runStudyRender(job, { number, mode, seconds, origin }) {
 }
 
 const ART_TYPES = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4' };
-const ART_PATH = /^\/art\/((?:studies\/(?:\d\d|supplementary\/S\d\d)-[a-z0-9-]+\/(?:variations|masters|references|social|motion))|(?:archive\/geometric\/(?:krea-set-1|krea-set-2|krea-set-2-working))|(?:campaigns\/instagram-launch\/(?:drafts|previews)))\/([\w.-]+\.(png|jpe?g|webp|svg|mp4))$/;
+const ART_PATH = /^\/art\/((?:studies\/(?:\d\d|supplementary\/S\d\d)-[a-z0-9-]+\/(?:variations|masters|references|social|motion))|(?:archive\/geometric\/(?:krea-set-1|krea-set-2|krea-set-2-working))|(?:campaigns\/[a-z0-9-]+\/(?:drafts|previews)))\/([\w.-]+\.(png|jpe?g|webp|svg|mp4))$/;
 
 export default function studioApi() {
   return {
@@ -191,6 +191,13 @@ export default function studioApi() {
             }
             res.setHeader('Content-Length', size);
             return fs.createReadStream(p).pipe(res);
+          }
+          /* campaign calendars, read only: campaigns/NAME/calendar.json */
+          if (url.pathname === '/api/calendar' && req.method === 'GET') {
+            const dir = path.join(ROOT, 'campaigns');
+            const calendars = fs.readdirSync(dir).filter((d) => fs.existsSync(path.join(dir, d, 'calendar.json')))
+              .map((d) => ({ folder: d, ...JSON.parse(fs.readFileSync(path.join(dir, d, 'calendar.json'), 'utf8')) }));
+            return json(res, 200, { calendars });
           }
           /* artwork library */
           if (url.pathname === '/api/studies' && req.method === 'GET') {

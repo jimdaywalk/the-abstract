@@ -104,7 +104,7 @@ in the Studies dashboard. The Japanese titles and captions are native-checked (D
 | 06 | Familiarity and Discovery | なじみと発見 | FAMILIAR FACES. UNFAMILIAR SOUNDS. / 見慣れた顔。/ 聴き慣れない音。 (approved wording D-082; native-checked, D-085; the website hero keeps its comma) |
 | 07 | Movement Between Spaces | 空間から空間へ | GOING SOMEWHERE. SORT OF. / どこかへ。たぶん。 (owner's line, approved 2026-12-06, D-079; JP native-checked, D-085) |
 | 08 | Japanese Negative Space | 間 | A LITTLE MORE ROOM. / もう少し、余白を。 (owner's lines, unpublished) |
-| 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 (owner's version, unpublished; JP differs from the banner, D-051) |
+| 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 (owner's preferred direction 2026-12-06; final confirmation and Japanese review pending, D-051; the live banner still reads 深いようで) |
 
 | S01 | A Seat at the Table (supplementary) | テーブルを囲んで | GOOD THINGS HAPPEN AROUND A TABLE. / テーブルを囲めば、何かが始まる。 (owner's lines, unpublished) |
 

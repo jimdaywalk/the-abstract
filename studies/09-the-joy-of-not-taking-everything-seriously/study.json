@@ -73,8 +73,8 @@
   "captions": {
     "en": "Study 09. Not taking everything seriously.\nIT’S DEEP, BUT NOT THAT DEEP.",
     "jp": "習作 09「真剣になりすぎない、楽しさ」\n深いけど、そこまで深くない。",
-    "jpChecked": true,
-    "note": "The English line is live (banner). The owner’s Japanese here (深いけど…) differs from the live banner version (深いようで、そこまで深くない。): choose one (D-051). The study title in Japanese is a Claude draft"
+    "jpChecked": false,
+    "note": "Preferred direction (owner, 2026-12-06): IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 It is more conversational and keeps the comic timing of the English. Flagged for final owner confirmation and Japanese review (D-051). The live banner still reads 深いようで、そこまで深くない。"
   },
   "publication": {
     "post": {
@@ -145,6 +145,11 @@
       "date": "2026-12-06T16:03:58.466Z",
       "by": "Owner",
       "what": "Japanese title and caption native-checked (D-085)"
+    },
+    {
+      "date": "2026-12-06T16:15:50.636Z",
+      "by": "Owner",
+      "what": "Japanese line: 深いけど、そこまで深くない。 preferred; final confirmation and Japanese review pending (D-051)"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -165,7 +170,8 @@
         "jp": "深いけど、そこまで深くない。",
         "by": "owner"
       },
-      "status": "draft"
+      "status": "draft",
+      "note": "Draft for 16 December (atmosphere and personality post): campaigns/2026-12-18-first-gathering/drafts/09-editorial.png. Japanese pending final confirmation and review (D-051)"
     },
     {
       "id": "reel",

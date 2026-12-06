@@ -64,6 +64,18 @@ function writeStudy(study) {
 }
 
 /* studies/TRACKER.md: the production tracker, generated from every study.json (never edit by hand) */
+/* campaign calendars (campaigns/NAME/calendar.json), listed in the tracker; planning only */
+function calendarSection() {
+  const dir = path.join(STUDIES, '..', 'campaigns');
+  if (!fs.existsSync(dir)) return '';
+  const cals = fs.readdirSync(dir).filter((d) => fs.existsSync(path.join(dir, d, 'calendar.json')));
+  return cals.map((d) => {
+    const c = JSON.parse(fs.readFileSync(path.join(dir, d, 'calendar.json'), 'utf8'));
+    const rows = c.items.map((i) => `| ${i.date} | ${i.time} | ${i.channel} | ${i.title}${i.optional ? ' (optional)' : ''} | ${i.study || '–'} | ${i.status === 'ready' ? 'Ready to Publish' : 'Draft'} | ${i.dependsOn.join(', ') || '–'} |`);
+    return `\n## Campaign calendar: ${c.campaign}\n\n\`campaigns/${d}/calendar.json\`. ${c.timezone}. Manual publishing only: nothing is scheduled or posted from here.\n\n| Date | Time | Channel | Item | Study | Status | Needs |\n|---|---|---|---|---|---|---|\n${rows.join('\n')}\n`;
+  }).join('');
+}
+
 export function writeTracker() {
   const all = listStudies();
   const core = all.filter((s) => s.collection === 'core'), supp = all.filter((s) => s.collection === 'supplementary');
@@ -110,7 +122,7 @@ ${suppRows.join('\n')}` : 'None yet.'}
 
 ${todo.length ? todo.join('\n') : 'None.'}
 `;
-  fs.writeFileSync(path.join(STUDIES, 'TRACKER.md'), md);
+  fs.writeFileSync(path.join(STUDIES, 'TRACKER.md'), md + calendarSection());
 }
 export const listStudies = () => studyDirs().map((d) => readStudy(path.basename(d).split('-')[0]));
 

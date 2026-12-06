@@ -57,3 +57,32 @@ Strong unused generations kept for future campaigns (`studies/supplementary/`), 
 - 09: Its session lists krea-bf9bc794 (07) and krea-25ed09c6 (03), probably uploaded references
 - 09: Upscale sent 2026-12-06 arrived as a 1824 × 2288 JPEG (compressed in transfer, the size of the current master), not the 7296 × 9152 PNG described: not imported. Send the full-size PNG by file transfer, not chat (D-078)
 - S01: Prompt provenance likely shared with 01, unconfirmed
+
+## Campaign calendar: THE ABSTRACT. first gathering
+
+`campaigns/2026-12-18-first-gathering/calendar.json`. Asia/Tokyo (JST). Manual publishing only: nothing is scheduled or posted from here.
+
+| Date | Time | Channel | Item | Study | Status | Needs |
+|---|---|---|---|---|---|---|
+| 2026-12-07 | 20:00 | feed | 08 standalone painting | 08 | Ready to Publish | – |
+| 2026-12-08 | 20:00 | feed | 02 COME AS YOU ARE. | 02 | Ready to Publish | – |
+| 2026-12-09 | 21:00 | reel | 04 Balance Reel (silent) | 04 | Ready to Publish | – |
+| 2026-12-10 | 20:00 | feed | 01 carousel, six slides | 01 | Ready to Publish | – |
+| 2026-12-10 | 20:30 | story | Save the date: Fri 18 Dec, Tokyo (optional) | – | Draft | – |
+| 2026-12-11 | 19:00 | feed | 06 FAMILIAR FACES. UNFAMILIAR SOUNDS. | 06 | Ready to Publish | – |
+| 2026-12-12 | 11:00 | feed | Main announcement and flyer | 07 | Draft | time, venue |
+| 2026-12-12 | 20:00 | story | Flyer to Stories | 07 | Draft | – |
+| 2026-12-13 | 12:00 | feed | DJ lineup carousel: TWO NAMES. MORE SOON. | 05 | Draft | lineup |
+| 2026-12-13 | 20:00 | story | DJ intro: ONE QUESTION (one per DJ, over the week) | 03 | Draft | DJ answers |
+| 2026-12-14 | 21:00 | reel | Music-led Reel: 03 arcs move to a DJ track | 03 | Draft | music permission |
+| 2026-12-15 | 20:00 | story | VJ and FOOD introductions | 06 / S01 | Draft | VJ, FOOD |
+| 2026-12-15 | 12:00 | story | Countdown: 3 DAYS. | 07 | Draft | – |
+| 2026-12-16 | 20:00 | feed | 09 IT’S DEEP, BUT NOT THAT DEEP. | 09 | Draft | – |
+| 2026-12-16 | 12:00 | story | Countdown: 2 DAYS. | 07 | Draft | – |
+| 2026-12-17 | 12:00 | story | Countdown: TOMORROW. | 07 | Draft | – |
+| 2026-12-17 | 19:00 | story | Practical information | – | Draft | time, venue, admission, directions |
+| 2026-12-18 | 11:00 | story | Day-of: TONIGHT. | 07 | Draft | – |
+| 2026-12-18 | 17:00 | story | Practical information (repeat) and live Stories during the night | – | Draft | – |
+| 2026-12-19 | 13:00 | story | Short thank-you | – | Draft | – |
+| 2026-12-20 | 20:00 | feed | Photography carousel: THANK YOU FOR COMING. | S01 | Draft | photography |
+| 2026-12-22 | 21:00 | reel | Recap Reel | – | Draft | footage, music permission |
