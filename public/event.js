@@ -22,9 +22,9 @@ window.THE_ABSTRACT_EVENT = {
 
   /* ---------- Date, time, location ----------
      Never put a guessed or placeholder value here: use TBA / TBD. */
-  date:     { en: 'TBA', jp: '近日公開' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
+  date:     { en: 'FRI 18 DEC 2026', jp: '2026年12月18日（金）' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
   time:     { en: 'TBA', jp: '近日公開' },   // e.g. { en: '18:00 TILL LATE', jp: '18時から' }
-  location: { en: 'TBD', jp: '調整中' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
+  location: { en: 'Tokyo', jp: '東京' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
 
   /* Venue name, shown as its own row once confirmed.
      e.g. { en: 'Bar Name', jp: '' }   (venue names are not translated) */

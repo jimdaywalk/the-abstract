@@ -59,7 +59,7 @@ Statuses: **Approved** · **Pending** (needs owner) · **Rejected** (do not re-s
 | D-083 | 2026-12-06 | Study 04 Balance Reel: the silent version (reel v001) is the chosen version. The knock version (v002) is kept as a Draft. Both remain unpublished | Owner's choice | Owner |
 | D-084 | 2026-12-06 | All five Launch V2 posts approved for content: 1 Study 08 standalone; 2 Study 02 COME AS YOU ARE. (V2); 3 Study 04 Balance Reel (silent, D-083); 4 Study 01 six-slide carousel; 5 Study 06 FAMILIAR FACES. UNFAMILIAR SOUNDS. (V2), with their V2 captions. Publication status Approved, not Ready or Published: nothing is scheduled or posted. Still required before posting: native-speaker check of the Japanese (D-027) and the 02 originality review flagged in D-080 | Owner's approval | Owner |
 | D-085 | 2026-12-06 | The owner confirms the native-speaker check is done for the Japanese in the studies (titles, captions, editorial lines), the launch captions and on-image copy, the copy library and PLATES. The 02 originality review is cleared. The five Launch V2 posts move to Ready to Publish. Nothing is scheduled or posted. Resolves D-027 and D-037 | Owner's approval | Owner |
-| D-086 | 2026-12-06 | The first gathering is on Friday 18 December 2026, in Tokyo (owner). Time, venue, admission, VJ, FOOD and the lineup beyond DayWalk and Redog are not confirmed and appear as TBA. The website `event.js` still shows TBA until the owner approves the update | Owner's information | Owner |
+| D-086 | 2026-12-06 | The first gathering is on Friday 18 December 2026, in Tokyo (owner). Time, venue, admission, VJ, FOOD and the lineup beyond DayWalk and Redog are not confirmed and appear as TBA. The website `event.js` shows FRI 18 DEC 2026, Tokyo from 6 December (owner: "publish the website"); time and venue stay TBA | Owner's information | Owner |
 | D-035 | 2026-12-06 | 07 Movement, 08 Negative Space, 09 Not Too Serious, 05 Individuality and 03 Rhythm are the reference set for future content. Three approaches: pure artwork, type in the work, editorial statements; no repeated logo-and-text template | Owner preference; also the five strongest in the review (`social/review.md`) | Owner |
 
 ## Superseded
@@ -115,6 +115,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-087 | 2026-12-06 | Campaign calendar 7 to 23 December (JST), feed, Reels and Stories, manual publishing only: `campaigns/2026-12-18-first-gathering/calendar.json` | Approve. Bring the announcement forward to 10 December if time and venue are confirmed by 9 December; add a save-the-date Story on 10 December either way |
 | D-088 | 2026-12-06 | Study 05 editorial line: five options (ODD ONES IN. / NOBODY MATCHES. NOBODY MINDS. / SAME ROOM. DIFFERENT PLANETS. / ASSEMBLY NOT REQUIRED. / ONE OF EACH.) | Owner chooses. Claude's view: ASSEMBLY NOT REQUIRED. or NOBODY MATCHES. NOBODY MINDS. |
 | D-089 | 2026-12-06 | Announcement flyer route: A Arrival (indigo, 07), B Ticket (12.18., 09 detail), C The room (05, charcoal band) | A: ties the paintings to the website's blue and reads best on a phone |
+| D-090 | 2026-12-06 | Launch posts start one day earlier: 08 on Sun 6, 02 on Mon 7, Reel on Tue 8, 01 on Wed 9, 06 on Thu 10. The owner posts by hand | Owner: build followers now and have a proper landing page | Owner |
 
 ## Rejected (do not suggest again)
 

@@ -1,339 +1,339 @@
 {
- "campaign": "THE ABSTRACT. first gathering",
- "timezone": "Asia/Tokyo (JST)",
- "manualPublishing": true,
- "note": "Proposed schedule. Nothing is scheduled or published automatically; the owner posts every item by hand.",
- "event": {
-  "date": "2026-12-18",
-  "weekday": "Friday",
-  "city": "Tokyo",
-  "confirmed": [
-   "date",
-   "city"
-  ],
-  "unconfirmed": [
-   "time",
-   "venue",
-   "admission",
-   "directions",
-   "lineup beyond DayWalk and Redog (D-023)",
-   "VJ",
-   "FOOD"
+  "campaign": "THE ABSTRACT. first gathering",
+  "timezone": "Asia/Tokyo (JST)",
+  "manualPublishing": true,
+  "note": "Proposed schedule. Nothing is scheduled or published automatically; the owner posts every item by hand. Launch posts moved one day earlier on 6 December at the owner's request (first post Sunday 6 December).",
+  "event": {
+    "date": "2026-12-18",
+    "weekday": "Friday",
+    "city": "Tokyo",
+    "confirmed": [
+      "date",
+      "city"
+    ],
+    "unconfirmed": [
+      "time",
+      "venue",
+      "admission",
+      "directions",
+      "lineup beyond DayWalk and Redog (D-023)",
+      "VJ",
+      "FOOD"
+    ]
+  },
+  "channels": {
+    "feed": "Feed post or carousel",
+    "reel": "Reel",
+    "story": "Story"
+  },
+  "items": [
+    {
+      "date": "2026-12-06",
+      "time": "20:00",
+      "phase": 1,
+      "channel": "feed",
+      "title": "08 standalone painting",
+      "asset": "campaigns/instagram-launch/drafts/p1-08-standalone.png",
+      "study": "08",
+      "status": "ready",
+      "note": "Caption: A little more room.",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-07",
+      "time": "20:00",
+      "phase": 1,
+      "channel": "feed",
+      "title": "02 COME AS YOU ARE.",
+      "asset": "campaigns/instagram-launch/drafts/p2-02-editorial-v2.png",
+      "study": "02",
+      "status": "ready",
+      "note": "Caption: Nothing to prove. Somewhere to be.",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "phase": 1,
+      "channel": "reel",
+      "title": "04 Balance Reel (silent)",
+      "asset": "campaigns/instagram-launch/drafts/p3-04-reel-cover-v2.png",
+      "study": "04",
+      "status": "ready",
+      "note": "Reel cover is the still painting",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "phase": 1,
+      "channel": "feed",
+      "title": "01 carousel, six slides",
+      "asset": "studies/01-human-connection/social/ta-01-human-connection-carousel-v001.png",
+      "study": "01",
+      "status": "ready",
+      "note": "Caption: Good things happen when nobody has the whole plan.",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-10",
+      "time": "20:30",
+      "phase": 1,
+      "channel": "story",
+      "title": "Save the date: Fri 18 Dec, Tokyo",
+      "asset": null,
+      "study": null,
+      "status": "draft",
+      "note": "Recommended addition. Date and city only, both confirmed. Share the carousel to Stories with a date sticker",
+      "dependsOn": [],
+      "optional": true
+    },
+    {
+      "date": "2026-12-10",
+      "time": "19:00",
+      "phase": 1,
+      "channel": "feed",
+      "title": "06 FAMILIAR FACES. UNFAMILIAR SOUNDS.",
+      "asset": "campaigns/instagram-launch/drafts/p5-06-editorial-v2.png",
+      "study": "06",
+      "status": "ready",
+      "note": "Caption: Something familiar. Something not quite.",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:00",
+      "phase": 2,
+      "channel": "feed",
+      "title": "Main announcement and flyer",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/flyer-A-arrival.png",
+      "study": "07",
+      "status": "draft",
+      "note": "Flyer A recommended. Move earlier if time and venue are confirmed (see plan)",
+      "dependsOn": [
+        "time",
+        "venue"
+      ],
+      "optional": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "20:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "Flyer to Stories",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/flyer-A-arrival.png",
+      "study": "07",
+      "status": "draft",
+      "note": "Repost the announcement with a link sticker to the website",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-13",
+      "time": "12:00",
+      "phase": 2,
+      "channel": "feed",
+      "title": "DJ lineup carousel: TWO NAMES. MORE SOON.",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/lineup-1-cover.png",
+      "study": "05",
+      "status": "draft",
+      "note": "Only confirmed names (D-023)",
+      "dependsOn": [
+        "lineup"
+      ],
+      "optional": false
+    },
+    {
+      "date": "2026-12-13",
+      "time": "20:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "DJ intro: ONE QUESTION (one per DJ, over the week)",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/dj-intro-2-question.png",
+      "study": "03",
+      "status": "draft",
+      "note": "Answers come from the DJs; nothing invented",
+      "dependsOn": [
+        "DJ answers"
+      ],
+      "optional": false
+    },
+    {
+      "date": "2026-12-14",
+      "time": "21:00",
+      "phase": 2,
+      "channel": "reel",
+      "title": "Music-led Reel: 03 arcs move to a DJ track",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/music-reel-cover.png",
+      "study": "03",
+      "status": "draft",
+      "note": "Needs a track with the artist’s permission",
+      "dependsOn": [
+        "music permission"
+      ],
+      "optional": false
+    },
+    {
+      "date": "2026-12-15",
+      "time": "20:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "VJ and FOOD introductions",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/vj-intro-story.png",
+      "study": "06 / S01",
+      "status": "draft",
+      "note": "Stories only, so the feed stays light. A feed carousel only if both are confirmed",
+      "dependsOn": [
+        "VJ",
+        "FOOD"
+      ],
+      "optional": false
+    },
+    {
+      "date": "2026-12-15",
+      "time": "12:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "Countdown: 3 DAYS.",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/countdown-1.png",
+      "study": "07",
+      "status": "draft",
+      "note": "",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:00",
+      "phase": 2,
+      "channel": "feed",
+      "title": "09 IT’S DEEP, BUT NOT THAT DEEP.",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/09-editorial.png",
+      "study": "09",
+      "status": "draft",
+      "note": "Atmosphere and personality post",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-16",
+      "time": "12:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "Countdown: 2 DAYS.",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/countdown-2.png",
+      "study": "07",
+      "status": "draft",
+      "note": "",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-17",
+      "time": "12:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "Countdown: TOMORROW.",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/countdown-3.png",
+      "study": "07",
+      "status": "draft",
+      "note": "No feed post: the feed stays quiet the day before",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-17",
+      "time": "19:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "Practical information",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/practical-info-story.png",
+      "study": null,
+      "status": "draft",
+      "note": "Structured type only; every TBA filled before posting",
+      "dependsOn": [
+        "time",
+        "venue",
+        "admission",
+        "directions"
+      ],
+      "optional": false
+    },
+    {
+      "date": "2026-12-18",
+      "time": "11:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "Day-of: TONIGHT.",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/day-of-story.png",
+      "study": "07",
+      "status": "draft",
+      "note": "Followed by the practical information Story again",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-18",
+      "time": "17:00",
+      "phase": 2,
+      "channel": "story",
+      "title": "Practical information (repeat) and live Stories during the night",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/practical-info-story.png",
+      "study": null,
+      "status": "draft",
+      "note": "Live Stories: real moments only, no filters",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-19",
+      "time": "13:00",
+      "phase": 3,
+      "channel": "story",
+      "title": "Short thank-you",
+      "asset": null,
+      "study": null,
+      "status": "draft",
+      "note": "One or two real photographs",
+      "dependsOn": [],
+      "optional": false
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20:00",
+      "phase": 3,
+      "channel": "feed",
+      "title": "Photography carousel: THANK YOU FOR COMING.",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/photo-2-thanks.png",
+      "study": "S01",
+      "status": "draft",
+      "note": "Template; photographs to come",
+      "dependsOn": [
+        "photography"
+      ],
+      "optional": false
+    },
+    {
+      "date": "2026-12-22",
+      "time": "21:00",
+      "phase": 3,
+      "channel": "reel",
+      "title": "Recap Reel",
+      "asset": "campaigns/2026-12-18-first-gathering/drafts/recap-reel-cover.png",
+      "study": null,
+      "status": "draft",
+      "note": "Template; footage and music permission needed",
+      "dependsOn": [
+        "footage",
+        "music permission"
+      ],
+      "optional": false
+    }
   ]
- },
- "channels": {
-  "feed": "Feed post or carousel",
-  "reel": "Reel",
-  "story": "Story"
- },
- "items": [
-  {
-   "date": "2026-12-07",
-   "time": "20:00",
-   "phase": 1,
-   "channel": "feed",
-   "title": "08 standalone painting",
-   "asset": "campaigns/instagram-launch/drafts/p1-08-standalone.png",
-   "study": "08",
-   "status": "ready",
-   "note": "Caption: A little more room.",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:00",
-   "phase": 1,
-   "channel": "feed",
-   "title": "02 COME AS YOU ARE.",
-   "asset": "campaigns/instagram-launch/drafts/p2-02-editorial-v2.png",
-   "study": "02",
-   "status": "ready",
-   "note": "Caption: Nothing to prove. Somewhere to be.",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "21:00",
-   "phase": 1,
-   "channel": "reel",
-   "title": "04 Balance Reel (silent)",
-   "asset": "campaigns/instagram-launch/drafts/p3-04-reel-cover-v2.png",
-   "study": "04",
-   "status": "ready",
-   "note": "Reel cover is the still painting",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-10",
-   "time": "20:00",
-   "phase": 1,
-   "channel": "feed",
-   "title": "01 carousel, six slides",
-   "asset": "studies/01-human-connection/social/ta-01-human-connection-carousel-v001.png",
-   "study": "01",
-   "status": "ready",
-   "note": "Caption: Good things happen when nobody has the whole plan.",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-10",
-   "time": "20:30",
-   "phase": 1,
-   "channel": "story",
-   "title": "Save the date: Fri 18 Dec, Tokyo",
-   "asset": null,
-   "study": null,
-   "status": "draft",
-   "note": "Recommended addition. Date and city only, both confirmed. Share the carousel to Stories with a date sticker",
-   "dependsOn": [],
-   "optional": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "19:00",
-   "phase": 1,
-   "channel": "feed",
-   "title": "06 FAMILIAR FACES. UNFAMILIAR SOUNDS.",
-   "asset": "campaigns/instagram-launch/drafts/p5-06-editorial-v2.png",
-   "study": "06",
-   "status": "ready",
-   "note": "Caption: Something familiar. Something not quite.",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "11:00",
-   "phase": 2,
-   "channel": "feed",
-   "title": "Main announcement and flyer",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/flyer-A-arrival.png",
-   "study": "07",
-   "status": "draft",
-   "note": "Flyer A recommended. Move earlier if time and venue are confirmed (see plan)",
-   "dependsOn": [
-    "time",
-    "venue"
-   ],
-   "optional": false
-  },
-  {
-   "date": "2026-12-12",
-   "time": "20:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "Flyer to Stories",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/flyer-A-arrival.png",
-   "study": "07",
-   "status": "draft",
-   "note": "Repost the announcement with a link sticker to the website",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-13",
-   "time": "12:00",
-   "phase": 2,
-   "channel": "feed",
-   "title": "DJ lineup carousel: TWO NAMES. MORE SOON.",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/lineup-1-cover.png",
-   "study": "05",
-   "status": "draft",
-   "note": "Only confirmed names (D-023)",
-   "dependsOn": [
-    "lineup"
-   ],
-   "optional": false
-  },
-  {
-   "date": "2026-12-13",
-   "time": "20:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "DJ intro: ONE QUESTION (one per DJ, over the week)",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/dj-intro-2-question.png",
-   "study": "03",
-   "status": "draft",
-   "note": "Answers come from the DJs; nothing invented",
-   "dependsOn": [
-    "DJ answers"
-   ],
-   "optional": false
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:00",
-   "phase": 2,
-   "channel": "reel",
-   "title": "Music-led Reel: 03 arcs move to a DJ track",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/music-reel-cover.png",
-   "study": "03",
-   "status": "draft",
-   "note": "Needs a track with the artist’s permission",
-   "dependsOn": [
-    "music permission"
-   ],
-   "optional": false
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "VJ and FOOD introductions",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/vj-intro-story.png",
-   "study": "06 / S01",
-   "status": "draft",
-   "note": "Stories only, so the feed stays light. A feed carousel only if both are confirmed",
-   "dependsOn": [
-    "VJ",
-    "FOOD"
-   ],
-   "optional": false
-  },
-  {
-   "date": "2026-12-15",
-   "time": "12:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "Countdown: 3 DAYS.",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/countdown-1.png",
-   "study": "07",
-   "status": "draft",
-   "note": "",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-16",
-   "time": "20:00",
-   "phase": 2,
-   "channel": "feed",
-   "title": "09 IT’S DEEP, BUT NOT THAT DEEP.",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/09-editorial.png",
-   "study": "09",
-   "status": "draft",
-   "note": "Atmosphere and personality post",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-16",
-   "time": "12:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "Countdown: 2 DAYS.",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/countdown-2.png",
-   "study": "07",
-   "status": "draft",
-   "note": "",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-17",
-   "time": "12:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "Countdown: TOMORROW.",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/countdown-3.png",
-   "study": "07",
-   "status": "draft",
-   "note": "No feed post: the feed stays quiet the day before",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-17",
-   "time": "19:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "Practical information",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/practical-info-story.png",
-   "study": null,
-   "status": "draft",
-   "note": "Structured type only; every TBA filled before posting",
-   "dependsOn": [
-    "time",
-    "venue",
-    "admission",
-    "directions"
-   ],
-   "optional": false
-  },
-  {
-   "date": "2026-12-18",
-   "time": "11:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "Day-of: TONIGHT.",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/day-of-story.png",
-   "study": "07",
-   "status": "draft",
-   "note": "Followed by the practical information Story again",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-18",
-   "time": "17:00",
-   "phase": 2,
-   "channel": "story",
-   "title": "Practical information (repeat) and live Stories during the night",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/practical-info-story.png",
-   "study": null,
-   "status": "draft",
-   "note": "Live Stories: real moments only, no filters",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-19",
-   "time": "13:00",
-   "phase": 3,
-   "channel": "story",
-   "title": "Short thank-you",
-   "asset": null,
-   "study": null,
-   "status": "draft",
-   "note": "One or two real photographs",
-   "dependsOn": [],
-   "optional": false
-  },
-  {
-   "date": "2026-12-20",
-   "time": "20:00",
-   "phase": 3,
-   "channel": "feed",
-   "title": "Photography carousel: THANK YOU FOR COMING.",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/photo-2-thanks.png",
-   "study": "S01",
-   "status": "draft",
-   "note": "Template; photographs to come",
-   "dependsOn": [
-    "photography"
-   ],
-   "optional": false
-  },
-  {
-   "date": "2026-12-22",
-   "time": "21:00",
-   "phase": 3,
-   "channel": "reel",
-   "title": "Recap Reel",
-   "asset": "campaigns/2026-12-18-first-gathering/drafts/recap-reel-cover.png",
-   "study": null,
-   "status": "draft",
-   "note": "Template; footage and music permission needed",
-   "dependsOn": [
-    "footage",
-    "music permission"
-   ],
-   "optional": false
-  }
- ]
 }

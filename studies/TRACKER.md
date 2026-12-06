@@ -64,12 +64,12 @@ Strong unused generations kept for future campaigns (`studies/supplementary/`), 
 
 | Date | Time | Channel | Item | Study | Status | Needs |
 |---|---|---|---|---|---|---|
-| 2026-12-07 | 20:00 | feed | 08 standalone painting | 08 | Ready to Publish | – |
-| 2026-12-08 | 20:00 | feed | 02 COME AS YOU ARE. | 02 | Ready to Publish | – |
-| 2026-12-09 | 21:00 | reel | 04 Balance Reel (silent) | 04 | Ready to Publish | – |
-| 2026-12-10 | 20:00 | feed | 01 carousel, six slides | 01 | Ready to Publish | – |
+| 2026-12-06 | 20:00 | feed | 08 standalone painting | 08 | Ready to Publish | – |
+| 2026-12-07 | 20:00 | feed | 02 COME AS YOU ARE. | 02 | Ready to Publish | – |
+| 2026-12-08 | 21:00 | reel | 04 Balance Reel (silent) | 04 | Ready to Publish | – |
+| 2026-12-09 | 20:00 | feed | 01 carousel, six slides | 01 | Ready to Publish | – |
 | 2026-12-10 | 20:30 | story | Save the date: Fri 18 Dec, Tokyo (optional) | – | Draft | – |
-| 2026-12-11 | 19:00 | feed | 06 FAMILIAR FACES. UNFAMILIAR SOUNDS. | 06 | Ready to Publish | – |
+| 2026-12-10 | 19:00 | feed | 06 FAMILIAR FACES. UNFAMILIAR SOUNDS. | 06 | Ready to Publish | – |
 | 2026-12-12 | 11:00 | feed | Main announcement and flyer | 07 | Draft | time, venue |
 | 2026-12-12 | 20:00 | story | Flyer to Stories | 07 | Draft | – |
 | 2026-12-13 | 12:00 | feed | DJ lineup carousel: TWO NAMES. MORE SOON. | 05 | Draft | lineup |

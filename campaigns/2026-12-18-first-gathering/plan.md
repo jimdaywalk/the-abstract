@@ -51,11 +51,12 @@ as the atmosphere post on 16 December.
 
 | Date | Feed | Reel | Stories |
 |---|---|---|---|
-| Mon 7 | 20:00 · 08 standalone | | |
-| Tue 8 | 20:00 · 02 COME AS YOU ARE. | | |
-| Wed 9 | | 21:00 · 04 Balance Reel | |
-| Thu 10 | 20:00 · 01 carousel | | 20:30 · save the date (date and city only), optional |
-| Fri 11 | 19:00 · 06 FAMILIAR FACES. | | |
+| Sun 6 | 20:00 · 08 standalone | | |
+| Mon 7 | 20:00 · 02 COME AS YOU ARE. | | |
+| Tue 8 | | 21:00 · 04 Balance Reel | |
+| Wed 9 | 20:00 · 01 carousel | | |
+| Thu 10 | 19:00 · 06 FAMILIAR FACES. | | 20:30 · save the date (date and city only), optional |
+| Fri 11 | | | |
 | Sat 12 | 11:00 · **announcement and flyer** | | 20:00 · flyer to Stories, link to the website |
 | Sun 13 | 12:00 · DJ lineup carousel | | 20:00 · first DJ question |
 | Mon 14 | | 21:00 · music-led Reel | |
@@ -68,6 +69,7 @@ as the atmosphere post on 16 December.
 | Tue 22 | | 21:00 · recap Reel | |
 
 **Posting times:**
+- **Launch posts moved one day earlier** (owner, 6 December): the first post goes up on Sunday 6 December.
 - **Weekday feed posts at 20:00.** That's after dinner and on the train
   home, when people in Tokyo scroll longest.
 - **Friday at 19:00.** People are already making weekend plans.
@@ -87,9 +89,9 @@ as the atmosphere post on 16 December.
 
 **Bring the announcement forward if you can.** Six days' notice (12
 December) is short for a Friday night in Tokyo, where calendars fill early.
-- **Recommendation:** if the time and venue are confirmed by 9 December,
-  announce on **Thursday 10 December at 20:00**, then post the 01 carousel on
-  12 December.
+- **Recommendation:** if the time and venue are confirmed by 10 December,
+  announce on **Friday 11 December at 19:00**. Phase 1 now ends on
+  10 December, so the 11th is free.
 - Either way, post a **save the date** Story on 10 December with only what's
   confirmed (Friday 18 December, Tokyo).
 - If the details arrive later, keep 12 December.
@@ -164,7 +166,7 @@ The existing collection covers every piece. The genuine gaps are:
 ## 6. Information and decisions needed (in order)
 
 1. **Time, venue and admission.** These decide whether the announcement can
-   move to 10 December.
+   move to 11 December.
 2. **Lineup:** are Special Guest, Yutaka Ushiro and Takumi Watanabe confirmed
    (D-023)? Until then only DayWalk and Redog appear.
 3. **VJ and FOOD:** confirmed or not, and names as they write them.
@@ -176,7 +178,7 @@ The existing collection covers every piece. The genuine gaps are:
 8. **Photographer and filming** on the night.
 9. **Study 05 line:** one of the five.
 10. **Study 09 Japanese:** final confirmation of 深いけど (D-051).
-11. **Website date:** put Friday 18 December, Tokyo, in `event.js` before
-    the announcement. It's a content update and needs your go-ahead.
+11. **Website date:** done 6 December at the owner's request. `event.js` shows
+    FRI 18 DEC 2026, Tokyo; time and venue stay TBA.
 12. **Founders as DJs:** DayWalk and Redog as contributors, without making the
     founders the focus. The ONE QUESTION format keeps it light.
