@@ -287,7 +287,9 @@ marks, arrows, pairs, gatherings of different marks, and space.
 ### Type on paintings
 
 - Use the structured type and token colours. Put type where the paint is
-  quiet: bare canvas, a plate margin (Inset) or a story band (Plate in story).
+  quiet: bare canvas, a plate margin (Inset), a story band (Plate in story),
+  or, on busy paintings, the **Band** layout (painting smaller, type above
+  it on a clear ground). Never set type over painted lettering (D-052).
 - Wordmark: the header lockup, small, one per piece, often none.
 - Captions carry the words; most posts need no type on the image.
 

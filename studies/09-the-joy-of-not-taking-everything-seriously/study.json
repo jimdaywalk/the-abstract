@@ -4,13 +4,58 @@
   "title": "The Joy of Not Taking Everything Seriously",
   "titleJp": "真剣になりすぎない、楽しさ",
   "titleJpStatus": "draft",
-  "status": "draft",
-  "development": "In development",
-  "concept": "Deep, but not that deep. Gestures that wobble, fall over and laugh about it.",
-  "symbolism": [],
-  "master": null,
-  "masters": [],
-  "versions": [],
+  "status": "approved",
+  "development": "",
+  "concept": "An absurd, contradictory social scene built around ladders, crossed-out instructions and visual mischief. The work captures the playful irreverence of THE ABSTRACT through humor, contradiction and a refusal to behave logically. It should feel funny, human and a little ridiculous rather than polished or serious.",
+  "symbolism": [
+    {
+      "mark": "Three figures in red, cobalt and yellow",
+      "meaning": "Three different people in the same situation, each reacting their own way: a gathering in miniature"
+    },
+    {
+      "mark": "Cobalt figure climbing the upright ladder",
+      "meaning": "Going up anyway, whatever the sign says"
+    },
+    {
+      "mark": "Red figure carrying a second ladder sideways",
+      "meaning": "Bringing the wrong tool at the wrong angle, with total commitment"
+    },
+    {
+      "mark": "“PLEASE USE THE STAIRS”, crossed out, and “NO STAIRS” on torn paper",
+      "meaning": "The instruction contradicts itself: rules taken lightly. The crossing-out makes the joke here, it is not decoration"
+    },
+    {
+      "mark": "Charcoal up-and-down arrows at the floor",
+      "meaning": "No agreed direction; up and down are both fine"
+    },
+    {
+      "mark": "Open, startled mouths",
+      "meaning": "Surprise and noise, everyone talking at once"
+    }
+  ],
+  "master": "masters/ta-09-the-joy-of-not-taking-everything-seriously-master-v001.png",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-09-the-joy-of-not-taking-everything-seriously-master-v001.png",
+      "from": 1,
+      "date": "2026-12-06",
+      "sha256": "346dc3206c8d07496c302a18797b6f9d2721ee35454bf93852adaf0fe562e013",
+      "note": "Owner instruction: import as the approved master for study 09"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-09-the-joy-of-not-taking-everything-seriously-v001.png",
+      "date": "2026-12-06",
+      "source": "Krea",
+      "sourceName": "krea-4913631e-1efb-48d2-b686-00a821cb6667.png",
+      "sha256": "346dc3206c8d07496c302a18797b6f9d2721ee35454bf93852adaf0fe562e013",
+      "prompt": null,
+      "note": "Uploaded by the owner 2026-12-06 as the approved master"
+    }
+  ],
   "references": [],
   "prompts": [
     {
@@ -26,10 +71,10 @@
     }
   ],
   "captions": {
-    "en": "Study 09. Not taking everything seriously.\nIt’s deep, but not that deep.",
-    "jp": "習作 09「真剣になりすぎない、楽しさ」\n深いようで、そこまで深くない。",
+    "en": "Study 09. Not taking everything seriously.\nIT’S DEEP, BUT NOT THAT DEEP.",
+    "jp": "習作 09「真剣になりすぎない、楽しさ」\n深いけど、そこまで深くない。",
     "jpChecked": false,
-    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+    "note": "The English line is live (banner). The owner’s Japanese here (深いけど…) differs from the live banner version (深いようで、そこまで深くない。): choose one (D-051). The study title in Japanese is a Claude draft"
   },
   "publication": {
     "post": {
@@ -55,6 +100,62 @@
       "date": "2026-12-06T09:50:00.000Z",
       "by": "Claude",
       "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T10:09:03.562Z",
+      "by": "Claude",
+      "what": "Imported variation v001 from Krea: Uploaded by the owner 2026-12-06 as the approved master"
+    },
+    {
+      "date": "2026-12-06T10:09:03.569Z",
+      "by": "Claude",
+      "what": "Master m001 made from variation v001: Owner instruction: import as the approved master for study 09"
+    },
+    {
+      "date": "2026-12-06T10:09:03.570Z",
+      "by": "owner (message 2026-12-06: \"Studies 03, 07, 08 and 09 are now approved\")",
+      "what": "Artwork status: Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T10:20:00.000Z",
+      "by": "Claude",
+      "what": "Concept from the owner; symbolism, captions and four planned pieces (all Draft) recorded"
     }
-  ]
+  ],
+  "conceptBy": "owner, 2026-12-06",
+  "plans": [
+    {
+      "id": "standalone",
+      "format": "post",
+      "title": "Standalone artwork post",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "editorial",
+      "format": "post",
+      "title": "Editorial typography post",
+      "copy": {
+        "en": "IT’S DEEP, BUT NOT THAT DEEP.",
+        "jp": "深いけど、そこまで深くない。",
+        "by": "owner"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "reel",
+      "format": "reel",
+      "title": "Animated reel: contradictory instructions appearing and disappearing",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "carousel",
+      "format": "carousel",
+      "title": "Carousel about play, absurdity and not overthinking everything",
+      "copy": null,
+      "status": "draft"
+    }
+  ],
+  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 09 --file prompt.txt"
 }

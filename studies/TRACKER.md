@@ -13,10 +13,11 @@ Artwork approval and publication are separate tracks (D-041). Nothing is publish
 | 06 | Familiarity and Discovery | **Draft** | – | 0 | Draft | Draft | Draft | – |
 | 07 | Movement Between Spaces | **Approved** | ta-07-movement-between-spaces-master-v001.png | 1 | Draft | Draft | Draft | – |
 | 08 | Japanese Negative Space | **Approved** | ta-08-japanese-negative-space-master-v001.webp | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Animated reel exploring silence, movement and pauses (Draft)<br>Background artwork for bilingual brand statements (Draft) |
-| 09 | The Joy of Not Taking Everything Seriously | **Draft** | – | 0 | Draft | Draft | Draft | – |
+| 09 | The Joy of Not Taking Everything Seriously | **Approved** | ta-09-the-joy-of-not-taking-everything-seriously-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial typography post (Draft)<br>Animated reel: contradictory instructions appearing and disappearing (Draft)<br>Carousel about play, absurdity and not overthinking everything (Draft) |
 
 ## Open items
 
 - 03: Approved, but the master file has not been imported yet. Upload it with its prompt.
 - 07: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 07 --file prompt.txt
 - 08: Master m001 is 816 x 1024 (a compressed WebP). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it will become v002 and, on your word, master m002
+- 09: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 09 --file prompt.txt

@@ -26,11 +26,12 @@ function studyDesign(s) {
   const st = so.statement || {};
   const stLeft = (st.pos || 'tl').endsWith('l'), stTop = (st.pos || 'tl').startsWith('t');
   const statement = st.on && (st.en || st.jp) ? [{ id: 'stmt', type: 'text', style: 'display', en: st.en || '', jp: st.jp || '', size: st.size || 76, align: stLeft ? 'left' : 'right',
-    color: st.color || 'charcoal', x: stLeft ? 64 : 1016, y: stTop ? 110 : 1060, width: 760, jpScale: 0.36, stop: true }] : [];
+    color: st.color || 'charcoal', x: stLeft ? 64 : 1016, y: so.fit === 'band' ? 96 : stTop ? 110 : 1060, width: 760, jpScale: 0.36, stop: true }] : [];
   return {
     id: 'S' + s.number, artwork: s.number, bg: so.bg || 'paper', branding: !!so.branding,
     storyFit: so.fit === 'cover' ? undefined : 'plate',
-    art: so.fit === 'inset' ? { x: 108, y: 135, s: 864 } : { x: 0, y: 0, s: 1080 },
+    /* band: the painting sits low and smaller, the statement gets a clear band above it (for busy paintings) */
+    art: so.fit === 'inset' ? { x: 108, y: 135, s: 864 } : so.fit === 'band' ? { x: 162, y: 340, s: 756 } : { x: 0, y: 0, s: 1080 },
     items: [...statement, { id: 'wm', type: 'wordmark', brand: true, lockup: 'header', size: 26, align: left ? 'left' : 'right', color: so.wordmarkColor || 'charcoal', x: left ? 64 : 1016, y: corner.startsWith('t') ? 64 : 1258 }]
   };
 }
@@ -210,7 +211,7 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
 
       <Section title="Instagram previews">
         <div className="st-controls">
-          <Seg small options={{ cover: 'Full bleed', plate: 'Plate in story', inset: 'Inset' }} value={s.social?.fit || 'cover'} onChange={(v) => setSocial({ fit: v })} />
+          <Seg small options={{ cover: 'Full bleed', plate: 'Plate in story', inset: 'Inset', band: 'Band' }} value={s.social?.fit || 'cover'} onChange={(v) => setSocial({ fit: v })} />
           <Colors value={s.social?.bg || 'paper'} onChange={(c) => setSocial({ bg: c })} palette={palette} names={colorNames} />
           <Btn quiet className={'btn quiet' + (s.social?.branding ? ' act' : '')} onClick={() => setSocial({ branding: !s.social?.branding })}>Wordmark {s.social?.branding ? 'on' : 'off'}</Btn>
           {s.social?.branding && <Seg small options={{ tl: '↖', tr: '↗', bl: '↙', br: '↘' }} value={s.social?.wordmark || 'bl'} onChange={(v) => setSocial({ wordmark: v })} />}

@@ -101,7 +101,7 @@ in the Studies dashboard. All Japanese titles are **drafts**.
 | 06 | Familiarity and Discovery | なじみと発見 | Same city. Different world. |
 | 07 | Movement Between Spaces | 空間から空間へ | Come as you are. Leave as someone else. (**proposed line**, below) |
 | 08 | Japanese Negative Space | 間 | A LITTLE MORE ROOM. / もう少し、余白を。 (owner's lines, unpublished) |
-| 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | It’s deep, but not that deep. |
+| 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 (owner's version, unpublished; JP differs from the banner, D-051) |
 
 "Everybody is somebody. Nobody has to be anybody." stays banner only.
 
