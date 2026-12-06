@@ -57,6 +57,7 @@ interior, New York, records, art on walls, exclusivity.
 | familiar | Familiar faces. Unfamiliar sounds. | 見慣れた顔、聴き慣れない音。 | live | Hero |
 | friends | Old friends. New friends. | 昔からの仲間も、はじめましても。 | live | Hero |
 | somewhere | Somewhere you’ve never been before. | まだ誰も知らない、どこかの夜へ。 | live | Hero |
+| room | A LITTLE MORE ROOM. | もう少し、余白を。 | owner line, **not yet published** | Study 08 editorial post (D-048). Caps, like a kicker; the full stop takes the wordmark's vermilion on the image |
 | sameRoom | Different people. Same room. | ちがう人たち、同じ部屋。 | **draft JP** | Library |
 | sameCity | Same city. Different world. | 同じ街、ちがう世界。 | live | Hero lead. **Not in the banner** (X-001) |
 | taste | Good taste. No taste tests. | センスはある。でも、試される場所じゃない。 | live | About. **Not in the banner** (X-002) |
@@ -99,7 +100,7 @@ in the Studies dashboard. All Japanese titles are **drafts**.
 | 05 | Individuality Within a Collective | みんなの中の、ひとり | Different people. Same room. (draft JP) |
 | 06 | Familiarity and Discovery | なじみと発見 | Same city. Different world. |
 | 07 | Movement Between Spaces | 空間から空間へ | Come as you are. Leave as someone else. (**proposed line**, below) |
-| 08 | Japanese Negative Space | 間 | (title only) |
+| 08 | Japanese Negative Space | 間 | A LITTLE MORE ROOM. / もう少し、余白を。 (owner's lines, unpublished) |
 | 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | It’s deep, but not that deep. |
 
 "Everybody is somebody. Nobody has to be anybody." stays banner only.

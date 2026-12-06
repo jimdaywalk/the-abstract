@@ -8,6 +8,7 @@
      node scripts/study.mjs prompt <NN> --file p.txt [--negative-file n.txt] [--status used|proposed] [--tool Krea]
      node scripts/study.mjs status <NN> <draft|review|approved>   # ONLY on the owner's instruction
      node scripts/study.mjs verify                        # originals and masters unchanged
+     node scripts/study.mjs tracker                       # rewrite studies/TRACKER.md (also automatic)
 
    Import never sets a master or a status: those are separate, explicit steps.
    ================================================================== */
@@ -42,6 +43,8 @@ try {
   } else if (cmd === 'status') {
     const s = L.patchStudy(args[0], { status: args[1] }, by + (flags.reason ? ` (${flags.reason})` : ''));
     console.log(s.number, L.ART_STATUS[s.status]);
+  } else if (cmd === 'tracker') {
+    L.writeTracker(); console.log('studies/TRACKER.md written');
   } else if (cmd === 'verify') {
     const p = L.verify();
     console.log(p.length ? p.join('\n') : 'all originals and masters intact');

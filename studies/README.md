@@ -21,7 +21,7 @@ npm run study -- list    # the library from the command line
 | 05 | Individuality Within a Collective | In development |
 | 06 | Familiarity and Discovery | In development |
 | 07 | Movement Between Spaces | **Approved** |
-| 08 | Japanese Negative Space | In development |
+| 08 | Japanese Negative Space | **Approved** (master is a low-resolution copy, D-049) |
 | 09 | The Joy of Not Taking Everything Seriously | In development |
 
 `study.json` is the source of truth; this table is a summary.
@@ -38,6 +38,7 @@ studies/07-movement-between-spaces/
   social/        post, story, reel cover     ta-07-…-post-v001.png, -story-v001, -reel-cover-v001
   motion/        reel videos                 ta-07-…-reel-v001.mp4 (not in git, D-047)
 palette.json     the expressive palette (reference values)
+TRACKER.md       production tracker, generated from every study.json (do not edit)
 ```
 
 ## Rules
@@ -54,6 +55,9 @@ palette.json     the expressive palette (reference values)
 - **Statuses change only on the owner's instruction**, in the dashboard or
   with `npm run study -- status NN approved`. Importing never changes them.
 - Japanese is a draft until a native speaker ticks the box.
+- **Planned content** (`plans` in `study.json`, e.g. 08's editorial post)
+  has its own status on the same publication scale, Draft by default.
+  The dashboard's **Statement** previews a plan's copy on the artwork.
 
 ## Adding a new artwork
 

@@ -115,6 +115,7 @@ studio/                 private creative studio (React + SVG + Remotion), local 
 studies/                artwork library: nine expressive studies, one folder each
   NN-slug/              study.json, references/, variations/, masters/, social/, motion/
   palette.json          the expressive palette
+  TRACKER.md            production tracker (generated)
 archive/geometric/      geometric social collections (Krea sets 1-2, kit), NEVER modified
 social/                 PLATES: geometric plate designs (npm run plates in studio/)
   campaign.json/.md     plate designs, editorial approach, grid order

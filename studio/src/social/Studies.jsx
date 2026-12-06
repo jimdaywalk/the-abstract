@@ -23,11 +23,15 @@ function studyDesign(s) {
   const so = s.social || {};
   const corner = so.wordmark || 'bl';
   const left = corner.endsWith('l');
+  const st = so.statement || {};
+  const stLeft = (st.pos || 'tl').endsWith('l'), stTop = (st.pos || 'tl').startsWith('t');
+  const statement = st.on && (st.en || st.jp) ? [{ id: 'stmt', type: 'text', style: 'display', en: st.en || '', jp: st.jp || '', size: st.size || 76, align: stLeft ? 'left' : 'right',
+    color: st.color || 'charcoal', x: stLeft ? 64 : 1016, y: stTop ? 110 : 1060, width: 760, jpScale: 0.36, stop: true }] : [];
   return {
     id: 'S' + s.number, artwork: s.number, bg: so.bg || 'paper', branding: !!so.branding,
     storyFit: so.fit === 'cover' ? undefined : 'plate',
     art: so.fit === 'inset' ? { x: 108, y: 135, s: 864 } : { x: 0, y: 0, s: 1080 },
-    items: [{ id: 'wm', type: 'wordmark', brand: true, lockup: 'header', size: 26, align: left ? 'left' : 'right', color: so.wordmarkColor || 'charcoal', x: left ? 64 : 1016, y: corner.startsWith('t') ? 64 : 1258 }]
+    items: [...statement, { id: 'wm', type: 'wordmark', brand: true, lockup: 'header', size: 26, align: left ? 'left' : 'right', color: so.wordmarkColor || 'charcoal', x: left ? 64 : 1016, y: corner.startsWith('t') ? 64 : 1258 }]
   };
 }
 
@@ -58,7 +62,7 @@ export function StudiesView({ palette: tokens, fontsVersion }) {
       images.current[s.number] = img;
     }
   }, [data]);
-  useEffect(() => { if (data) loadFontsFor(data.studies.map(studyDesign)).then(() => setImgTick((t) => t + 1)); }, [data]);
+  useEffect(() => { if (data) loadFontsFor(data.studies.map(studyDesign)).then(() => setImgTick((t) => t + 1)); }, [data]); /* data changes on every save, so new Japanese loads too */
 
   if (!data) return <main className="studies"><p className="hint pad">Loading the library…</p></main>;
   const replace = (study) => setData((d) => ({ ...d, studies: d.studies.map((x) => (x.number === study.number ? study : x)) }));
@@ -108,6 +112,8 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
   const approved = s.status === 'approved';
   const capDirty = JSON.stringify(cap) !== JSON.stringify(s.captions || {});
   const setSocial = (patch) => act(base, { social: patch });
+  const stmt = s.social?.statement || {};
+  const [stmtDraft, setStmtDraft] = useState({ en: stmt.en || '', jp: stmt.jp || '' });
 
   const exportPng = async (kind) => {
     if (!image) return say('No artwork to export yet');
@@ -150,6 +156,7 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
         <div className="st-info">
           {s.awaiting && <p className="st-note">{s.awaiting}</p>}
           {s.promptMissing && <p className="st-note">{s.promptMissing}</p>}
+          {s.resolutionNote && <p className="st-note">{s.resolutionNote}</p>}
           <Section title="Creative concept"><p className="st-p">{s.concept}</p>
             {s.symbolism?.length > 0 && <dl className="st-sym">{s.symbolism.map((x) => <React.Fragment key={x.mark}><dt>{x.mark}</dt><dd>{x.meaning}</dd></React.Fragment>)}</dl>}
           </Section>
@@ -183,6 +190,24 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
         {cap.note && <p className="hint">{cap.note}</p>}
       </Section>
 
+      {(s.plans || []).length > 0 && (
+        <Section title="Planned content">
+          <ul className="st-plans">
+            {s.plans.map((p) => (
+              <li key={p.id}>
+                <span><b>{p.title}</b> <em className="dim">{p.format}</em>
+                  {p.copy && <span className="st-plan-copy">{p.copy.en} <span lang="ja">{p.copy.jp}</span>
+                    <Btn quiet onClick={() => { const n = { ...stmt, on: true, en: p.copy.en, jp: p.copy.jp }; setStmtDraft({ en: n.en, jp: n.jp }); setSocial({ statement: n }); }}>Preview as statement</Btn></span>}
+                </span>
+                <select value={p.status} onChange={(e) => act(base, { plans: { [p.id]: e.target.value } }, `${p.title}: ${data.pubStatus[e.target.value]}`)}>
+                  {STATUS_ORDER.map((o) => <option key={o} value={o} disabled={!approved && (o === 'ready' || o === 'published')}>{data.pubStatus[o]}</option>)}
+                </select>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
       <Section title="Instagram previews">
         <div className="st-controls">
           <Seg small options={{ cover: 'Full bleed', plate: 'Plate in story', inset: 'Inset' }} value={s.social?.fit || 'cover'} onChange={(v) => setSocial({ fit: v })} />
@@ -190,6 +215,15 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
           <Btn quiet className={'btn quiet' + (s.social?.branding ? ' act' : '')} onClick={() => setSocial({ branding: !s.social?.branding })}>Wordmark {s.social?.branding ? 'on' : 'off'}</Btn>
           {s.social?.branding && <Seg small options={{ tl: '↖', tr: '↗', bl: '↙', br: '↘' }} value={s.social?.wordmark || 'bl'} onChange={(v) => setSocial({ wordmark: v })} />}
           {s.social?.branding && <Colors value={s.social?.wordmarkColor || 'charcoal'} onChange={(c) => setSocial({ wordmarkColor: c })} palette={palette} names={['charcoal', 'ivory']} />}
+        </div>
+        <div className="st-controls">
+          <Btn quiet className={'btn quiet' + (stmt.on ? ' act' : '')} onClick={() => setSocial({ statement: { ...stmt, on: !stmt.on } })}>Statement {stmt.on ? 'on' : 'off'}</Btn>
+          {stmt.on && <>
+            <input className="st-in" value={stmtDraft.en} placeholder="English" onChange={(e) => setStmtDraft({ ...stmtDraft, en: e.target.value })} onBlur={() => setSocial({ statement: { ...stmt, ...stmtDraft } })} />
+            <input className="st-in" lang="ja" value={stmtDraft.jp} placeholder="日本語" onChange={(e) => setStmtDraft({ ...stmtDraft, jp: e.target.value })} onBlur={() => setSocial({ statement: { ...stmt, ...stmtDraft } })} />
+            <Seg small options={{ tl: '↖', tr: '↗', bl: '↙', br: '↘' }} value={stmt.pos || 'tl'} onChange={(v) => setSocial({ statement: { ...stmt, pos: v } })} />
+            <Colors value={stmt.color || 'charcoal'} onChange={(c) => setSocial({ statement: { ...stmt, color: c } })} palette={palette} names={['charcoal', 'ivory', 'vermilion', 'indigo']} />
+          </>}
         </div>
         <div className="st-previews" data-t={tick}>
           <figure className="mock m-post">

@@ -45,7 +45,34 @@ export function readStudy(number) {
 function writeStudy(study) {
   const { dir, ...data } = study;
   fs.writeFileSync(path.join(STUDIES, dir, 'study.json'), JSON.stringify(data, null, 2) + '\n');
+  writeTracker();
   return study;
+}
+
+/* studies/TRACKER.md: the production tracker, generated from every study.json (never edit by hand) */
+export function writeTracker() {
+  const all = listStudies();
+  const pub = (s, f) => PUB_STATUS[s.publication?.[f]?.status || 'draft'];
+  const rows = all.map((s) => `| ${s.number} | ${s.title} | **${ART_STATUS[s.status]}** | ${s.master ? s.master.split('/').pop() : '–'} | ${(s.versions || []).length} | ${pub(s, 'post')} | ${pub(s, 'story')} | ${pub(s, 'reel')} | ${(s.plans || []).length ? s.plans.map((p) => `${p.title} (${PUB_STATUS[p.status]})`).join('<br>') : '–'} |`);
+  const todo = all.flatMap((s) => [
+    s.awaiting ? `- ${s.number}: ${s.awaiting}` : null,
+    s.resolutionNote ? `- ${s.number}: ${s.resolutionNote}` : null,
+    s.promptMissing ? `- ${s.number}: ${s.promptMissing}` : null
+  ].filter(Boolean));
+  const md = `# Production tracker
+
+Generated from \`studies/*/study.json\` whenever a study changes. Do not edit by hand.
+Artwork approval and publication are separate tracks (D-041). Nothing is published from here.
+
+| # | Study | Artwork | Master | Versions | Post | Story | Reel | Planned content |
+|---|---|---|---|---|---|---|---|---|
+${rows.join('\n')}
+
+## Open items
+
+${todo.length ? todo.join('\n') : 'None.'}
+`;
+  fs.writeFileSync(path.join(STUDIES, 'TRACKER.md'), md);
 }
 export const listStudies = () => studyDirs().map((d) => readStudy(d.slice(0, 2)));
 export function readPalette() {
@@ -176,6 +203,14 @@ export function patchStudy(number, patch, by = 'dashboard') {
       if (['ready', 'published'].includes(val.status) && s.status !== 'approved') throw new Error('the artwork must be approved before a post is ready or published');
       if (val.status !== cur.status) log(s, by, `Publication (${fmt}): ${PUB_STATUS[cur.status]} → ${PUB_STATUS[val.status]}`);
       s.publication = { ...(s.publication || {}), [fmt]: { ...cur, ...val, ...(val.status === 'published' && cur.status !== 'published' ? { publishedAt: today() } : {}) } };
+    }
+  }
+  if (patch.plans) {
+    for (const [id, status] of Object.entries(patch.plans)) {
+      const p = (s.plans || []).find((x) => x.id === id);
+      if (!p || !PUB_STATUS[status]) throw new Error('unknown plan or status');
+      if (['ready', 'published'].includes(status) && s.status !== 'approved') throw new Error('the artwork must be approved before a post is ready or published');
+      if (p.status !== status) { log(s, by, `Planned "${p.title}": ${PUB_STATUS[p.status]} → ${PUB_STATUS[status]}`); p.status = status; }
     }
   }
   if (patch.captions) {

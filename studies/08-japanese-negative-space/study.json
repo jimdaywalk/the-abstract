@@ -4,13 +4,50 @@
   "title": "Japanese Negative Space",
   "titleJp": "間",
   "titleJpStatus": "draft",
-  "status": "draft",
-  "development": "In development",
-  "concept": "Ma: the pause that makes the music. Almost nothing on the canvas, and the nothing is the point. The quietest study and the bridge to Tokyo.",
-  "symbolism": [],
-  "master": null,
-  "masters": [],
-  "versions": [],
+  "status": "approved",
+  "development": "",
+  "concept": "Two expressive painted compositions communicate across an expanse of empty canvas. The artwork balances raw 1980s downtown neo-expressionism with Japanese spatial restraint. The empty space is as meaningful as the painted elements.",
+  "symbolism": [
+    {
+      "mark": "Lower-left cluster: cobalt, charcoal oil stick, torn paper, a touch of yellow",
+      "meaning": "The room in full voice: many marks pressed together, leaning up and to the right"
+    },
+    {
+      "mark": "Upper-right reply: one red stroke and two charcoal arcs",
+      "meaning": "A small, bright answer from across the room. The arcs echo the one inside the blue cluster"
+    },
+    {
+      "mark": "Charcoal glyphs halfway between",
+      "meaning": "The message in transit, caught mid-air on the diagonal"
+    },
+    {
+      "mark": "Bare linen (about 83% of the canvas, measured)",
+      "meaning": "Ma: the pause between call and answer. It holds the tension, and gives every post room for type"
+    }
+  ],
+  "master": "masters/ta-08-japanese-negative-space-master-v001.webp",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-08-japanese-negative-space-master-v001.webp",
+      "from": 1,
+      "date": "2026-12-06",
+      "sha256": "6bec224859a9540f7b7186ffc3759173b32b16fcf785d847c112aa84c367d07b",
+      "note": "Owner instruction: import as the approved master for study 08"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-08-japanese-negative-space-v001.webp",
+      "date": "2026-12-06",
+      "source": "Krea (phone copy)",
+      "sourceName": "IMG_2477.webp",
+      "sha256": "6bec224859a9540f7b7186ffc3759173b32b16fcf785d847c112aa84c367d07b",
+      "prompt": null,
+      "note": "Uploaded by the owner 2026-12-06 as the approved master. 816 x 1024 WebP: below export size; replace with the full-resolution Krea download when available. Composition follows proposed prompt p2 (Across the room); prompt used to be confirmed"
+    }
+  ],
   "references": [
     {
       "r": 1,
@@ -63,7 +100,7 @@
       "text": "Ma A, Across the room. A dense cluster in the lower-left corner: a slab of cobalt impasto, charcoal oil-stick strokes leaning toward the upper right, a torn paper scrap and a small patch of taxi yellow. A much smaller answer in the upper-right corner: one short cadmium red oil-stick stroke and a few charcoal marks. In the middle of the bare linen, a single small red dot that has wandered off on its own. raw expressive painting on exposed off-white linen, about 60 percent of the canvas left completely bare, acrylic impasto, oil stick, torn kraft-paper collage and handwritten charcoal symbols concentrated into two asymmetrical areas that seem to talk to each other across the empty linen, early 1980s downtown painting energy made today, Japanese spatial intelligence, the empty space feels charged, intentional and slightly mischievous, cadmium red, taxi yellow, cobalt blue and charcoal black used sparingly, freshly painted, portrait 4:5",
       "negative": "Japanese motifs, kanji, calligraphy, enso circle, torii, cherry blossom, wave pattern, red sun, flag, clean vector graphics, flat graphic shapes, gradients, logo, text, letters, words, signature, copyright symbol, crown, skull, faces, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, a central vertical column of blue, frame, gallery wall, photo of a room, 3D render",
       "forVersion": null,
-      "note": "Ma companion, composition A. Style reference: ref-001 (the owner's painting), medium strength. Layout plan: ref layout-A",
+      "note": "Ma companion, composition A. Style reference: ref-001 (the owner's painting), medium strength. Layout plan: ref layout-A | v001 appears to follow this composition (owner to confirm it was the prompt used)",
       "by": "Claude"
     },
     {
@@ -101,10 +138,10 @@
     }
   ],
   "captions": {
-    "en": "Study 08. Negative space.",
-    "jp": "習作 08「間」",
+    "en": "Study 08. Negative space.\nA LITTLE MORE ROOM.",
+    "jp": "習作 08「間」\nもう少し、余白を。",
     "jpChecked": false,
-    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+    "note": "“A LITTLE MORE ROOM.” and もう少し、余白を。 are the owner’s lines (2026-12-06). The study title 習作 08「間」 is a Claude draft"
   },
   "publication": {
     "post": {
@@ -175,6 +212,62 @@
       "date": "2026-12-06T10:02:14.925Z",
       "by": "Claude",
       "what": "Reference 005 added"
+    },
+    {
+      "date": "2026-12-06T10:03:55.194Z",
+      "by": "Claude",
+      "what": "Imported variation v001 from Krea (phone copy): Uploaded by the owner 2026-12-06 as the approved master. 816 x 1024 WebP: below export size; replace with the full-resolution Krea download when available. Composition follows proposed prompt p2 (Across the room); prompt used to be confirmed"
+    },
+    {
+      "date": "2026-12-06T10:03:55.195Z",
+      "by": "Claude",
+      "what": "Master m001 made from variation v001: Owner instruction: import as the approved master for study 08"
+    },
+    {
+      "date": "2026-12-06T10:03:55.196Z",
+      "by": "owner (message 2026-12-06: \"Studies 03, 07 and 08 are now approved\")",
+      "what": "Artwork status: Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T10:06:00.000Z",
+      "by": "Claude",
+      "what": "Concept from the owner; symbolism, captions and four planned social pieces (all Draft) recorded"
     }
-  ]
+  ],
+  "conceptBy": "owner, 2026-12-06",
+  "plans": [
+    {
+      "id": "standalone",
+      "format": "post",
+      "title": "Standalone artwork post",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "editorial",
+      "format": "post",
+      "title": "Editorial post",
+      "copy": {
+        "en": "A LITTLE MORE ROOM.",
+        "jp": "もう少し、余白を。",
+        "by": "owner"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "reel",
+      "format": "reel",
+      "title": "Animated reel exploring silence, movement and pauses",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "statement-bg",
+      "format": "background",
+      "title": "Background artwork for bilingual brand statements",
+      "copy": null,
+      "status": "draft"
+    }
+  ],
+  "resolutionNote": "Master m001 is 816 x 1024 (a compressed WebP). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it will become v002 and, on your word, master m002"
 }
