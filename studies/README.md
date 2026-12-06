@@ -21,7 +21,7 @@ npm run study -- list    # the library from the command line
 | 05 | Individuality Within a Collective | **Approved** (master to be imported) |
 | 06 | Familiarity and Discovery | **Approved** (master is a half-size file, D-063) |
 | 07 | Movement Between Spaces | **Approved** |
-| 08 | Japanese Negative Space | **Approved** (master is a low-resolution copy, D-049) |
+| 08 | Japanese Negative Space | **Approved** (master m002, 3264 × 4096, D-069) |
 | 09 | The Joy of Not Taking Everything Seriously | **Approved** |
 
 `study.json` is the source of truth; this table is a summary.

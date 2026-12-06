@@ -25,7 +25,7 @@
       "meaning": "Ma: the pause between call and answer. It holds the tension, and gives every post room for type"
     }
   ],
-  "master": "masters/ta-08-japanese-negative-space-master-v001.webp",
+  "master": "masters/ta-08-japanese-negative-space-master-v002.png",
   "masters": [
     {
       "m": 1,
@@ -33,7 +33,17 @@
       "from": 1,
       "date": "2026-12-06",
       "sha256": "6bec224859a9540f7b7186ffc3759173b32b16fcf785d847c112aa84c367d07b",
-      "note": "Owner instruction: import as the approved master for study 08"
+      "note": "Owner instruction: import as the approved master for study 08",
+      "superseded": "2026-12-06",
+      "supersededBy": 2
+    },
+    {
+      "m": 2,
+      "file": "masters/ta-08-japanese-negative-space-master-v002.png",
+      "from": 2,
+      "date": "2026-12-06",
+      "sha256": "3e8b50f99a1f68898ec07270d13f278d116cfd451098b76f528e65780c7e48e3",
+      "note": "Owner instruction 2026-12-06: the 4x upscale (v002) becomes the master; m001 archived"
     }
   ],
   "versions": [
@@ -247,6 +257,11 @@
       "date": "2026-12-06T12:01:43.246Z",
       "by": "owner",
       "what": "Imported variation v002 from Krea (4x upscale): Owner upload 2026-12-06 (IMG_2532.png): the master painting upscaled exactly 4x to 3264 x 4096. Detail checked: clean charcoal and canvas texture, no upscaler artefacts. Not master until the owner says so"
+    },
+    {
+      "date": "2026-12-06T12:02:07.187Z",
+      "by": "owner",
+      "what": "Master m002 made from variation v002: Owner instruction 2026-12-06: the 4x upscale (v002) becomes the master; m001 archived"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -283,6 +298,5 @@
       "copy": null,
       "status": "draft"
     }
-  ],
-  "resolutionNote": "Master m001 is an 816 x 1024 WebP. v002 is the same painting upscaled 4x (3264 x 4096, clean): on your word it becomes master m002 (m001 archived), and exports stop upscaling"
+  ]
 }
