@@ -58,6 +58,7 @@ interior, New York, records, art on walls, exclusivity.
 | friends | Old friends. New friends. | 昔からの仲間も、はじめましても。 | live | Hero |
 | somewhere | Somewhere you’ve never been before. | まだ誰も知らない、どこかの夜へ。 | live | Hero |
 | room | A LITTLE MORE ROOM. | もう少し、余白を。 | owner line, **not yet published** | Study 08 editorial post (D-048). Caps, like a kicker; the full stop takes the wordmark's vermilion on the image |
+| comeAsYouAre | COME AS YOU ARE. | そのままの自分で。 | owner line, **not yet published** | Study 02 editorial post and the first-gathering invitation (D-060) |
 | table | GOOD THINGS HAPPEN AROUND A TABLE. | テーブルを囲めば、何かが始まる。 | owner line, **not yet published** | Supplementary S01 editorial post; food and hospitality content (D-056). Caps, like a kicker |
 | sameRoom | Different people. Same room. | ちがう人たち、同じ部屋。 | **draft JP** | Library |
 | sameCity | Same city. Different world. | 同じ街、ちがう世界。 | live | Hero lead. **Not in the banner** (X-001) |
@@ -95,7 +96,7 @@ in the Studies dashboard. All Japanese titles are **drafts**.
 | Study | Title | Japanese (draft) | Caption line |
 |---|---|---|---|
 | 01 | Human Connection | 人と人 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. / もう少し自由な発想を。型にはまらずに。 (owner's version, unpublished; JP differs from the About line, D-054) |
-| 02 | An Invitation to Come Together | どうぞ、ご一緒に。 | Somewhere you’ve never been before. |
+| 02 | An Invitation to Come Together | どうぞ、ご一緒に。 | COME AS YOU ARE. / そのままの自分で。 (owner's lines, unpublished; overlaps the 07 proposal, D-061) |
 | 03 | Musical Rhythm and Improvisation | リズムと即興 | Familiar faces. Unfamiliar sounds. |
 | 04 | Playfulness and Absurdity | 遊びとナンセンス | A little more imagination. A little less convention. |
 | 05 | Individuality Within a Collective | みんなの中の、ひとり | Different people. Same room. (draft JP) |

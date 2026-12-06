@@ -4,8 +4,8 @@
   "title": "Individuality Within a Collective",
   "titleJp": "みんなの中の、ひとり",
   "titleJpStatus": "draft",
-  "status": "draft",
-  "development": "In development",
+  "status": "approved",
+  "development": "",
   "concept": "A crowd where every mark is different. Together they make a room; each one still keeps its own edge.",
   "symbolism": [],
   "master": null,
@@ -55,6 +55,12 @@
       "date": "2026-12-06T09:50:00.000Z",
       "by": "Claude",
       "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T10:43:54.596Z",
+      "by": "owner",
+      "what": "Artwork status set to Approved (owner message, 2026-12-06: “Studies 01, 02, 03, 05, 07, 08 and 09 are now approved”). No master in the library yet"
     }
-  ]
+  ],
+  "awaiting": "Approved, but the master file has not been imported yet. Upload it with its prompt."
 }

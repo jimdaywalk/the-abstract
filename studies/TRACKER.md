@@ -6,10 +6,10 @@ Artwork approval and publication are separate tracks (D-041). Nothing is publish
 | # | Study | Artwork | Master | Versions | Post | Story | Reel | Planned content |
 |---|---|---|---|---|---|---|---|---|
 | 01 | Human Connection | **Approved** | ta-01-human-connection-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Brand introduction carousel (Draft)<br>Animated reel exploring collective creativity (Draft) |
-| 02 | An Invitation to Come Together | **Draft** | – | 0 | Draft | Draft | Draft | – |
+| 02 | An Invitation to Come Together | **Approved** | ta-02-invitation-to-come-together-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Invitation to the first gathering (Draft)<br>Event announcement artwork (Draft)<br>Reel: movement, entry and gathering (Draft)<br>Story background for event details (Draft) |
 | 03 | Musical Rhythm and Improvisation | **Approved** | – | 0 | Draft | Draft | Draft | – |
 | 04 | Playfulness and Absurdity | **Draft** | – | 0 | Draft | Draft | Draft | – |
-| 05 | Individuality Within a Collective | **Draft** | – | 0 | Draft | Draft | Draft | – |
+| 05 | Individuality Within a Collective | **Approved** | – | 0 | Draft | Draft | Draft | – |
 | 06 | Familiarity and Discovery | **Draft** | – | 0 | Draft | Draft | Draft | – |
 | 07 | Movement Between Spaces | **Approved** | ta-07-movement-between-spaces-master-v001.png | 1 | Draft | Draft | Draft | – |
 | 08 | Japanese Negative Space | **Approved** | ta-08-japanese-negative-space-master-v001.webp | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Animated reel exploring silence, movement and pauses (Draft)<br>Background artwork for bilingual brand statements (Draft) |
@@ -27,8 +27,10 @@ Strong unused generations kept for future campaigns (`studies/supplementary/`), 
 
 - 01: Master m001 is 928 x 1152, about half the size of the other Krea files (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution Krea file: it becomes v002, and on your word master m002 (m001 is then archived, not deleted)
 - 01: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 01 --file prompt.txt
-- 02: Four compositions are ready to generate in Krea (prompts p2 to p5, layout plans ref-002 to ref-005). Send back the ones you like: each is imported as a new version, master and approval only on your word
+- 02: Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)
+- 02: The generation prompt for v001 was not supplied (it is not one of p2 to p5). Add it with: node studio/scripts/study.mjs prompt 02 --file prompt.txt
 - 03: Approved, but the master file has not been imported yet. Upload it with its prompt.
+- 05: Approved, but the master file has not been imported yet. Upload it with its prompt.
 - 07: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 07 --file prompt.txt
 - 08: Master m001 is 816 x 1024 (a compressed WebP). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it will become v002 and, on your word, master m002
 - 09: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 09 --file prompt.txt
