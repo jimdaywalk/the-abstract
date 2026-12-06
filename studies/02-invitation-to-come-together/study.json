@@ -340,6 +340,11 @@
       "date": "2026-12-06T13:46:39.215Z",
       "by": "Claude",
       "what": "Provenance: duplicate open item removed"
+    },
+    {
+      "date": "2026-12-06T13:47:07.091Z",
+      "by": "Claude",
+      "what": "Provenance: stale symbolism flagged"
     }
   ],
   "conceptBy": "owner",
@@ -442,7 +447,8 @@
     "correction": "An earlier handoff note (THE-ABSTRACT-full-update-2026-12-06.md, outside the project) mapped the Krea chat “NYC Neo-Expressionism” to 02. That was wrong: it is the Study 05 session.",
     "discrepancies": [
       "krea-64343813 is not named in any recovered session. Its five-symbol structure resembles the 05 prompt, so it may come from the NYC Neo-Expressionism session, but nothing records that and no prompt is assigned",
-      "The same painting is also kept as ref-001 (it was first supplied as the technique reference for 02’s brief)"
+      "The same painting is also kept as ref-001 (it was first supplied as the technique reference for 02’s brief)",
+      "The symbolism notes in this record describe the earlier master (krea-c24f638f, now Study 05: hollow black silhouette at the centre, yellow arm bottom right). They need rewriting for krea-64343813 before captions or posts use them: owner to approve the new text"
     ],
     "identification": {
       "status": "provisional",

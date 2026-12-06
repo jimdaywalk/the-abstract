@@ -35,6 +35,7 @@ Strong unused generations kept for future campaigns (`studies/supplementary/`), 
 - 02: Original painted-generation prompt MISSING: no 02 painted session exists in the recovered records (2026-12-06). p1 to p5 are Claude’s proposals, not the original.
 - 02: krea-64343813 is not named in any recovered session. Its five-symbol structure resembles the 05 prompt, so it may come from the NYC Neo-Expressionism session, but nothing records that and no prompt is assigned
 - 02: The same painting is also kept as ref-001 (it was first supplied as the technique reference for 02’s brief)
+- 02: The symbolism notes in this record describe the earlier master (krea-c24f638f, now Study 05: hollow black silhouette at the centre, yellow arm bottom right). They need rewriting for krea-64343813 before captions or posts use them: owner to approve the new text
 - 03: Master assigned from recovered evidence (D-072); artwork status unchanged. Choose a caption line; upscale 4x.
 - 03: Master assigned from recovered evidence (D-072): krea-25ed09c6 is not in the 03 session file list. It appears in the 08 and 09 session lists, probably as an uploaded reference
 - 03: The session’s one named output, krea-14f9d576, is not in the library
