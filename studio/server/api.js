@@ -15,6 +15,7 @@
      POST /api/social/export    write an exported PNG -> exports/social/
    Artwork library (studies/, see server/studies.js):
      GET  /api/studies                  the nine studies + expressive palette
+     (:nn is a core study 01-09 or a supplementary artwork S01, S02…)
      POST /api/studies/:nn              edit captions, artwork status, publication status, social settings
      POST /api/studies/:nn/import       add a variation (never replaces a file)
      POST /api/studies/:nn/master       copy a variation to masters/ (status untouched)
@@ -141,7 +142,7 @@ async function runStudyRender(job, { number, mode, seconds, origin }) {
 }
 
 const ART_TYPES = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4' };
-const ART_PATH = /^\/art\/((?:studies\/\d\d-[a-z0-9-]+\/(?:variations|masters|references|social|motion))|(?:archive\/geometric\/(?:krea-set-1|krea-set-2|krea-set-2-working)))\/([\w.-]+\.(png|jpe?g|webp|svg|mp4))$/;
+const ART_PATH = /^\/art\/((?:studies\/(?:\d\d|supplementary\/S\d\d)-[a-z0-9-]+\/(?:variations|masters|references|social|motion))|(?:archive\/geometric\/(?:krea-set-1|krea-set-2|krea-set-2-working)))\/([\w.-]+\.(png|jpe?g|webp|svg|mp4))$/;
 
 export default function studioApi() {
   return {
@@ -193,9 +194,9 @@ export default function studioApi() {
           }
           /* artwork library */
           if (url.pathname === '/api/studies' && req.method === 'GET') {
-            return json(res, 200, { studies: Lib.listStudies(), palette: Lib.readPalette(), artStatus: Lib.ART_STATUS, pubStatus: Lib.PUB_STATUS, tokens: fs.readFileSync(TOKENS_FILE, 'utf8') });
+            return json(res, 200, { studies: Lib.listStudies(), collections: Lib.COLLECTIONS, palette: Lib.readPalette(), artStatus: Lib.ART_STATUS, pubStatus: Lib.PUB_STATUS, tokens: fs.readFileSync(TOKENS_FILE, 'utf8') });
           }
-          const st = url.pathname.match(/^\/api\/studies\/(\d\d)(?:\/(import|master|prompt|export|motion))?$/);
+          const st = url.pathname.match(/^\/api\/studies\/(\d\d|S\d\d)(?:\/(import|master|prompt|export|motion))?$/);
           if (st && req.method === 'POST') {
             const [, n, action] = st;
             const b = await body(req);

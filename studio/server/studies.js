@@ -17,6 +17,11 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const ROOT = path.resolve(HERE, '..', '..');
 export const STUDIES = path.join(ROOT, 'studies');
+/* supplementary artwork: strong unused generations kept for future campaigns,
+   separate from the nine core studies (studies/supplementary/S01-slug/).
+   Same record, same rules, same tools; numbers are S01, S02… */
+export const SUPPLEMENTARY = path.join(STUDIES, 'supplementary');
+export const COLLECTIONS = { core: 'Core studies', supplementary: 'Supplementary' };
 
 export const ART_STATUS = { draft: 'Draft', review: 'Under Review', approved: 'Approved' };
 export const PUB_STATUS = { draft: 'Draft', review: 'Under Review', approved: 'Approved', ready: 'Ready to Publish', published: 'Published' };
@@ -28,22 +33,31 @@ const today = () => new Date().toISOString().slice(0, 10);
 const pad = (n) => String(n).padStart(3, '0');
 export const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
 
+/* "7", "07" -> "07"; "s1", "S01" -> "S01" */
+export function normNumber(number) {
+  const m = /^(s?)(\d{1,2})$/i.exec(String(number).trim());
+  if (!m) throw new Error(`not a study number: ${number}`);
+  return (m[1] ? 'S' : '') + m[2].padStart(2, '0');
+}
+const listDir = (abs, re) => (fs.existsSync(abs) ? fs.readdirSync(abs).filter((d) => re.test(d) && fs.existsSync(path.join(abs, d, 'study.json'))).sort() : []);
+/* folder of every record, relative to studies/: "07-movement-between-spaces", "supplementary/S01-a-seat-at-the-table" */
 export function studyDirs() {
-  if (!fs.existsSync(STUDIES)) return [];
-  return fs.readdirSync(STUDIES).filter((d) => /^\d\d-[a-z0-9-]+$/.test(d) && fs.existsSync(path.join(STUDIES, d, 'study.json'))).sort();
+  return [...listDir(STUDIES, /^\d\d-[a-z0-9-]+$/), ...listDir(SUPPLEMENTARY, /^S\d\d-[a-z0-9-]+$/).map((d) => 'supplementary/' + d)];
 }
 export function dirOf(number) {
-  const n = String(number).padStart(2, '0');
-  const d = studyDirs().find((x) => x.startsWith(n + '-'));
-  if (!d) throw new Error(`no study ${n} in studies/`);
+  const n = normNumber(number);
+  const d = studyDirs().find((x) => path.basename(x).startsWith(n + '-'));
+  if (!d) throw new Error(`no ${n.startsWith('S') ? 'supplementary artwork' : 'study'} ${n} in studies/`);
   return d;
 }
 export function readStudy(number) {
   const dir = dirOf(number);
-  return { ...JSON.parse(fs.readFileSync(path.join(STUDIES, dir, 'study.json'), 'utf8')), dir };
+  const data = JSON.parse(fs.readFileSync(path.join(STUDIES, dir, 'study.json'), 'utf8'));
+  return { collection: dir.startsWith('supplementary/') ? 'supplementary' : 'core', ...data, dir };
 }
 function writeStudy(study) {
-  const { dir, ...data } = study;
+  const { dir, collection, ...data } = study;
+  if (collection === 'supplementary') data.collection = collection;
   fs.writeFileSync(path.join(STUDIES, dir, 'study.json'), JSON.stringify(data, null, 2) + '\n');
   writeTracker();
   return study;
@@ -52,8 +66,11 @@ function writeStudy(study) {
 /* studies/TRACKER.md: the production tracker, generated from every study.json (never edit by hand) */
 export function writeTracker() {
   const all = listStudies();
+  const core = all.filter((s) => s.collection === 'core'), supp = all.filter((s) => s.collection === 'supplementary');
   const pub = (s, f) => PUB_STATUS[s.publication?.[f]?.status || 'draft'];
-  const rows = all.map((s) => `| ${s.number} | ${s.title} | **${ART_STATUS[s.status]}** | ${s.master ? s.master.split('/').pop() : '–'} | ${(s.versions || []).length} | ${pub(s, 'post')} | ${pub(s, 'story')} | ${pub(s, 'reel')} | ${(s.plans || []).length ? s.plans.map((p) => `${p.title} (${PUB_STATUS[p.status]})`).join('<br>') : '–'} |`);
+  const plans = (s) => ((s.plans || []).length ? s.plans.map((p) => `${p.title} (${PUB_STATUS[p.status]})`).join('<br>') : '–');
+  const suppRows = supp.map((s) => `| ${s.number} | ${s.title} | ${s.category || '–'} | ${(s.tags || []).join(', ') || '–'} | **${ART_STATUS[s.status]}** | ${s.master ? s.master.split('/').pop() : '–'} | ${(s.versions || []).length} | ${plans(s)} |`);
+  const rows = core.map((s) => `| ${s.number} | ${s.title} | **${ART_STATUS[s.status]}** | ${s.master ? s.master.split('/').pop() : '–'} | ${(s.versions || []).length} | ${pub(s, 'post')} | ${pub(s, 'story')} | ${pub(s, 'reel')} | ${plans(s)} |`);
   const todo = all.flatMap((s) => [
     s.awaiting ? `- ${s.number}: ${s.awaiting}` : null,
     s.resolutionNote ? `- ${s.number}: ${s.resolutionNote}` : null,
@@ -61,12 +78,20 @@ export function writeTracker() {
   ].filter(Boolean));
   const md = `# Production tracker
 
-Generated from \`studies/*/study.json\` whenever a study changes. Do not edit by hand.
+Generated from every \`study.json\` in \`studies/\` whenever a record changes. Do not edit by hand.
 Artwork approval and publication are separate tracks (D-041). Nothing is published from here.
 
 | # | Study | Artwork | Master | Versions | Post | Story | Reel | Planned content |
 |---|---|---|---|---|---|---|---|---|
 ${rows.join('\n')}
+
+## Supplementary artwork
+
+Strong unused generations kept for future campaigns (\`studies/supplementary/\`), separate from the nine studies.
+
+${suppRows.length ? `| # | Artwork | Category | Tags | Artwork status | Master | Versions | Planned content |
+|---|---|---|---|---|---|---|---|
+${suppRows.join('\n')}` : 'None yet.'}
 
 ## Open items
 
@@ -74,14 +99,31 @@ ${todo.length ? todo.join('\n') : 'None.'}
 `;
   fs.writeFileSync(path.join(STUDIES, 'TRACKER.md'), md);
 }
-export const listStudies = () => studyDirs().map((d) => readStudy(d.slice(0, 2)));
+export const listStudies = () => studyDirs().map((d) => readStudy(path.basename(d).split('-')[0]));
+
+/* A new supplementary record (S01, S02…). Never touches the core studies. */
+export function createSupplementary({ title, slug, category = '', tags = [], concept = '', conceptBy = 'owner', by = 'Claude' }) {
+  if (!title) throw new Error('a title is needed');
+  const sl = (slug || title).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (studyDirs().some((d) => d.startsWith('supplementary/') && d.endsWith('-' + sl))) throw new Error(`"${sl}" is already in the supplementary collection`);
+  const nums = studyDirs().filter((d) => d.startsWith('supplementary/')).map((d) => Number(path.basename(d).slice(1, 3)));
+  const number = 'S' + String(Math.max(0, ...nums) + 1).padStart(2, '0');
+  const dir = `supplementary/${number}-${sl}`;
+  for (const f of FOLDERS) { fs.mkdirSync(path.join(STUDIES, dir, f), { recursive: true }); fs.writeFileSync(path.join(STUDIES, dir, f, '.gitkeep'), ''); }
+  const s = { collection: 'supplementary', number, slug: sl, title, titleJp: '', titleJpStatus: 'draft', category, tags, status: 'draft', concept, conceptBy, symbolism: [], related: [],
+    master: null, masters: [], versions: [], references: [], prompts: [], captions: { en: '', jp: '', jpChecked: false },
+    publication: Object.fromEntries(PUB_FORMATS.map((f) => [f, { status: 'draft' }])), social: {}, plans: [], derivatives: [], revisions: [], dir };
+  if (fs.existsSync(path.join(STUDIES, dir, 'study.json'))) throw new Error('already exists: ' + dir);
+  log(s, by, `Added to the supplementary collection as ${number}`);
+  return writeStudy(s);
+}
 export function readPalette() {
   const p = path.join(STUDIES, 'palette.json');
   return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : null;
 }
 
 /* file base name: ta-07-movement-between-spaces */
-const base = (s) => `ta-${s.number}-${s.slug}`;
+const base = (s) => `ta-${String(s.number).toLowerCase()}-${s.slug}`; /* ta-s01-a-seat-at-the-table */
 function nextFree(dirAbs, re) {
   let max = 0;
   if (fs.existsSync(dirAbs)) for (const f of fs.readdirSync(dirAbs)) { const m = f.match(re); if (m) max = Math.max(max, Number(m[1])); }
@@ -219,6 +261,7 @@ export function patchStudy(number, patch, by = 'dashboard') {
     const c = { ...(s.captions || {}), ...patch.captions };
     if (JSON.stringify(c) !== JSON.stringify(s.captions)) { s.captions = c; log(s, by, 'Captions edited'); }
   }
+  if (patch.tags) { const t = [...new Set(patch.tags.map((x) => String(x).trim().toLowerCase()).filter(Boolean))]; if (JSON.stringify(t) !== JSON.stringify(s.tags || [])) { s.tags = t; log(s, by, 'Tags: ' + t.join(', ')); } }
   if (patch.social) s.social = { ...(s.social || {}), ...patch.social };
   return writeStudy(s);
 }

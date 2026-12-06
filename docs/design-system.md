@@ -284,6 +284,11 @@ copy (brief §05, X-010). In prompts and selection, avoid:
 Prefer what is ours: staircases, open doors, rooms, full stops, rhythm
 marks, arrows, pairs, gatherings of different marks, and space.
 
+**The stair is our recurring symbol.** It runs through the paintings at
+different scales: the staircase of 07, the staircase the figures paint in
+01, the small ladder under the table in supplementary S01. Keep it as a
+quiet thread (a way up, a way in), never a logo stamped on every piece.
+
 ### Type on paintings
 
 - Use the structured type and token colours. Put type where the paint is

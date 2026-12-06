@@ -2,6 +2,8 @@
    Artwork library from the command line (same code as the dashboard).
 
      node scripts/study.mjs list
+     node scripts/study.mjs add "<Title>" [--category "FOOD / Community"] [--tags food,community] [--concept-file c.txt]
+                                                          # new supplementary artwork (S01, S02…), separate from the nine studies
      node scripts/study.mjs import <NN> <file> [--source Krea] [--note "…"] [--prompt-file p.txt] [--negative-file n.txt]
      node scripts/study.mjs master <NN> <version>          # copy a variation to masters/
      node scripts/study.mjs reference <NN> <file> [--note "…"]
@@ -10,6 +12,7 @@
      node scripts/study.mjs verify                        # originals and masters unchanged
      node scripts/study.mjs tracker                       # rewrite studies/TRACKER.md (also automatic)
 
+   <NN> is a core study (07) or a supplementary artwork (S01).
    Import never sets a master or a status: those are separate, explicit steps.
    ================================================================== */
 import fs from 'node:fs';
@@ -23,10 +26,15 @@ const by = flags.by || 'Claude';
 
 try {
   if (cmd === 'list') {
+    const list = {};
     for (const s of L.listStudies()) {
       const pub = L.PUB_FORMATS.map((f) => `${f} ${L.PUB_STATUS[(s.publication?.[f]?.status) || 'draft']}`).join(', ');
-      console.log(`${s.number} ${s.title.padEnd(44)} ${L.ART_STATUS[s.status].padEnd(13)} v${(s.versions || []).length} ${s.master ? 'master ' + s.master.split('/').pop() : 'no master'} | ${pub}`);
+      if (s.collection === 'supplementary' && !list.supp) { list.supp = true; console.log('\nSupplementary'); }
+      console.log(`${s.number.padEnd(3)} ${s.title.padEnd(44)} ${L.ART_STATUS[s.status].padEnd(13)} v${(s.versions || []).length} ${s.master ? 'master ' + s.master.split('/').pop() : 'no master'} | ${pub}`);
     }
+  } else if (cmd === 'add') {
+    const s = L.createSupplementary({ title: args[0], category: flags.category || '', tags: (flags.tags || '').split(',').map((t) => t.trim()).filter(Boolean), concept: read(flags['concept-file']), by });
+    console.log(`added ${s.number} ${s.title} -> studies/${s.dir}`);
   } else if (cmd === 'import') {
     const [n, file] = args;
     let prompt = null;
@@ -50,6 +58,6 @@ try {
     console.log(p.length ? p.join('\n') : 'all originals and masters intact');
     process.exit(p.length ? 1 : 0);
   } else {
-    console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 15).join('\n'));
+    console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 18).join('\n'));
   }
 } catch (e) { console.error('error:', e.message); process.exit(1); }

@@ -58,6 +58,7 @@ interior, New York, records, art on walls, exclusivity.
 | friends | Old friends. New friends. | 昔からの仲間も、はじめましても。 | live | Hero |
 | somewhere | Somewhere you’ve never been before. | まだ誰も知らない、どこかの夜へ。 | live | Hero |
 | room | A LITTLE MORE ROOM. | もう少し、余白を。 | owner line, **not yet published** | Study 08 editorial post (D-048). Caps, like a kicker; the full stop takes the wordmark's vermilion on the image |
+| table | GOOD THINGS HAPPEN AROUND A TABLE. | テーブルを囲めば、何かが始まる。 | owner line, **not yet published** | Supplementary S01 editorial post; food and hospitality content (D-056). Caps, like a kicker |
 | sameRoom | Different people. Same room. | ちがう人たち、同じ部屋。 | **draft JP** | Library |
 | sameCity | Same city. Different world. | 同じ街、ちがう世界。 | live | Hero lead. **Not in the banner** (X-001) |
 | taste | Good taste. No taste tests. | センスはある。でも、試される場所じゃない。 | live | About. **Not in the banner** (X-002) |
@@ -102,6 +103,8 @@ in the Studies dashboard. All Japanese titles are **drafts**.
 | 07 | Movement Between Spaces | 空間から空間へ | Come as you are. Leave as someone else. (**proposed line**, below) |
 | 08 | Japanese Negative Space | 間 | A LITTLE MORE ROOM. / もう少し、余白を。 (owner's lines, unpublished) |
 | 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 (owner's version, unpublished; JP differs from the banner, D-051) |
+
+| S01 | A Seat at the Table (supplementary) | テーブルを囲んで | GOOD THINGS HAPPEN AROUND A TABLE. / テーブルを囲めば、何かが始まる。 (owner's lines, unpublished) |
 
 "Everybody is somebody. Nobody has to be anybody." stays banner only.
 

@@ -1,6 +1,7 @@
 /* ==================================================================
    STUDIES 習作: the artwork library dashboard (studies/).
-   Nine studies, their versions and masters, prompts, captions, two
+   Nine studies (and the supplementary collection: strong unused
+   generations kept for future campaigns), their versions and masters, prompts, captions, two
    separate approval tracks (artwork / publication), Instagram previews
    and exports. Files are only ever added; see server/studies.js.
    ================================================================== */
@@ -29,6 +30,10 @@ function studyDesign(s) {
   const band = so.fit === 'band';
   let en = band ? (st.en || '').replace(/([.!?]) +(?=\S)/g, '$1\n') : (st.en || '');
   if (band && !en.includes('\n') && en.length > 22) en = en.replace(/, +/, ',\n'); /* one long sentence: break at its comma */
+  if (band && !en.includes('\n') && en.length > 22) { /* no comma either: break at the space nearest the middle */
+    const mid = en.length / 2, at = [...en.matchAll(/ /g)].map((m) => m.index).sort((x, y) => Math.abs(x - mid) - Math.abs(y - mid))[0];
+    if (at) en = en.slice(0, at) + '\n' + en.slice(at + 1);
+  }
   const longest = Math.max(1, ...en.split('\n').map((l) => l.length));
   const size = st.size || (band ? Math.min(76, Math.floor(940 / (0.6 * longest))) : 76);
   const statement = st.on && (st.en || st.jp) ? [{ id: 'stmt', type: 'text', style: 'display', en, jp: st.jp || '', size, align: stLeft ? 'left' : 'right',
@@ -82,9 +87,14 @@ export function StudiesView({ palette: tokens, fontsVersion }) {
   return (
     <main className="studies">
       <aside className="st-gallery">
-        <header className="st-gh"><b>Studies</b><span lang="ja">習作</span><em>{data.studies.filter((s) => s.status === 'approved').length} of 9 approved</em></header>
+        {[['core', <><b>Studies</b><span lang="ja">習作</span></>], ['supplementary', <><b>Supplementary</b><span>for future campaigns</span></>]].map(([col, head]) => {
+          const list = data.studies.filter((s) => (s.collection || 'core') === col);
+          if (col === 'supplementary' && !list.length) return null;
+          return (
+        <React.Fragment key={col}>
+        <header className={'st-gh' + (col === 'supplementary' ? ' st-gh2' : '')}>{head}<em>{col === 'core' ? `${list.filter((s) => s.status === 'approved').length} of 9 approved` : `${list.length} kept`}</em></header>
         <div className="st-cards">
-          {data.studies.map((s) => {
+          {list.map((s) => {
             const f = shown(s);
             return (
               <button key={s.number} type="button" className={'st-card' + (s.number === cur ? ' on' : '')} onClick={() => setCur(s.number)}>
@@ -95,6 +105,9 @@ export function StudiesView({ palette: tokens, fontsVersion }) {
             );
           })}
         </div>
+        </React.Fragment>
+          );
+        })}
         <p className="hint pad">Artwork approval and publication are separate. A study can be an approved artwork with every post still in draft.</p>
       </aside>
       {study && <Detail key={study.number} s={study} data={data} palette={palette} colorNames={colorNames} image={images.current[study.number]} tick={imgTick + fontsVersion} act={act} say={say} />}
@@ -151,7 +164,7 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
   return (
     <section className="st-detail">
       <header className="st-head">
-        <span className="kicker">Study {s.number}</span>
+        <span className="kicker">{s.collection === 'supplementary' ? `Supplementary ${s.number}${s.category ? ' · ' + s.category : ''}` : `Study ${s.number}`}</span>
         <h1>{s.title}<i>.</i> <small lang="ja">{s.titleJp}{s.titleJpStatus === 'draft' && <em> draft</em>}</small></h1>
       </header>
 
@@ -165,6 +178,8 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
           {s.promptMissing && <p className="st-note">{s.promptMissing}</p>}
           {s.resolutionNote && <p className="st-note">{s.resolutionNote}</p>}
           <Section title="Creative concept"><p className="st-p">{s.concept}</p>
+            {s.tags?.length > 0 && <p className="st-tags">{s.tags.map((t) => <span key={t}>{t}</span>)}</p>}
+            {s.related?.length > 0 && <p className="hint">Related: {s.related.map((x) => `${/^S/.test(x.study) ? '' : 'study '}${x.study} (${x.via})`).join('; ')}</p>}
             {s.symbolism?.length > 0 && <dl className="st-sym">{s.symbolism.map((x) => <React.Fragment key={x.mark}><dt>{x.mark}</dt><dd>{x.meaning}</dd></React.Fragment>)}</dl>}
           </Section>
           <Section title="Artwork approval">

@@ -1,0 +1,157 @@
+{
+  "number": "S01",
+  "slug": "a-seat-at-the-table",
+  "title": "A Seat at the Table",
+  "titleJp": "テーブルを囲んで",
+  "titleJpStatus": "draft",
+  "category": "FOOD / Community / Hospitality",
+  "tags": [
+    "food",
+    "community",
+    "hospitality",
+    "human connection"
+  ],
+  "status": "draft",
+  "concept": "Three expressive figures share food, drinks and conversation around a table. The overlapping gestures, spontaneous brushwork and intimate composition represent the warmth of bringing people together. The small ladder motif connects the artwork to our recurring visual symbolism. This piece reinforces that THE ABSTRACT is more than a music event. Food, conversation, creativity and human connection are equally important.",
+  "conceptBy": "owner",
+  "symbolism": [
+    {
+      "mark": "Three figures around one table, each in a palette colour (taxi yellow, cobalt and yellow, cadmium red)",
+      "meaning": "Different people, one table: nobody sits at the head"
+    },
+    {
+      "mark": "Hands crossing in the middle: a red bowl offered, a cup reaching, a charcoal hand open on the table",
+      "meaning": "Sharing as a gesture: the food is passed, not served"
+    },
+    {
+      "mark": "Faces turned to each other, mid-conversation",
+      "meaning": "Conversation is the main course"
+    },
+    {
+      "mark": "Small charcoal ladder rising from a black pool (bottom centre)",
+      "meaning": "The recurring way up of studies 07 and 01, here tiny and low: a table is where something starts"
+    },
+    {
+      "mark": "Loose plates of red and yellow, exposed linen at the edges",
+      "meaning": "Food as colour and warmth, never styled or plated"
+    }
+  ],
+  "related": [
+    {
+      "study": "01",
+      "via": "Three figures sharing one activity; the recurring stair or ladder motif"
+    },
+    {
+      "study": "07",
+      "via": "The ladder echoes the staircase"
+    }
+  ],
+  "master": null,
+  "masters": [],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-s01-a-seat-at-the-table-v001.png",
+      "date": "2026-12-06",
+      "source": "Krea",
+      "sourceName": "krea-7cee9b49-53bb-4cd3-89eb-15aa74701396.png",
+      "sha256": "2b6a33f8c3d93d6645fad3242a3208b09468d6a188b4c125b9a321dde0f5c886",
+      "prompt": null,
+      "note": "Uploaded by the owner 2026-12-06 for the supplementary collection. Original kept as supplied: 928 x 1152 PNG, about half the size of a full Krea download"
+    }
+  ],
+  "references": [],
+  "prompts": [],
+  "captions": {
+    "en": "A seat at the table.\nGOOD THINGS HAPPEN AROUND A TABLE.",
+    "jp": "「テーブルを囲んで」\nテーブルを囲めば、何かが始まる。",
+    "jpChecked": false,
+    "note": "The line and its Japanese are the owner’s. The Japanese title on the first line is a Claude draft"
+  },
+  "publication": {
+    "post": {
+      "status": "draft"
+    },
+    "story": {
+      "status": "draft"
+    },
+    "reel": {
+      "status": "draft"
+    }
+  },
+  "social": {
+    "fit": "cover",
+    "bg": "paper",
+    "branding": false,
+    "wordmark": "bl",
+    "wordmarkColor": "charcoal"
+  },
+  "plans": [
+    {
+      "id": "food-announce",
+      "format": "post",
+      "title": "Food collaborator announcement",
+      "copy": null,
+      "status": "draft",
+      "note": "Uses “FOOD”, never “FOOD BY” (X-006). Name only once confirmed; until then TBD / TO BE ANNOUNCED / 近日発表"
+    },
+    {
+      "id": "food-slot",
+      "format": "site",
+      "title": "Artwork for FOOD (SOUND & SELECTORS)",
+      "copy": null,
+      "status": "draft",
+      "note": "FOOD is not a section or nav item (D-010, X-006): this would sit with the FOOD entry under DJ and VJ. Website change only with the owner’s approval (D-057)"
+    },
+    {
+      "id": "editorial",
+      "format": "post",
+      "title": "Editorial post",
+      "copy": {
+        "en": "GOOD THINGS HAPPEN AROUND A TABLE.",
+        "jp": "テーブルを囲めば、何かが始まる。",
+        "by": "owner"
+      },
+      "status": "draft",
+      "note": "Busy painting: use the Band layout (D-052)"
+    },
+    {
+      "id": "carousel",
+      "format": "carousel",
+      "title": "Hospitality carousel",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "reel",
+      "format": "reel",
+      "title": "Animated artwork: shared food and conversation",
+      "copy": null,
+      "status": "draft",
+      "note": "Reels render from a master: needs one first"
+    }
+  ],
+  "derivatives": [],
+  "revisions": [
+    {
+      "date": "2026-12-06T10:19:05.626Z",
+      "by": "owner",
+      "what": "Added to the supplementary collection as S01"
+    },
+    {
+      "date": "2026-12-06T10:19:05.660Z",
+      "by": "Claude",
+      "what": "Imported variation v001 from Krea: Uploaded by the owner 2026-12-06 for the supplementary collection. Original kept as supplied: 928 x 1152 PNG, about half the size of a full Krea download"
+    },
+    {
+      "date": "2026-12-06T10:19:31.898Z",
+      "by": "Claude",
+      "what": "Concept and tags from the owner; symbolism, links to 01 and 07, captions and five planned pieces (all Draft) recorded"
+    }
+  ],
+  "collection": "supplementary",
+  "purpose": "Strong unused Krea generation kept for future campaigns: food collaborator announcements, the FOOD slot and hospitality content",
+  "awaiting": "No master chosen and artwork status left at Draft (no instruction given). Say the word and v001 becomes master m001 and/or Approved",
+  "resolutionNote": "v001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Send the full-resolution file: it becomes v002",
+  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt S01 --file prompt.txt"
+}

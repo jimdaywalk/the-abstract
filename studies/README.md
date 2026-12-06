@@ -74,3 +74,28 @@ npm run study -- status 05 approved # only on the owner's instruction
 Or in the dashboard: open the study, **Import version**, then
 **Make master** and the status controls as instructed. Then check the
 concept and symbolism in `study.json` against the new image.
+
+## Supplementary artwork
+
+`studies/supplementary/` keeps strong Krea generations that are not one of
+the nine studies but could serve a future campaign (D-056). Same record,
+same rules and the same dashboard (its own group under the studies), with
+three differences:
+
+- Numbers are **S01, S02…**; files are `ta-s01-a-seat-at-the-table-v001.png`.
+- Each record has a `category` and `tags` (e.g. food, community,
+  hospitality, human connection) to find it when a campaign needs it.
+- It never replaces, renumbers or feeds a core study. A supplementary
+  piece becomes a study only on the owner's word, by importing its file
+  into that study as a new version.
+
+| # | Artwork | Category | Artwork |
+|---|---|---|---|
+| S01 | A Seat at the Table | FOOD / Community / Hospitality | Draft, no master yet (D-058) |
+
+```sh
+cd studio
+npm run study -- add "A Seat at the Table" --category "FOOD / Community / Hospitality" --tags food,community,hospitality,"human connection"
+npm run study -- import S01 ~/Downloads/krea-xxxx.png --source Krea --note "…"
+npm run study -- master S01 1        # only on the owner's word
+```

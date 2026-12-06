@@ -72,6 +72,9 @@
 .st-gh b { font: 700 18px var(--disp); letter-spacing: -.03em; }
 .st-gh span { color: var(--dim); }
 .st-gh em { margin-left: auto; font: 500 10px var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-style: normal; }
+.st-gh2 { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 20px; }
+.st-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.st-tags span { font: 500 10px var(--ui); letter-spacing: .12em; text-transform: uppercase; padding: 3px 8px; border: 1px solid currentColor; border-radius: 999px; opacity: .7; }
 .st-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 8px 16px; }
 .st-card { all: unset; cursor: pointer; display: flex; flex-direction: column; gap: 4px; outline: 1px solid transparent; outline-offset: 3px; }
 .st-card.on { outline-color: var(--ivory); }

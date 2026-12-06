@@ -114,6 +114,7 @@ studio/                 private creative studio (React + SVG + Remotion), local 
   library/              approved compositions saved as JSON templates
 studies/                artwork library: nine expressive studies, one folder each
   NN-slug/              study.json, references/, variations/, masters/, social/, motion/
+  supplementary/        strong unused generations for future campaigns (S01-slug/, same layout)
   palette.json          the expressive palette
   TRACKER.md            production tracker (generated)
 archive/geometric/      geometric social collections (Krea sets 1-2, kit), NEVER modified
@@ -138,6 +139,7 @@ node tools/render.js loop --format story --line event
 cd studio && npm install && npm run studio       # the creative studio, 127.0.0.1:5173
 cd studio && npm run studies                     # artwork library dashboard (studies, previews, exports)
 cd studio && npm run study -- import 07 file.png # add a new version to a study (see studies/README.md)
+cd studio && npm run study -- add "Title" --tags food,community  # new supplementary artwork (S01…)
 cd studio && npm run plates                      # geometric plates editor (Instagram grid, PNG export)
 ```
 See `docs/workflows.md` for everything else.

@@ -144,6 +144,11 @@ When the owner uploads an artwork and names its study:
 Publishing: a post moves Draft → Under Review → Approved → Ready to
 Publish → Published, separately from the artwork's approval. Run §8 first.
 
+**Supplementary artwork** (strong unused generations, not one of the nine):
+`npm run study -- add "<Title>" --category "…" --tags a,b`, then import
+it as `S01`, `S02`… exactly as above. It lives in `studies/supplementary/`
+and never replaces a core study (D-056).
+
 ## 7d. Geometric plates (PLATES, archive)
 
 `cd studio && npm run plates`. The geometric Krea artworks as Instagram
