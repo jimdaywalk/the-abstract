@@ -46,6 +46,16 @@
       "sha256": "6bec224859a9540f7b7186ffc3759173b32b16fcf785d847c112aa84c367d07b",
       "prompt": null,
       "note": "Uploaded by the owner 2026-12-06 as the approved master. 816 x 1024 WebP: below export size; replace with the full-resolution Krea download when available. Composition follows proposed prompt p2 (Across the room); prompt used to be confirmed"
+    },
+    {
+      "v": 2,
+      "file": "variations/ta-08-japanese-negative-space-v002.png",
+      "date": "2026-12-06",
+      "source": "Krea (4x upscale)",
+      "sourceName": "IMG_2532.png",
+      "sha256": "3e8b50f99a1f68898ec07270d13f278d116cfd451098b76f528e65780c7e48e3",
+      "prompt": null,
+      "note": "Owner upload 2026-12-06 (IMG_2532.png): the master painting upscaled exactly 4x to 3264 x 4096. Detail checked: clean charcoal and canvas texture, no upscaler artefacts. Not master until the owner says so"
     }
   ],
   "references": [
@@ -232,6 +242,11 @@
       "date": "2026-12-06T10:06:00.000Z",
       "by": "Claude",
       "what": "Concept from the owner; symbolism, captions and four planned social pieces (all Draft) recorded"
+    },
+    {
+      "date": "2026-12-06T12:01:43.246Z",
+      "by": "owner",
+      "what": "Imported variation v002 from Krea (4x upscale): Owner upload 2026-12-06 (IMG_2532.png): the master painting upscaled exactly 4x to 3264 x 4096. Detail checked: clean charcoal and canvas texture, no upscaler artefacts. Not master until the owner says so"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -269,5 +284,5 @@
       "status": "draft"
     }
   ],
-  "resolutionNote": "Master m001 is 816 x 1024 (a compressed WebP). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it will become v002 and, on your word, master m002"
+  "resolutionNote": "Master m001 is an 816 x 1024 WebP. v002 is the same painting upscaled 4x (3264 x 4096, clean): on your word it becomes master m002 (m001 archived), and exports stop upscaling"
 }

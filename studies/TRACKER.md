@@ -12,7 +12,7 @@ Artwork approval and publication are separate tracks (D-041). Nothing is publish
 | 05 | Individuality Within a Collective | **Approved** | – | 0 | Draft | Draft | Draft | – |
 | 06 | Familiarity and Discovery | **Approved** | ta-06-familiarity-and-discovery-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Music discovery carousel (Draft)<br>Guest DJ announcements (Draft)<br>Reel: repetition, fragmentation and reconstruction (Draft) |
 | 07 | Movement Between Spaces | **Approved** | ta-07-movement-between-spaces-master-v001.png | 1 | Draft | Draft | Draft | – |
-| 08 | Japanese Negative Space | **Approved** | ta-08-japanese-negative-space-master-v001.webp | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Animated reel exploring silence, movement and pauses (Draft)<br>Background artwork for bilingual brand statements (Draft) |
+| 08 | Japanese Negative Space | **Approved** | ta-08-japanese-negative-space-master-v001.webp | 2 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Animated reel exploring silence, movement and pauses (Draft)<br>Background artwork for bilingual brand statements (Draft) |
 | 09 | The Joy of Not Taking Everything Seriously | **Approved** | ta-09-the-joy-of-not-taking-everything-seriously-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial typography post (Draft)<br>Animated reel: contradictory instructions appearing and disappearing (Draft)<br>Carousel about play, absurdity and not overthinking everything (Draft) |
 
 ## Supplementary artwork
@@ -36,7 +36,7 @@ Strong unused generations kept for future campaigns (`studies/supplementary/`), 
 - 06: Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)
 - 06: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 06 --file prompt.txt
 - 07: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 07 --file prompt.txt
-- 08: Master m001 is 816 x 1024 (a compressed WebP). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it will become v002 and, on your word, master m002
+- 08: Master m001 is an 816 x 1024 WebP. v002 is the same painting upscaled 4x (3264 x 4096, clean): on your word it becomes master m002 (m001 archived), and exports stop upscaling
 - 09: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 09 --file prompt.txt
 - S01: No master chosen and artwork status left at Draft (no instruction given). Say the word and v001 becomes master m001 and/or Approved
 - S01: v001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Send the full-resolution file: it becomes v002
