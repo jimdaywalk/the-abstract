@@ -54,6 +54,16 @@
       "sha256": "0d0eb4efedee9f2b9ed839c9ba2d4d906545445dcf2e35a0ece45e1c08814135",
       "prompt": null,
       "note": "Uploaded by the owner 2026-12-06 as the final approved master (IMG_2527.webp). A compressed WebP, not the full-resolution file"
+    },
+    {
+      "v": 2,
+      "file": "variations/ta-04-playfulness-and-absurdity-v002.png",
+      "date": "2026-12-06",
+      "source": "Krea",
+      "sourceName": "krea-51da0715-3aec-476f-bca4-23f4df78f289.png",
+      "sha256": "6b9429d50a5ef1a3695fb0da431c23bdf1b3a93896c2b8b2649c6c76c7f8bbea",
+      "prompt": null,
+      "note": "Owner upload 2026-12-06: the same painting as v001 as a 1024 x 1280 PNG (lossless, 1.25x larger than the WebP master). Not master until the owner says so"
     }
   ],
   "references": [],
@@ -120,6 +130,11 @@
       "date": "2026-12-06T11:37:46.936Z",
       "by": "Claude",
       "what": "Concept from the owner (previous concept: “Something enormous balanced on something tiny, and nobody minds. Absurd enough to make you smile, never a joke at anyone’s expense.”); symbolism, captions and four planned pieces (all Draft) recorded"
+    },
+    {
+      "date": "2026-12-06T11:46:29.741Z",
+      "by": "owner",
+      "what": "Imported variation v002 from Krea: Owner upload 2026-12-06: the same painting as v001 as a 1024 x 1280 PNG (lossless, 1.25x larger than the WebP master). Not master until the owner says so"
     }
   ],
   "conceptBy": "owner",
@@ -168,6 +183,6 @@
       "note": "e.g. one painted instruction per frame; polls and stickers in Instagram"
     }
   ],
-  "resolutionNote": "Master m001 is 819 x 1024, a compressed WebP (like 08). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it becomes v002, and on your word master m002 (m001 archived)",
+  "resolutionNote": "Master m001 is an 819 x 1024 WebP. v002 is the same painting as a 1024 x 1280 PNG (lossless, still short of a full 1824 x 2288 Krea file): on your word it becomes master m002 (m001 archived)",
   "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 04 --file prompt.txt"
 }
