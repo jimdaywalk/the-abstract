@@ -66,20 +66,39 @@ Cloudflare Pages from GitHub.
 ## Layout
 
 - `public/` — the deployed site (Cloudflare Pages output directory, no build
-  command). `public/index.html` is the whole site.
-- `public/assets/flyers/` — event flyers.
+  command).
+  - `index.html` — markup, CSS and behaviour.
+  - `event.js` — **all per-event content**: date, time, location, Google Maps
+    query, flyer, DJ lineup, VJ, food, banner phrases.
+  - `assets/flyers/` — event flyers.
+  - `_headers` — Cloudflare caching/security headers.
 - `reference/juice-original.html` — untouched download of the Juice version,
   kept for comparison. Not deployed.
 
+Domain: https://theabstract.jp (canonical link in `index.html`).
+Instagram: https://www.instagram.com/theabstract.jp/
+
 ## Updating the next event
 
-Currently in `public/index.html`:
-- Date / time / location / map link: `NEXT_EVENT_CONFIG` in the inline script
-  (also mirrored in the HTML for no-JS fallback — keep both in sync).
-- DJ lineup: `<ul id="lineupList">` items. VJ and food: `.vj-block` and
-  `.food-block`.
-- Flyer: replace `public/assets/flyers/next-gathering.jpg` (or change the
-  `#eventPosterImg` `src` and `alt`).
+Edit only `public/event.js` (instructions are inside it). Content is rendered
+into the page from there — do not hard-code event details, lineup, VJ, food or
+flyer in `index.html`.
+- Japanese line breaks in `event.js`: separate phrases with ` / `; they become
+  `.jp-chunk` spans.
+- Artist names: `jp: ''`.
+- `mapsQuery: ''` hides the FIND US button (used while the venue is TBD).
+- Flyers: new file name per event, 3:4, ~900×1200, JPEG ~72%, < 250 KB.
+
+## Performance notes (mobile Safari)
+
+- No `will-change` on SVG artwork pieces; only the banner track has it.
+- Scroll work: one passive listener → `requestAnimationFrame`; data attributes
+  parsed once; only on-screen artwork (IntersectionObserver) is updated;
+  layout reads happen before style writes.
+- Hero pieces get `.is-settled` after their entrance so parallax isn't slowed
+  by the entrance transition.
+- The banner marquee pauses only while off-screen.
+- Fonts: only weights in use are requested from Google Fonts.
 
 ## Preview
 

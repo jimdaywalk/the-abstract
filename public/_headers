@@ -1,0 +1,14 @@
+# Cloudflare Pages headers — https://developers.cloudflare.com/pages/configuration/headers/
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Flyers & images: cached on phones for a day, refreshed in the background.
+# (Use a new file name per event so a new flyer always shows immediately.)
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# Event details must always be fresh after you push an update.
+/event.js
+  Cache-Control: public, max-age=0, must-revalidate

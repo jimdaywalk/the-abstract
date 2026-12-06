@@ -1,8 +1,25 @@
 # THE ABSTRACT.
 
 Website for THE ABSTRACT. — a quarterly music and creative gathering in Tokyo.
+https://theabstract.jp · https://www.instagram.com/theabstract.jp/
 
-- Static site in `public/` (no build step).
-- Local preview: `cd public && python3 -m http.server 8080` → http://localhost:8080
-- Hosting: Cloudflare Pages — framework preset **None**, build command empty, output directory `public`.
-- Project rules and how to update event details: see `CLAUDE.md`.
+## Update the next event
+
+Edit **`public/event.js`** — date, time, location, map, flyer, DJs, VJ, food and
+banner phrases all live there, with instructions. Put new flyers in
+`public/assets/flyers/`. Commit and push; Cloudflare Pages publishes automatically.
+
+## Preview locally
+
+```sh
+cd public && python3 -m http.server 8080
+```
+Open http://localhost:8080.
+
+## Hosting (Cloudflare Pages)
+
+1. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick this repository.
+2. Framework preset **None**, build command **empty**, build output directory **`public`**.
+3. Custom domains → add `theabstract.jp` (and `www.theabstract.jp`, redirected to the apex).
+
+See `CLAUDE.md` for the design rules.

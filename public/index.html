@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>THE ABSTRACT. — Tokyo After Dark</title>
   <meta name="description" content="THE ABSTRACT. Same city. Different world. An experiment in getting people together in Tokyo.">
+  <link rel="canonical" href="https://theabstract.jp/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --charcoal: #151515;
@@ -58,6 +59,10 @@
     img {
       display: block;
       max-width: 100%;
+    }
+
+    [hidden] {
+      display: none !important;
     }
 
     /* ================= BILINGUAL TYPOGRAPHY ================= */
@@ -433,7 +438,6 @@
     .art-piece {
       transform-box: fill-box;
       transform-origin: center;
-      will-change: transform, opacity;
     }
 
     .hero-copy {
@@ -611,6 +615,11 @@
       border-radius: 50%;
       flex-shrink: 0;
       display: inline-block;
+    }
+
+    /* Pause only while the banner is off-screen (saves battery; invisible to visitors) */
+    .scrolling-banner.is-offscreen .scrolling-banner-track {
+      animation-play-state: paused;
     }
 
     @keyframes bannerMarquee {
@@ -1134,6 +1143,11 @@
       transition: opacity 720ms var(--ease-out), transform 720ms var(--ease-out);
     }
 
+    /* After the entrance finishes, parallax tracks scroll directly (no 720ms lag) */
+    .anim-ready .art-piece.is-in.is-settled {
+      transition: none;
+    }
+
     .anim-ready .wordmark-line {
       transform: translateY(108%);
     }
@@ -1158,7 +1172,6 @@
     .kinetic-piece {
       transform-box: fill-box;
       transform-origin: center;
-      will-change: transform;
     }
 
     /* ================= RESPONSIVE ================= */
@@ -1421,7 +1434,7 @@
     </section>
 
     <!-- SCROLLING TEXT BANNER -->
-    <div class="scrolling-banner" aria-hidden="true">
+    <div class="scrolling-banner" id="scrollingBanner" aria-hidden="true">
       <div class="scrolling-banner-track" id="scrollingBannerTrack"></div>
     </div>
 
@@ -1440,11 +1453,11 @@
               <img
                 id="eventPosterImg"
                 class="poster-img"
-                src="/assets/flyers/next-gathering.jpg"
-                alt="Contemporary neo-expressionist Tokyo art poster in flat bold vermilion red, deep indigo, golden ochre, and warm ivory on charcoal black, expressive abstract geometric forms and gestural marks, no text"
+                alt=""
                 width="720"
                 height="960"
                 loading="lazy"
+                decoding="async"
               >
             </div>
           </div>
@@ -1468,8 +1481,8 @@
                   <span class="jp" lang="ja">日程</span>
                 </span>
                 <span class="event-value">
-                  <span id="eventDate">TBA</span>
-                  <span class="jp" id="eventDateJp" lang="ja">近日公開</span>
+                  <span id="eventDate"></span>
+                  <span class="jp" id="eventDateJp" lang="ja"></span>
                 </span>
               </div>
               <div class="event-detail-row">
@@ -1478,8 +1491,8 @@
                   <span class="jp" lang="ja">時間</span>
                 </span>
                 <span class="event-value">
-                  <span id="eventTime">TBA</span>
-                  <span class="jp" id="eventTimeJp" lang="ja">近日公開</span>
+                  <span id="eventTime"></span>
+                  <span class="jp" id="eventTimeJp" lang="ja"></span>
                 </span>
               </div>
               <div class="event-detail-row">
@@ -1488,8 +1501,8 @@
                   <span class="jp" lang="ja">場所</span>
                 </span>
                 <span class="event-value">
-                  <span id="eventLocation">TBD</span>
-                  <span class="jp" id="eventLocationJp" lang="ja">調整中</span>
+                  <span id="eventLocation"></span>
+                  <span class="jp" id="eventLocationJp" lang="ja"></span>
                 </span>
               </div>
             </div>
@@ -1497,7 +1510,8 @@
             <div class="event-actions fade-up">
               <a
                 id="eventMapsLink"
-                href="https://www.google.com/maps/search/?api=1&query=Soho+House+Tokyo"
+                href="#next-gathering"
+                hidden
                 target="_blank"
                 rel="noopener noreferrer"
                 class="cta-primary"
@@ -1529,39 +1543,7 @@
               <span class="jp" lang="ja">音楽とセレクター</span>
             </h2>
 
-            <ul class="lineup-list" id="lineupList">
-              <li class="lineup-item fade-up" data-shift="0">
-                <span class="lineup-mark" aria-hidden="true"></span>
-                <span class="lineup-name-wrap">
-                  <span class="lineup-name">Special Guest</span>
-                  <span class="jp" lang="ja">特別ゲスト</span>
-                </span>
-              </li>
-              <li class="lineup-item fade-up" data-shift="1">
-                <span class="lineup-mark" aria-hidden="true"></span>
-                <span class="lineup-name-wrap">
-                  <span class="lineup-name">DayWalk</span>
-                </span>
-              </li>
-              <li class="lineup-item fade-up" data-shift="2">
-                <span class="lineup-mark" aria-hidden="true"></span>
-                <span class="lineup-name-wrap">
-                  <span class="lineup-name">Redog</span>
-                </span>
-              </li>
-              <li class="lineup-item fade-up" data-shift="3">
-                <span class="lineup-mark" aria-hidden="true"></span>
-                <span class="lineup-name-wrap">
-                  <span class="lineup-name">Yutaka Ushiro</span>
-                </span>
-              </li>
-              <li class="lineup-item fade-up" data-shift="4">
-                <span class="lineup-mark" aria-hidden="true"></span>
-                <span class="lineup-name-wrap">
-                  <span class="lineup-name">Takumi Watanabe</span>
-                </span>
-              </li>
-            </ul>
+            <ul class="lineup-list" id="lineupList"></ul>
 
             <!-- Dedicated VJ Entry beneath DJ Lineup -->
             <div class="vj-block fade-up" aria-label="VJ">
@@ -1570,8 +1552,8 @@
                 <span class="jp" lang="ja">映像</span>
               </div>
               <div class="vj-value">
-                <span class="vj-name">TBD</span>
-                <span class="jp" lang="ja">調整中</span>
+                <span class="vj-name" id="vjName"></span>
+                <span class="jp" id="vjJp" lang="ja"></span>
               </div>
             </div>
 
@@ -1582,9 +1564,9 @@
                 <span class="jp" lang="ja">フード</span>
               </div>
               <div class="vj-value">
-                <span class="vj-name">TBD</span>
-                <span class="food-sub">TO BE ANNOUNCED</span>
-                <span class="jp" lang="ja">近日発表</span>
+                <span class="vj-name" id="foodName"></span>
+                <span class="food-sub" id="foodNote"></span>
+                <span class="jp" id="foodJp" lang="ja"></span>
               </div>
             </div>
           </div>
@@ -1711,103 +1693,152 @@
     </div>
   </footer>
 
+  <script src="/event.js"></script>
   <script>
-    /* ============================================================
-       SCROLLING TEXT BANNER — Single source of truth & component
-       ============================================================ */
-    (function renderScrollingBanner() {
-      const BANNER_PHRASES = [
-        {
-          en: 'Everybody is somebody. Nobody has to be anybody.',
-          jp: '誰もが何者かで、誰も何者かにならなくていい。'
-        },
-        {
-          en: 'It’s deep, but not that deep.',
-          jp: '深いようで、そこまで深くない。'
-        }
-      ];
-
-      const track = document.getElementById('scrollingBannerTrack');
-      if (!track) return;
-
-      function createBannerPhraseComponent(phraseObj) {
-        const item = document.createElement('span');
-        item.className = 'scrolling-banner-item';
-
-        const stack = document.createElement('span');
-        stack.className = 'banner-phrase-stack';
-
-        const enEl = document.createElement('span');
-        enEl.className = 'banner-phrase-text';
-        enEl.textContent = phraseObj.en;
-
-        const jpEl = document.createElement('span');
-        jpEl.className = 'banner-phrase-jp';
-        jpEl.setAttribute('lang', 'ja');
-        jpEl.textContent = phraseObj.jp;
-
-        stack.appendChild(enEl);
-        stack.appendChild(jpEl);
-
-        const dotEl = document.createElement('span');
-        dotEl.className = 'scrolling-banner-dot';
-
-        item.appendChild(stack);
-        item.appendChild(dotEl);
-        return item;
-      }
-
-      function createBannerGroup() {
-        const group = document.createElement('div');
-        group.className = 'scrolling-banner-group';
-        for (let repeat = 0; repeat < 2; repeat++) {
-          BANNER_PHRASES.forEach((phrase) => {
-            group.appendChild(createBannerPhraseComponent(phrase));
-          });
-        }
-        return group;
-      }
-
-      track.appendChild(createBannerGroup());
-      track.appendChild(createBannerGroup());
-    })();
-
-    /* ============================================================
-       NEXT EVENT CONFIGURATION — Edit here for future gatherings
-       ============================================================ */
-    const NEXT_EVENT_CONFIG = {
-      date: 'TBA',
-      dateJp: '近日公開',
-      time: 'TBA',
-      timeJp: '近日公開',
-      location: 'TBD',
-      locationJp: '調整中',
-      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Soho+House+Tokyo'
-    };
-
     (function () {
-      /* Apply editable event configuration */
-      const dateEl = document.getElementById('eventDate');
-      const dateJpEl = document.getElementById('eventDateJp');
-      const timeEl = document.getElementById('eventTime');
-      const timeJpEl = document.getElementById('eventTimeJp');
-      const locEl = document.getElementById('eventLocation');
-      const locJpEl = document.getElementById('eventLocationJp');
-      const mapsEl = document.getElementById('eventMapsLink');
+      const EVENT = window.THE_ABSTRACT_EVENT || {};
+      const byId = (id) => document.getElementById(id);
 
-      if (dateEl) dateEl.textContent = NEXT_EVENT_CONFIG.date;
-      if (dateJpEl) dateJpEl.textContent = NEXT_EVENT_CONFIG.dateJp;
-      if (timeEl) timeEl.textContent = NEXT_EVENT_CONFIG.time;
-      if (timeJpEl) timeJpEl.textContent = NEXT_EVENT_CONFIG.timeJp;
-      if (locEl) locEl.textContent = NEXT_EVENT_CONFIG.location;
-      if (locJpEl) locJpEl.textContent = NEXT_EVENT_CONFIG.locationJp;
-      if (mapsEl) mapsEl.href = NEXT_EVENT_CONFIG.mapsUrl;
+      /* ============================================================
+         CONTENT — rendered from event.js (the only file to edit)
+         ============================================================ */
+
+      /* Japanese text: " / " marks natural line-break points */
+      function setJp(el, text) {
+        if (!el) return;
+        el.textContent = '';
+        const parts = String(text || '').split(' / ').filter(Boolean);
+        if (parts.length < 2) { el.textContent = parts[0] || ''; return; }
+        parts.forEach((part) => {
+          const chunk = document.createElement('span');
+          chunk.className = 'jp-chunk';
+          chunk.textContent = part;
+          el.appendChild(chunk);
+        });
+      }
+
+      function setText(el, text) {
+        if (el) el.textContent = text || '';
+      }
+
+      function setPair(id, pair) {
+        pair = pair || {};
+        setText(byId(id), pair.en);
+        setJp(byId(id + 'Jp'), pair.jp);
+      }
+
+      setPair('eventDate', EVENT.date);
+      setPair('eventTime', EVENT.time);
+      setPair('eventLocation', EVENT.location);
+
+      const mapsEl = byId('eventMapsLink');
+      const mapsQuery = String(EVENT.mapsQuery || '').trim();
+      if (mapsEl && mapsQuery) {
+        mapsEl.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapsQuery);
+        mapsEl.hidden = false;
+      }
+
+      const posterEl = byId('eventPosterImg');
+      if (posterEl && EVENT.flyer && EVENT.flyer.src) {
+        posterEl.alt = EVENT.flyer.alt || '';
+        posterEl.src = EVENT.flyer.src;
+      }
+
+      const lineupList = byId('lineupList');
+      (EVENT.lineup || []).forEach((act, idx) => {
+        const li = document.createElement('li');
+        li.className = 'lineup-item fade-up';
+        li.setAttribute('data-shift', String(idx));
+
+        const mark = document.createElement('span');
+        mark.className = 'lineup-mark';
+        mark.setAttribute('aria-hidden', 'true');
+
+        const wrap = document.createElement('span');
+        wrap.className = 'lineup-name-wrap';
+
+        const name = document.createElement('span');
+        name.className = 'lineup-name';
+        name.textContent = act.name || '';
+        wrap.appendChild(name);
+
+        if (act.jp) {
+          const jp = document.createElement('span');
+          jp.className = 'jp';
+          jp.setAttribute('lang', 'ja');
+          setJp(jp, act.jp);
+          wrap.appendChild(jp);
+        }
+
+        li.appendChild(mark);
+        li.appendChild(wrap);
+        lineupList.appendChild(li);
+      });
+
+      const vj = EVENT.vj || {};
+      setText(byId('vjName'), vj.name);
+      setJp(byId('vjJp'), vj.jp);
+      byId('vjJp').hidden = !vj.jp;
+
+      const food = EVENT.food || {};
+      setText(byId('foodName'), food.name);
+      setText(byId('foodNote'), food.note);
+      setJp(byId('foodJp'), food.jp);
+      byId('foodNote').hidden = !food.note;
+      byId('foodJp').hidden = !food.jp;
+
+      /* Scrolling banner — every phrase uses the same component & typography */
+      const track = byId('scrollingBannerTrack');
+      if (track) {
+        const phrases = EVENT.bannerPhrases || [];
+
+        const createBannerPhraseComponent = (phraseObj) => {
+          const item = document.createElement('span');
+          item.className = 'scrolling-banner-item';
+
+          const stack = document.createElement('span');
+          stack.className = 'banner-phrase-stack';
+
+          const enEl = document.createElement('span');
+          enEl.className = 'banner-phrase-text';
+          enEl.textContent = phraseObj.en;
+
+          const jpEl = document.createElement('span');
+          jpEl.className = 'banner-phrase-jp';
+          jpEl.setAttribute('lang', 'ja');
+          jpEl.textContent = String(phraseObj.jp || '').split(' / ').join('');
+
+          stack.appendChild(enEl);
+          stack.appendChild(jpEl);
+
+          const dotEl = document.createElement('span');
+          dotEl.className = 'scrolling-banner-dot';
+
+          item.appendChild(stack);
+          item.appendChild(dotEl);
+          return item;
+        };
+
+        const createBannerGroup = () => {
+          const group = document.createElement('div');
+          group.className = 'scrolling-banner-group';
+          for (let repeat = 0; repeat < 2; repeat++) {
+            phrases.forEach((phrase) => group.appendChild(createBannerPhraseComponent(phrase)));
+          }
+          return group;
+        };
+
+        track.appendChild(createBannerGroup());
+        track.appendChild(createBannerGroup());
+      }
 
       const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      /* 1. Navigation Menu Toggle */
-      const menuBtn = document.getElementById('menuBtn');
-      const menuPanel = document.getElementById('menuPanel');
+      /* ============================================================
+         1. Navigation Menu Toggle
+         ============================================================ */
+      const menuBtn = byId('menuBtn');
+      const menuPanel = byId('menuPanel');
       const menuLinks = menuPanel ? menuPanel.querySelectorAll('.menu-link') : [];
 
       function closeMenu() {
@@ -1838,7 +1869,17 @@
 
       if (reducedMotion) return;
 
-      /* 2. Entrance & Scroll Choreography */
+      /* Banner: pause the marquee only while it is off-screen */
+      const banner = byId('scrollingBanner');
+      if (banner && 'IntersectionObserver' in window) {
+        new IntersectionObserver((entries) => {
+          entries.forEach((entry) => banner.classList.toggle('is-offscreen', !entry.isIntersecting));
+        }).observe(banner);
+      }
+
+      /* ============================================================
+         2. Entrance & Scroll Choreography
+         ============================================================ */
       document.documentElement.classList.add('anim-ready');
 
       const heroSection = document.querySelector('.hero-section');
@@ -1847,7 +1888,13 @@
       const heroFadeUps = heroSection ? heroSection.querySelectorAll('.fade-up') : [];
 
       heroPieces.forEach((piece, idx) => {
-        setTimeout(() => piece.classList.add('is-in'), 60 + idx * 65);
+        const delay = 60 + idx * 65;
+        setTimeout(() => {
+          piece.classList.add('is-in');
+          requestScrollUpdate();
+        }, delay);
+        /* Once the 720ms entrance is over, parallax tracks scroll with no lag */
+        setTimeout(() => piece.classList.add('is-settled'), delay + 760);
       });
 
       wmLines.forEach((line, idx) => {
@@ -1879,13 +1926,33 @@
 
       revealSections.forEach((sec) => sectionObserver.observe(sec));
 
-      /* 3. Scroll-Driven Parallax on Hero & Kinetic Sculptures on Lineup / About */
-      const parallaxEls = document.querySelectorAll('[data-parallax]');
-      const kineticWraps = [
-        document.getElementById('lineupArt'),
-        document.querySelector('.about-art-wrap')
-      ].filter(Boolean);
+      /* ============================================================
+         3. Scroll-Driven Parallax (hero) & Kinetic Sculptures (lineup / about)
+            Values are parsed once; only on-screen artwork is updated;
+            all layout reads happen before any style writes.
+         ============================================================ */
+      const HERO_PARALLAX_LIMIT = 1000;
 
+      const parallaxEls = Array.from(document.querySelectorAll('[data-parallax]')).map((el) => ({
+        el,
+        speed: parseFloat(el.getAttribute('data-parallax')) || 0,
+        last: null
+      }));
+
+      const kineticWraps = [byId('lineupArt'), document.querySelector('.about-art-wrap')]
+        .filter(Boolean)
+        .map((wrap) => ({
+          wrap,
+          visible: false,
+          pieces: Array.from(wrap.querySelectorAll('.kinetic-piece')).map((piece) => ({
+            el: piece,
+            x: parseFloat(piece.getAttribute('data-scroll-x')) || 0,
+            y: parseFloat(piece.getAttribute('data-scroll-y')) || 0,
+            rot: parseFloat(piece.getAttribute('data-scroll-rot')) || 0
+          }))
+        }));
+
+      let heroVisible = true;
       let ticking = false;
 
       function updateScrollAnimations() {
@@ -1893,40 +1960,65 @@
         const y = window.scrollY;
         const vh = window.innerHeight || 1;
 
-        if (y <= 1000) {
-          parallaxEls.forEach((el) => {
-            if (!el.classList.contains('is-in')) return;
-            const speed = parseFloat(el.getAttribute('data-parallax')) || 0;
-            el.style.transform = 'translate3d(0, ' + (y * speed).toFixed(1) + 'px, 0)';
+        /* Read phase */
+        const kineticOffsets = kineticWraps.map((k) => {
+          if (!k.visible) return null;
+          const rect = k.wrap.getBoundingClientRect();
+          const centerOffset = (rect.top + rect.height / 2 - vh / 2) / vh;
+          return Math.max(-1.2, Math.min(1.2, centerOffset));
+        });
+
+        /* Write phase */
+        if (heroVisible) {
+          const py = Math.min(y, HERO_PARALLAX_LIMIT);
+          parallaxEls.forEach((p) => {
+            if (!p.el.classList.contains('is-in')) return;
+            const value = 'translate3d(0, ' + (py * p.speed).toFixed(1) + 'px, 0)';
+            if (value === p.last) return;
+            p.last = value;
+            p.el.style.transform = value;
           });
         }
 
-        kineticWraps.forEach((wrap) => {
-          const rect = wrap.getBoundingClientRect();
-          const centerOffset = (rect.top + rect.height / 2 - vh / 2) / vh;
-          const clamped = Math.max(-1.2, Math.min(1.2, centerOffset));
-          const pieces = wrap.querySelectorAll('.kinetic-piece');
-
-          pieces.forEach((piece) => {
-            const dx = (parseFloat(piece.getAttribute('data-scroll-x')) || 0) * clamped;
-            const dy = (parseFloat(piece.getAttribute('data-scroll-y')) || 0) * clamped;
-            const rot = (parseFloat(piece.getAttribute('data-scroll-rot')) || 0) * clamped;
-            piece.style.transform =
-              'translate3d(' + dx.toFixed(2) + 'px, ' + dy.toFixed(2) + 'px, 0) rotate(' + rot.toFixed(2) + 'deg)';
+        kineticWraps.forEach((k, i) => {
+          const clamped = kineticOffsets[i];
+          if (clamped === null) return;
+          k.pieces.forEach((piece) => {
+            piece.el.style.transform =
+              'translate3d(' + (piece.x * clamped).toFixed(2) + 'px, ' + (piece.y * clamped).toFixed(2) + 'px, 0) rotate(' + (piece.rot * clamped).toFixed(2) + 'deg)';
           });
         });
       }
 
-      window.addEventListener('scroll', () => {
+      function requestScrollUpdate() {
         if (!ticking) {
           ticking = true;
           requestAnimationFrame(updateScrollAnimations);
         }
-      }, { passive: true });
+      }
 
-      updateScrollAnimations();
+      /* Track which artwork is on-screen (with a margin so motion never pops) */
+      const visibilityObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.target === heroSection) {
+            heroVisible = entry.isIntersecting;
+          } else {
+            const k = kineticWraps.find((item) => item.wrap === entry.target);
+            if (k) k.visible = entry.isIntersecting;
+          }
+        });
+        requestScrollUpdate();
+      }, { rootMargin: '25% 0px 25% 0px' });
 
-      /* 4. Interactive Pigment Shift on Lineup Hover */
+      if (heroSection) visibilityObserver.observe(heroSection);
+      kineticWraps.forEach((k) => visibilityObserver.observe(k.wrap));
+
+      window.addEventListener('scroll', requestScrollUpdate, { passive: true });
+      window.addEventListener('resize', requestScrollUpdate, { passive: true });
+
+      /* ============================================================
+         4. Interactive Pigment Shift on Lineup Hover
+         ============================================================ */
       const lineupItems = document.querySelectorAll('#lineupList .lineup-item');
       const lineupPlanes = document.querySelectorAll('#lineupArt .lineup-plane');
       const shifts = [
