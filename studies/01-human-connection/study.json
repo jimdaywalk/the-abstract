@@ -33,7 +33,7 @@
       "meaning": "Play: the work is fun while it is being made"
     }
   ],
-  "master": "masters/ta-01-human-connection-master-v001.png",
+  "master": "masters/ta-01-human-connection-master-v002.png",
   "masters": [
     {
       "m": 1,
@@ -41,7 +41,17 @@
       "from": 1,
       "date": "2026-12-06",
       "sha256": "03c5860c30b53630fdbc52d24c3a086281080f8ce91ae201327fa443085e7259",
-      "note": "Owner instruction: approved master for study 01 (no earlier candidates to archive)"
+      "note": "Owner instruction: approved master for study 01 (no earlier candidates to archive)",
+      "superseded": "2026-12-06",
+      "supersededBy": 2
+    },
+    {
+      "m": 2,
+      "file": "masters/ta-01-human-connection-master-v002.png",
+      "from": 2,
+      "date": "2026-12-06",
+      "sha256": "ec16af2c555ad40fe74301511e486106ff598cd9588003fee44497239f7d5712",
+      "note": "Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master"
     }
   ],
   "versions": [
@@ -54,6 +64,16 @@
       "sha256": "03c5860c30b53630fdbc52d24c3a086281080f8ce91ae201327fa443085e7259",
       "prompt": null,
       "note": "Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of the other Krea files: replace with the full-resolution download"
+    },
+    {
+      "v": 2,
+      "file": "variations/ta-01-human-connection-v002.png",
+      "date": "2026-12-06",
+      "source": "Krea (upscale)",
+      "sourceName": "IMG_2538.png",
+      "sha256": "ec16af2c555ad40fe74301511e486106ff598cd9588003fee44497239f7d5712",
+      "prompt": null,
+      "note": "Owner upload 2026-12-06 (IMG_2538.png): 3712 x 4608, 4x upscale of the master painting. Checked: lettering and faces unchanged, no artefacts"
     }
   ],
   "references": [],
@@ -120,6 +140,16 @@
       "date": "2026-12-06T10:30:00.000Z",
       "by": "Claude",
       "what": "Concept from the owner; symbolism, link to study 07, captions and four planned pieces (all Draft) recorded"
+    },
+    {
+      "date": "2026-12-06T12:42:43.371Z",
+      "by": "owner",
+      "what": "Imported variation v002 from Krea (upscale): Owner upload 2026-12-06 (IMG_2538.png): 3712 x 4608, 4x upscale of the master painting. Checked: lettering and faces unchanged, no artefacts"
+    },
+    {
+      "date": "2026-12-06T12:42:43.535Z",
+      "by": "owner",
+      "what": "Master m002 made from variation v002: Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -163,6 +193,5 @@
       "status": "draft"
     }
   ],
-  "resolutionNote": "Master m001 is 928 x 1152, about half the size of the other Krea files (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution Krea file: it becomes v002, and on your word master m002 (m001 is then archived, not deleted)",
   "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 01 --file prompt.txt"
 }

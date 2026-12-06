@@ -33,7 +33,7 @@
       "meaning": "No hierarchy, no velvet rope"
     }
   ],
-  "master": "masters/ta-02-invitation-to-come-together-master-v001.png",
+  "master": "masters/ta-02-invitation-to-come-together-master-v002.png",
   "masters": [
     {
       "m": 1,
@@ -41,7 +41,17 @@
       "from": 1,
       "date": "2026-12-06",
       "sha256": "03ff7f94577d1e795a1e4ffc77275eed06f2fcb46504e2b91f2e95d1b9998989",
-      "note": "Owner instruction: approved master for study 02"
+      "note": "Owner instruction: approved master for study 02",
+      "superseded": "2026-12-06",
+      "supersededBy": 2
+    },
+    {
+      "m": 2,
+      "file": "masters/ta-02-invitation-to-come-together-master-v002.png",
+      "from": 2,
+      "date": "2026-12-06",
+      "sha256": "9e00e21d2b8707c1c54cb5365e18825ef94bb439e816c6d019a6f67ae6b2d53f",
+      "note": "Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master"
     }
   ],
   "versions": [
@@ -54,6 +64,16 @@
       "sha256": "03ff7f94577d1e795a1e4ffc77275eed06f2fcb46504e2b91f2e95d1b9998989",
       "prompt": null,
       "note": "Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of a full Krea download: replace with the full-resolution file. Not one of the proposed compositions p2 to p5"
+    },
+    {
+      "v": 2,
+      "file": "variations/ta-02-invitation-to-come-together-v002.png",
+      "date": "2026-12-06",
+      "source": "Krea (upscale)",
+      "sourceName": "IMG_2539.png",
+      "sha256": "9e00e21d2b8707c1c54cb5365e18825ef94bb439e816c6d019a6f67ae6b2d53f",
+      "prompt": null,
+      "note": "Owner upload 2026-12-06 (IMG_2539.png): 3712 x 4608, 4x upscale of the master painting. Checked: lettering and faces unchanged, no artefacts"
     }
   ],
   "references": [
@@ -245,6 +265,16 @@
       "date": "2026-12-06T10:43:54.596Z",
       "by": "Claude",
       "what": "Concept from the owner; symbolism, captions and six planned pieces (all Draft) recorded"
+    },
+    {
+      "date": "2026-12-06T12:42:43.319Z",
+      "by": "owner",
+      "what": "Imported variation v002 from Krea (upscale): Owner upload 2026-12-06 (IMG_2539.png): 3712 x 4608, 4x upscale of the master painting. Checked: lettering and faces unchanged, no artefacts"
+    },
+    {
+      "date": "2026-12-06T12:42:43.497Z",
+      "by": "owner",
+      "what": "Master m002 made from variation v002: Owner instruction 2026-12-06 (use these): the 4x upscale becomes the master"
     }
   ],
   "conceptBy": "owner",
@@ -305,6 +335,5 @@
       "note": "Painting as Plate in story with the details in a clear band; never type over the faces"
     }
   ],
-  "resolutionNote": "Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)",
   "promptMissing": "The generation prompt for v001 was not supplied (it is not one of p2 to p5). Add it with: node studio/scripts/study.mjs prompt 02 --file prompt.txt"
 }

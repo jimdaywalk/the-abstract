@@ -46,8 +46,17 @@
       "via": "The ladder echoes the staircase"
     }
   ],
-  "master": null,
-  "masters": [],
+  "master": "masters/ta-s01-a-seat-at-the-table-master-v001.png",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-s01-a-seat-at-the-table-master-v001.png",
+      "from": 2,
+      "date": "2026-12-06",
+      "sha256": "1bcad44013353a07cba2044140db80c08b1ca6fcf412134b2dc9800262e67794",
+      "note": "Owner instruction 2026-12-06 (use these): the 4x upscale becomes the first master; artwork status unchanged (Draft)"
+    }
+  ],
   "versions": [
     {
       "v": 1,
@@ -58,6 +67,16 @@
       "sha256": "2b6a33f8c3d93d6645fad3242a3208b09468d6a188b4c125b9a321dde0f5c886",
       "prompt": null,
       "note": "Uploaded by the owner 2026-12-06 for the supplementary collection. Original kept as supplied: 928 x 1152 PNG, about half the size of a full Krea download"
+    },
+    {
+      "v": 2,
+      "file": "variations/ta-s01-a-seat-at-the-table-v002.png",
+      "date": "2026-12-06",
+      "source": "Krea (upscale)",
+      "sourceName": "IMG_2537.png",
+      "sha256": "1bcad44013353a07cba2044140db80c08b1ca6fcf412134b2dc9800262e67794",
+      "prompt": null,
+      "note": "Owner upload 2026-12-06 (IMG_2537.png): 3712 x 4608, 4x upscale of the master painting. Checked: lettering and faces unchanged, no artefacts"
     }
   ],
   "references": [],
@@ -147,11 +166,20 @@
       "date": "2026-12-06T10:19:31.898Z",
       "by": "Claude",
       "what": "Concept and tags from the owner; symbolism, links to 01 and 07, captions and five planned pieces (all Draft) recorded"
+    },
+    {
+      "date": "2026-12-06T12:42:43.424Z",
+      "by": "owner",
+      "what": "Imported variation v002 from Krea (upscale): Owner upload 2026-12-06 (IMG_2537.png): 3712 x 4608, 4x upscale of the master painting. Checked: lettering and faces unchanged, no artefacts"
+    },
+    {
+      "date": "2026-12-06T12:42:43.573Z",
+      "by": "owner",
+      "what": "Master m001 made from variation v002: Owner instruction 2026-12-06 (use these): the 4x upscale becomes the first master; artwork status unchanged (Draft)"
     }
   ],
-  "collection": "supplementary",
   "purpose": "Strong unused Krea generation kept for future campaigns: food collaborator announcements, the FOOD slot and hospitality content",
-  "awaiting": "No master chosen and artwork status left at Draft (no instruction given). Say the word and v001 becomes master m001 and/or Approved",
-  "resolutionNote": "v001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Send the full-resolution file: it becomes v002",
-  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt S01 --file prompt.txt"
+  "awaiting": "Master m001 is the 4x upscale (v002). Artwork status left at Draft: say the word to approve",
+  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt S01 --file prompt.txt",
+  "collection": "supplementary"
 }

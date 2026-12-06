@@ -14,10 +14,10 @@ npm run study -- list    # the library from the command line
 
 | # | Study | Artwork |
 |---|---|---|
-| 01 | Human Connection | **Approved** (master is a half-size file, D-055) |
-| 02 | An Invitation to Come Together | **Approved** (master is a half-size file, D-062) |
+| 01 | Human Connection | **Approved** (master m002, 4x upscale, D-070) |
+| 02 | An Invitation to Come Together | **Approved** (master m002, 4x upscale, D-070) |
 | 03 | Musical Rhythm and Improvisation | **Approved** (master to be imported) |
-| 04 | Playfulness and Absurdity | **Approved** (master is a compressed WebP, D-068) |
+| 04 | Playfulness and Absurdity | **Approved** (master m002, 4x upscale, D-070) |
 | 05 | Individuality Within a Collective | **Approved** (master to be imported) |
 | 06 | Familiarity and Discovery | **Approved** (master is a half-size file, D-063) |
 | 07 | Movement Between Spaces | **Approved** |
@@ -91,7 +91,7 @@ three differences:
 
 | # | Artwork | Category | Artwork |
 |---|---|---|---|
-| S01 | A Seat at the Table | FOOD / Community / Hospitality | Draft, no master yet (D-058) |
+| S01 | A Seat at the Table | FOOD / Community / Hospitality | Draft; master m001, 4x upscale (D-070) |
 
 ```sh
 cd studio
