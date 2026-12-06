@@ -4,13 +4,58 @@
   "title": "Human Connection",
   "titleJp": "人と人",
   "titleJpStatus": "draft",
-  "status": "draft",
-  "development": "In development",
-  "concept": "Two people becoming a pair: the moment a conversation starts. Connection shown as marks that reach across bare canvas and meet in the middle.",
-  "symbolism": [],
-  "master": null,
-  "masters": [],
-  "versions": [],
+  "status": "approved",
+  "development": "",
+  "concept": "Three expressive figures spontaneously create artwork together. Their overlapping gestures and shared activity represent human connection through creativity, collaboration and play. The painted staircase references Study 07, establishing a recurring symbolic relationship across the collection. The artwork embodies our original intention for THE ABSTRACT: creating more room for imagination and bringing interesting people together.",
+  "symbolism": [
+    {
+      "mark": "Red stepped staircase painted on the wall",
+      "meaning": "The staircase of study 07, now something the figures are making together: a recurring symbol across the collection"
+    },
+    {
+      "mark": "Three figures painting at once",
+      "meaning": "Connection through making something, not through posing together"
+    },
+    {
+      "mark": "Roller trailing cobalt into another figure’s yellow sleeve",
+      "meaning": "One gesture continues another; nobody owns a single stroke"
+    },
+    {
+      "mark": "Torn paper panel held up to the wall",
+      "meaning": "Adding a found piece: collage as sampling"
+    },
+    {
+      "mark": "Charcoal scribble and arrows (top left)",
+      "meaning": "Ideas in motion, pointing up and onward"
+    },
+    {
+      "mark": "The laughing figure (right)",
+      "meaning": "Play: the work is fun while it is being made"
+    }
+  ],
+  "master": "masters/ta-01-human-connection-master-v001.png",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-01-human-connection-master-v001.png",
+      "from": 1,
+      "date": "2026-12-06",
+      "sha256": "03c5860c30b53630fdbc52d24c3a086281080f8ce91ae201327fa443085e7259",
+      "note": "Owner instruction: approved master for study 01 (no earlier candidates to archive)"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-01-human-connection-v001.png",
+      "date": "2026-12-06",
+      "source": "Krea",
+      "sourceName": "krea-0fef7401-1d44-4217-b897-9afb97f329ed.png",
+      "sha256": "03c5860c30b53630fdbc52d24c3a086281080f8ce91ae201327fa443085e7259",
+      "prompt": null,
+      "note": "Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of the other Krea files: replace with the full-resolution download"
+    }
+  ],
   "references": [],
   "prompts": [
     {
@@ -21,15 +66,15 @@
       "text": "two loose charcoal figures sketched far apart on bare canvas, one red oil-stick stroke reaching between them and almost touching, a small yellow patch where they would meet, raw expressive painting on exposed warm off-white canvas, acrylic impasto and oil stick, charcoal drawing, a little torn paper collage, quick hand-drawn arrows and marks, spontaneous gestures, early 1980s downtown painting energy made today, freshly made, large areas of untouched canvas, asymmetric composition with Japanese restraint and negative space, palette limited to cadmium red, taxi yellow, cobalt blue, charcoal black and warm off-white, 4:5 portrait",
       "negative": "copyright symbol, crown, skull, crossed-out words, legible text, letters, words, numbers, signature, named artists, Basquiat, Haring, graffiti tags, spray paint, drips, aged or stained paper, sepia, vintage filter, film grain, frame, gallery wall, photo of a room, 3D render, gradients, neon, Japanese flag, red sun, realistic people",
       "forVersion": null,
-      "note": "Proposed by Claude for the next generation; not used yet. Avoids the signature devices noted in the 07 review.",
+      "note": "Proposed by Claude for the next generation; not used yet. Avoids the signature devices noted in the 07 review. | Superseded in practice: the approved v001 took a different direction (figures painting together)",
       "by": "Claude"
     }
   ],
   "captions": {
-    "en": "Study 01. Human connection.\nOld friends. New friends.",
-    "jp": "習作 01「人と人」\n昔からの仲間も、はじめましても。",
+    "en": "Study 01. Human connection.\nA LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION.",
+    "jp": "習作 01「人と人」\nもう少し自由な発想を。型にはまらずに。",
     "jpChecked": false,
-    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+    "note": "The English line is live (About). The owner’s Japanese here differs from the live About version (想像力はもう少し、常識はもう少し控えめに。): choose one (D-054). The study title in Japanese is a Claude draft"
   },
   "publication": {
     "post": {
@@ -55,6 +100,69 @@
       "date": "2026-12-06T09:50:00.000Z",
       "by": "Claude",
       "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T10:14:55.254Z",
+      "by": "Claude",
+      "what": "Imported variation v001 from Krea: Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of the other Krea files: replace with the full-resolution download"
+    },
+    {
+      "date": "2026-12-06T10:14:55.263Z",
+      "by": "Claude",
+      "what": "Master m001 made from variation v001: Owner instruction: approved master for study 01 (no earlier candidates to archive)"
+    },
+    {
+      "date": "2026-12-06T10:14:55.265Z",
+      "by": "owner (message 2026-12-06: \"Mark Study 01 as approved\")",
+      "what": "Artwork status: Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T10:30:00.000Z",
+      "by": "Claude",
+      "what": "Concept from the owner; symbolism, link to study 07, captions and four planned pieces (all Draft) recorded"
     }
-  ]
+  ],
+  "conceptBy": "owner, 2026-12-06",
+  "related": [
+    {
+      "study": "07",
+      "via": "The painted red staircase"
+    }
+  ],
+  "plans": [
+    {
+      "id": "standalone",
+      "format": "post",
+      "title": "Standalone artwork post",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "editorial",
+      "format": "post",
+      "title": "Editorial post",
+      "copy": {
+        "en": "A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION.",
+        "jp": "もう少し自由な発想を。型にはまらずに。",
+        "by": "owner"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "carousel",
+      "format": "carousel",
+      "title": "Brand introduction carousel",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "reel",
+      "format": "reel",
+      "title": "Animated reel exploring collective creativity",
+      "copy": null,
+      "status": "draft"
+    }
+  ],
+  "resolutionNote": "Master m001 is 928 x 1152, about half the size of the other Krea files (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution Krea file: it becomes v002, and on your word master m002 (m001 is then archived, not deleted)",
+  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 01 --file prompt.txt"
 }

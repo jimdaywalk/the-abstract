@@ -25,8 +25,14 @@ function studyDesign(s) {
   const left = corner.endsWith('l');
   const st = so.statement || {};
   const stLeft = (st.pos || 'tl').endsWith('l'), stTop = (st.pos || 'tl').startsWith('t');
-  const statement = st.on && (st.en || st.jp) ? [{ id: 'stmt', type: 'text', style: 'display', en: st.en || '', jp: st.jp || '', size: st.size || 76, align: stLeft ? 'left' : 'right',
-    color: st.color || 'charcoal', x: stLeft ? 64 : 1016, y: so.fit === 'band' ? 96 : stTop ? 110 : 1060, width: 760, jpScale: 0.36, stop: true }] : [];
+  /* in Band, each sentence takes its own line and the size fits the longest line to the measure */
+  const band = so.fit === 'band';
+  let en = band ? (st.en || '').replace(/([.!?]) +(?=\S)/g, '$1\n') : (st.en || '');
+  if (band && !en.includes('\n') && en.length > 22) en = en.replace(/, +/, ',\n'); /* one long sentence: break at its comma */
+  const longest = Math.max(1, ...en.split('\n').map((l) => l.length));
+  const size = st.size || (band ? Math.min(76, Math.floor(940 / (0.6 * longest))) : 76);
+  const statement = st.on && (st.en || st.jp) ? [{ id: 'stmt', type: 'text', style: 'display', en, jp: st.jp || '', size, align: stLeft ? 'left' : 'right',
+    color: st.color || 'charcoal', x: stLeft ? 64 : 1016, y: band ? 96 : stTop ? 110 : 1060, width: band ? 952 : 760, jpScale: band ? 0.42 : 0.36, stop: true }] : [];
   return {
     id: 'S' + s.number, artwork: s.number, bg: so.bg || 'paper', branding: !!so.branding,
     storyFit: so.fit === 'cover' ? undefined : 'plate',
@@ -284,7 +290,7 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
                     <b>v{pad(v.v)}</b> {v.date} · {v.source || 'unknown source'}{v.prompt ? ` · prompt ${v.prompt}` : ''}
                     {v.note && <span>{v.note}</span>}
                     <span className="mono">{v.sourceName} · sha256 {v.sha256.slice(0, 10)}…</span>
-                    {masters.length ? <em>{masters.map((m) => `master m${pad(m.m)}`).join(', ')}</em> : <Btn quiet onClick={() => act(`${base}/master`, { version: v.v }, `v${pad(v.v)} copied to masters/`)}>Make master</Btn>}
+                    {masters.length ? <em>{masters.map((m) => `master m${pad(m.m)}${m.superseded ? ' (archived ' + m.superseded + ')' : ''}`).join(', ')}</em> : <Btn quiet onClick={() => act(`${base}/master`, { version: v.v }, `v${pad(v.v)} copied to masters/`)}>Make master</Btn>}
                   </figcaption>
                 </figure>
               );

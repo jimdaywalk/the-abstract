@@ -5,7 +5,7 @@ Artwork approval and publication are separate tracks (D-041). Nothing is publish
 
 | # | Study | Artwork | Master | Versions | Post | Story | Reel | Planned content |
 |---|---|---|---|---|---|---|---|---|
-| 01 | Human Connection | **Draft** | – | 0 | Draft | Draft | Draft | – |
+| 01 | Human Connection | **Approved** | ta-01-human-connection-master-v001.png | 1 | Draft | Draft | Draft | Standalone artwork post (Draft)<br>Editorial post (Draft)<br>Brand introduction carousel (Draft)<br>Animated reel exploring collective creativity (Draft) |
 | 02 | An Invitation to Come Together | **Draft** | – | 0 | Draft | Draft | Draft | – |
 | 03 | Musical Rhythm and Improvisation | **Approved** | – | 0 | Draft | Draft | Draft | – |
 | 04 | Playfulness and Absurdity | **Draft** | – | 0 | Draft | Draft | Draft | – |
@@ -17,6 +17,8 @@ Artwork approval and publication are separate tracks (D-041). Nothing is publish
 
 ## Open items
 
+- 01: Master m001 is 928 x 1152, about half the size of the other Krea files (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution Krea file: it becomes v002, and on your word master m002 (m001 is then archived, not deleted)
+- 01: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 01 --file prompt.txt
 - 03: Approved, but the master file has not been imported yet. Upload it with its prompt.
 - 07: The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 07 --file prompt.txt
 - 08: Master m001 is 816 x 1024 (a compressed WebP). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it will become v002 and, on your word, master m002

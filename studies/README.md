@@ -14,7 +14,7 @@ npm run study -- list    # the library from the command line
 
 | # | Study | Artwork |
 |---|---|---|
-| 01 | Human Connection | In development |
+| 01 | Human Connection | **Approved** (master is a half-size file, D-055) |
 | 02 | An Invitation to Come Together | In development |
 | 03 | Musical Rhythm and Improvisation | **Approved** (master to be imported) |
 | 04 | Playfulness and Absurdity | In development |
@@ -47,7 +47,8 @@ TRACKER.md       production tracker, generated from every study.json (do not edi
   number. Variations and masters are read-only and their sha256 is in
   `study.json`; `npm run study -- verify` checks them.
 - **A master is a copy** of one variation (`master-vNNN` records which).
-  A new master is a new version; earlier masters stay.
+  A new master is a new version; the earlier master stays in `masters/`,
+  marked archived (superseded), never deleted.
 - **Two separate approvals.** Artwork: Draft, Under Review, Approved.
   Publication, per format (post, story, reel): Draft, Under Review,
   Approved, Ready to Publish, Published. A post can be Ready or Published

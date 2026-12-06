@@ -93,7 +93,7 @@ in the Studies dashboard. All Japanese titles are **drafts**.
 
 | Study | Title | Japanese (draft) | Caption line |
 |---|---|---|---|
-| 01 | Human Connection | 人と人 | Old friends. New friends. |
+| 01 | Human Connection | 人と人 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. / もう少し自由な発想を。型にはまらずに。 (owner's version, unpublished; JP differs from the About line, D-054) |
 | 02 | An Invitation to Come Together | どうぞ、ご一緒に。 | Somewhere you’ve never been before. |
 | 03 | Musical Rhythm and Improvisation | リズムと即興 | Familiar faces. Unfamiliar sounds. |
 | 04 | Playfulness and Absurdity | 遊びとナンセンス | A little more imagination. A little less convention. |

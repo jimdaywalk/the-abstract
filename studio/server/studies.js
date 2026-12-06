@@ -123,6 +123,8 @@ export function promoteMaster(number, v, { by = 'Claude', note = '' } = {}) {
   fs.copyFileSync(path.join(STUDIES, s.dir, ver.file), path.join(STUDIES, s.dir, file), fs.constants.COPYFILE_EXCL);
   lock(path.join(STUDIES, s.dir, file));
   const entry = { m, file, from: ver.v, date: today(), sha256: ver.sha256, note };
+  /* the previous master is archived, never deleted: it stays in masters/ marked superseded */
+  for (const old of s.masters || []) if (!old.superseded) { old.superseded = today(); old.supersededBy = m; }
   (s.masters = s.masters || []).push(entry);
   s.master = file;
   log(s, by, `Master m${pad(m)} made from variation v${pad(ver.v)}${note ? ': ' + note : ''}`);
