@@ -9,17 +9,18 @@
     "city": "Tokyo",
     "confirmed": [
       "date",
-      "city"
+      "city",
+      "time"
     ],
     "unconfirmed": [
-      "time",
       "venue",
       "admission",
       "directions",
       "lineup beyond DayWalk and Redog (D-023)",
       "VJ",
       "FOOD"
-    ]
+    ],
+    "time": "23:00 till late"
   },
   "channels": {
     "feed": "Feed post or carousel",

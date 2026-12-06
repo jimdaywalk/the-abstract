@@ -4,10 +4,10 @@ Status: **draft for the owner's review.** Nothing is scheduled or published.
 The owner posts every item by hand. All times are Japan Standard Time (JST).
 New Japanese in this file is written by Claude and is a draft until reviewed.
 
-**Confirmed (owner, 6 December):** Friday 18 December 2026, Tokyo.
+**Confirmed (owner, 6 December):** Friday 18 December 2026, Tokyo, 23:00 till late.
 
 **Not confirmed:**
-- time, venue, admission and directions;
+- venue, admission and directions;
 - the VJ and FOOD;
 - any DJ beyond DayWalk and Redog (D-023).
 
@@ -179,6 +179,6 @@ The existing collection covers every piece. The genuine gaps are:
 9. **Study 05 line:** one of the five.
 10. **Study 09 Japanese:** final confirmation of 深いけど (D-051).
 11. **Website date:** done 6 December at the owner's request. `event.js` shows
-    FRI 18 DEC 2026, Tokyo; time and venue stay TBA.
+    FRI 18 DEC 2026, 23:00 TILL LATE, Tokyo; venue stays TBA.
 12. **Founders as DJs:** DayWalk and Redog as contributors, without making the
     founders the focus. The ONE QUESTION format keeps it light.
