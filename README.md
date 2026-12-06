@@ -11,7 +11,7 @@ video loops.
 
 Edit **`public/event.js`**: date, time, location, venue, map, admission,
 flyer, DJs, VJ, food and banner phrases, with instructions inside. Commit and
-push; Cloudflare Pages publishes automatically.
+push; Cloudflare publishes automatically.
 
 ## Make graphics and video
 
@@ -27,11 +27,19 @@ More in [`docs/workflows.md`](docs/workflows.md).
 npm run preview                  # http://localhost:8080
 ```
 
-## Hosting (Cloudflare Pages)
+## Hosting (Cloudflare Workers, static assets)
 
-1. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick this repository.
-2. Framework preset **None**, build command **empty**, build output directory **`public`**.
-3. Custom domains → add `theabstract.jp` (and `www.theabstract.jp`, redirected to the apex).
+Live at https://the-abstract.vincent-andretta.workers.dev until theabstract.jp is connected.
+Every push to `main` deploys automatically through Workers Builds (GitHub connected).
+
+- Build command: empty
+- Deploy command: `npx wrangler deploy --name the-abstract --assets ./public --compatibility-date 2026-12-01`
+- Preview command: `npx wrangler versions upload --name the-abstract --assets ./public --compatibility-date 2026-12-01`
+
+Only `public/` is uploaded; `_headers` still applies. There is deliberately no
+`wrangler.jsonc` in the repository: the commands above carry the settings.
+Custom domain: Workers & Pages → the-abstract → Domains & Routes → Add custom
+domain → `theabstract.jp` (the domain must first be added to Cloudflare).
 
 ## Docs
 

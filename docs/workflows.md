@@ -32,7 +32,7 @@ brew install ffmpeg  # macOS; needed only for video
    name** each time so phones don't show a cached old flyer.
 4. Preview: `npm run preview`, open http://localhost:8080 on desktop and
    on your phone (same Wi-Fi: your computer's IP plus `:8080`).
-5. Run the checklist in §8, commit, push. Cloudflare Pages publishes.
+5. Run the checklist in §8, commit, push. Cloudflare publishes automatically.
 
 ## 2. Make a single post
 
@@ -182,5 +182,5 @@ The brief's questions (§20), plus the practical ones:
 - Rules: `CLAUDE.md`. Design reference: `docs/design-system.md`.
 - After any visual change, compare screenshots at 390px and 1440px against
   the previous commit.
-- Deploy: push to the main branch on GitHub; Cloudflare Pages builds `public/`
+- Deploy: push to the main branch on GitHub; Cloudflare Workers Builds deploys `public/` (see README, Hosting)
   (no build command).
