@@ -4,13 +4,58 @@
   "title": "Familiarity and Discovery",
   "titleJp": "なじみと発見",
   "titleJpStatus": "draft",
-  "status": "draft",
-  "development": "In development",
-  "concept": "A pattern you know, interrupted by something you don’t. The pleasure of a familiar place that still surprises you.",
-  "symbolism": [],
-  "master": null,
-  "masters": [],
-  "versions": [],
+  "status": "approved",
+  "development": "",
+  "concept": "Recurring fractured circular forms are repeated, altered and reinterpreted throughout the composition. The artwork draws on the creative principle of hip-hop sampling, transforming something familiar into something unexpected.",
+  "symbolism": [
+    {
+      "mark": "Four broken rings, one in each quarter, each split by the same zigzag break",
+      "meaning": "One sample, four flips: the same loop played back four ways"
+    },
+    {
+      "mark": "The top pair facing each other across the bare strip, like two halves of one ring",
+      "meaning": "Call and response; two decks, the gap between them is the mix"
+    },
+    {
+      "mark": "The ring redrawn in each quarter with new materials: impasto, then charcoal on torn paper, then oil stick",
+      "meaning": "Reinterpretation: the familiar form survives, its texture changes every time"
+    },
+    {
+      "mark": "The charcoal ring on kraft paper (bottom left), half rubbed out",
+      "meaning": "A sample worn down by reuse, still recognisable"
+    },
+    {
+      "mark": "Zigzags as the break in every ring",
+      "meaning": "The cut: rhythm made by interrupting, a scratch, a beat that drops out"
+    },
+    {
+      "mark": "Handwritten scrawl at the bottom right",
+      "meaning": "An improvised tag of energy, deliberately illegible"
+    }
+  ],
+  "master": "masters/ta-06-familiarity-and-discovery-master-v001.png",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-06-familiarity-and-discovery-master-v001.png",
+      "from": 1,
+      "date": "2026-12-06",
+      "sha256": "28328c11f6a5ddc710f7e327706812dddfafee5c276606b7ebec7dd3ee2d65db",
+      "note": "Owner instruction: approved master for study 06"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-06-familiarity-and-discovery-v001.png",
+      "date": "2026-12-06",
+      "source": "Krea",
+      "sourceName": "krea-faee70df-4db8-4221-b7c8-864433da3193.png",
+      "sha256": "28328c11f6a5ddc710f7e327706812dddfafee5c276606b7ebec7dd3ee2d65db",
+      "prompt": null,
+      "note": "Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of a full Krea download: replace with the full-resolution file"
+    }
+  ],
   "references": [],
   "prompts": [
     {
@@ -26,10 +71,10 @@
     }
   ],
   "captions": {
-    "en": "Study 06. Familiarity and discovery.\nSame city. Different world.",
-    "jp": "習作 06「なじみと発見」\n同じ街、ちがう世界。",
+    "en": "Study 06. Familiarity and discovery.\nFAMILIAR FACES. UNFAMILIAR SOUNDS.",
+    "jp": "習作 06「なじみと発見」\n見慣れた顔。聴き慣れない音。",
     "jpChecked": false,
-    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+    "note": "The line is live on the website hero, where the Japanese reads 見慣れた顔、聴き慣れない音。 (comma, not full stop): choose one (D-064). The Japanese study title is a Claude draft"
   },
   "publication": {
     "post": {
@@ -55,6 +100,73 @@
       "date": "2026-12-06T09:50:00.000Z",
       "by": "Claude",
       "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T10:59:01.842Z",
+      "by": "owner",
+      "what": "Imported variation v001 from Krea: Uploaded by the owner 2026-12-06 as the approved master. 928 x 1152 PNG, about half the size of a full Krea download: replace with the full-resolution file"
+    },
+    {
+      "date": "2026-12-06T10:59:01.885Z",
+      "by": "owner",
+      "what": "Master m001 made from variation v001: Owner instruction: approved master for study 06"
+    },
+    {
+      "date": "2026-12-06T10:59:01.917Z",
+      "by": "owner (owner message 2026-12-06: import as the approved master)",
+      "what": "Artwork status: Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T10:59:23.519Z",
+      "by": "Claude",
+      "what": "Concept from the owner (previous concept: “A pattern you know, interrupted by something you don’t. The pleasure of a familiar place that still surprises you.”); symbolism, captions and five planned pieces (all Draft) recorded"
     }
-  ]
+  ],
+  "conceptBy": "owner",
+  "plans": [
+    {
+      "id": "standalone",
+      "format": "post",
+      "title": "Standalone artwork post",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "editorial",
+      "format": "post",
+      "title": "Editorial post",
+      "copy": {
+        "en": "FAMILIAR FACES. UNFAMILIAR SOUNDS.",
+        "jp": "見慣れた顔。聴き慣れない音。",
+        "by": "owner"
+      },
+      "status": "draft",
+      "note": "Two short sentences: in Band each takes its own line (D-052)"
+    },
+    {
+      "id": "carousel",
+      "format": "carousel",
+      "title": "Music discovery carousel",
+      "copy": null,
+      "status": "draft"
+    },
+    {
+      "id": "dj",
+      "format": "post",
+      "title": "Guest DJ announcements",
+      "copy": null,
+      "status": "draft",
+      "note": "Names only once confirmed (event.js); otherwise TBD / TO BE ANNOUNCED / 近日発表"
+    },
+    {
+      "id": "reel",
+      "format": "reel",
+      "title": "Reel: repetition, fragmentation and reconstruction",
+      "copy": null,
+      "status": "draft",
+      "note": "The four rings suit a cut sequence: one ring at a time, then the whole"
+    }
+  ],
+  "resolutionNote": "Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)",
+  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 06 --file prompt.txt"
 }
