@@ -29,7 +29,7 @@ npm run preview                  # http://localhost:8080
 
 ## Hosting (Cloudflare Workers, static assets)
 
-Live at https://the-abstract.vincent-andretta.workers.dev until theabstract.jp is connected.
+Live at https://theabstract.jp (also www.theabstract.jp and the workers.dev fallback). Domain registered at Hostinger, DNS on Cloudflare. hello@theabstract.jp forwards to the owner via Cloudflare Email Routing.
 Every push to `main` deploys automatically through Workers Builds (GitHub connected).
 
 - Build command: empty
