@@ -13,7 +13,7 @@
 
 window.THE_ABSTRACT_COPY = {
   experiment: {
-    en: 'THE ABSTRACT is an experiment in getting people together.',
+    en: 'THE ABSTRACT. is an experiment in getting people together.',
     jp: '人が集まること、 / そのものの実験。',
     status: 'live',
     note: 'Website JP currently repeats the brand name (THE ABSTRACT. は、). See docs/decisions.md D-019.'

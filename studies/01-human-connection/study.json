@@ -6,7 +6,7 @@
   "titleJpStatus": "draft",
   "status": "approved",
   "development": "",
-  "concept": "Three expressive figures spontaneously create artwork together. Their overlapping gestures and shared activity represent human connection through creativity, collaboration and play. The painted staircase references Study 07, establishing a recurring symbolic relationship across the collection. The artwork embodies our original intention for THE ABSTRACT: creating more room for imagination and bringing interesting people together.",
+  "concept": "Three expressive figures spontaneously create artwork together. Their overlapping gestures and shared activity represent human connection through creativity, collaboration and play. The painted staircase references Study 07, establishing a recurring symbolic relationship across the collection. The artwork embodies our original intention for THE ABSTRACT.: creating more room for imagination and bringing interesting people together.",
   "symbolism": [
     {
       "mark": "Red stepped staircase painted on the wall",
@@ -216,6 +216,25 @@
         "source": null,
         "crop": null
       }
+    },
+    {
+      "kind": "carousel",
+      "v": 7,
+      "file": "social/ta-01-human-connection-carousel-v007.png",
+      "date": "2026-12-06",
+      "from": "masters/ta-01-human-connection-master-v002.png",
+      "settings": {
+        "carousel": "launch-v2",
+        "name": "Launch carousel V2 (post 4)",
+        "slide": 2,
+        "of": 6,
+        "source": "masters/ta-01-human-connection-master-v002.png",
+        "crop": {
+          "x": 0,
+          "y": 0.05,
+          "w": 0.5
+        }
+      }
     }
   ],
   "revisions": [
@@ -303,6 +322,11 @@
       "date": "2026-12-06T15:29:03.046Z",
       "by": "dashboard",
       "what": "carousel v006 exported"
+    },
+    {
+      "date": "2026-12-06T15:50:53.577Z",
+      "by": "dashboard",
+      "what": "carousel v007 exported"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -493,7 +517,7 @@
             "align": "left",
             "color": "charcoal",
             "jpScale": 0.42,
-            "en": "THE ABSTRACT is an experiment in getting people together.",
+            "en": "THE ABSTRACT. is an experiment in getting people together.",
             "jp": "人が集まること、そのものの実験。"
           },
           "wordmark": null

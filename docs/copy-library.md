@@ -22,8 +22,8 @@ interior, New York, records, art on walls, exclusivity.
 
 ## Mechanics
 
-- **THE ABSTRACT** is always in capitals. The vermilion full stop belongs to
-  the wordmark; whether it also appears mid-sentence is pending (D-025).
+- **THE ABSTRACT.** is always in capitals and always carries its full stop,
+  mid-sentence included (D-081). The full stop is vermilion in the wordmark.
 - **No em dashes.** Use a full stop, a comma or a line break.
 - **No Oxford commas.** "Music, ideas and a reminder…"
 - Curly apostrophes in published copy (’).
@@ -50,7 +50,7 @@ interior, New York, records, art on walls, exclusivity.
 
 | Key | English | Japanese | Status | Where |
 |---|---|---|---|---|
-| experiment | THE ABSTRACT is an experiment in getting people together. | 人が集まること、そのものの実験。 | live | About lead (site JP currently repeats the brand, D-019) |
+| experiment | THE ABSTRACT. is an experiment in getting people together. | 人が集まること、そのものの実験。 | live | About lead (site JP currently repeats the brand, D-019) |
 | imagination | A little more imagination. A little less convention. | 想像力はもう少し、常識はもう少し控えめに。 | live | About; share image |
 | everybody | Everybody is somebody. Nobody has to be anybody. | 誰もが何者かで、誰も何者かにならなくていい。 | live | **Banner only** |
 | deep | It’s deep, but not that deep. | 深いようで、そこまで深くない。 | live | Banner |
@@ -96,12 +96,12 @@ in the Studies dashboard. All Japanese titles are **drafts**.
 
 | Study | Title | Japanese (draft) | Caption line |
 |---|---|---|---|
-| 01 | Human Connection | 人と人 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. / もう少し自由な発想を。型にはまらずに。 (owner's version, unpublished; JP differs from the About line, D-054) |
+| 01 | Human Connection | 人と人 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. / 想像力はもう少し。/ 常識はもう少し控えめに。 (approved wording D-082; native check pending) |
 | 02 | An Invitation to Come Together | どうぞ、ご一緒に。 | COME AS YOU ARE. / そのままの自分で。 (owner's lines, unpublished; overlaps the 07 proposal, D-061) |
 | 03 | Musical Rhythm and Improvisation | リズムと即興 | OFFBEAT. ON PURPOSE. / わざと、拍をずらして。 (owner's line, approved 2026-12-06, D-079; JP draft) |
 | 04 | Playfulness and Absurdity | 遊びとナンセンス | MAKES PERFECT NONSENSE. / 意味があるようで、ない。 (owner's lines, unpublished) |
 | 05 | Individuality Within a Collective | みんなの中の、ひとり | **Pending** (D-079). Different people. Same room. is a library draft, not approved |
-| 06 | Familiarity and Discovery | なじみと発見 | FAMILIAR FACES. UNFAMILIAR SOUNDS. / 見慣れた顔。聴き慣れない音。 (owner's version, unpublished; JP punctuation differs from the hero, D-064) |
+| 06 | Familiarity and Discovery | なじみと発見 | FAMILIAR FACES. UNFAMILIAR SOUNDS. / 見慣れた顔。/ 聴き慣れない音。 (approved wording D-082; native check pending; the website hero keeps its comma) |
 | 07 | Movement Between Spaces | 空間から空間へ | GOING SOMEWHERE. SORT OF. / どこかへ。たぶん。 (owner's line, approved 2026-12-06, D-079; JP draft) |
 | 08 | Japanese Negative Space | 間 | A LITTLE MORE ROOM. / もう少し、余白を。 (owner's lines, unpublished) |
 | 09 | The Joy of Not Taking Everything Seriously | 真剣になりすぎない、楽しさ | IT’S DEEP, BUT NOT THAT DEEP. / 深いけど、そこまで深くない。 (owner's version, unpublished; JP differs from the banner, D-051) |

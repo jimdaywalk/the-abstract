@@ -141,7 +141,8 @@
         "method": "Block isolated with a refined soft mask; wall behind it reconstructed from this painting's own bare canvas (tone by normalised convolution, weave from a canvas patch); block rotated about its contact point with the banana; banana, wall, annotations and camera still; first and last frames identical.",
         "sequence": "still 0-1.5 s, lean 1.5-3.0, overcorrect 3.0-4.4, near-tip 4.4-4.7 (7 deg), recover and settle 4.7-6.4, still to 8.0",
         "layout": "charcoal 1080x1920, painting plate 880x1100 at 60,250, small wordmark at 60,1392 below it; everything inside the Reels interface-safe area"
-      }
+      },
+      "chosen": "D-083: the chosen version (silent)"
     },
     {
       "date": "2026-12-06",
@@ -227,6 +228,11 @@
       "date": "2026-12-06T15:33:10.525Z",
       "by": "Claude",
       "what": "reel v002 rendered"
+    },
+    {
+      "date": "2026-12-06T15:51:11.721Z",
+      "by": "Owner",
+      "what": "Balance Reel: silent version (reel v001) chosen (D-083); still Draft"
     }
   ],
   "conceptBy": "owner",

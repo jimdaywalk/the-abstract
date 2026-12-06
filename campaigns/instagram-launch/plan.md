@@ -47,16 +47,16 @@ the caption.
 | Piece | English | Japanese | Status |
 |---|---|---|---|
 | 02 | COME AS YOU ARE. | そのままの自分で。 | Owner's line; JP not yet checked |
-| 01 slide 2 | THE ABSTRACT is an experiment in getting people together. | 人が集まること、そのものの実験。 | Live line. Pending: D-025, D-019 |
-| 01 slide 4 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. | 想像力はもう少し。 / 常識はもう少し控えめに。 | Owner-supplied draft; D-054 stays pending |
+| 01 slide 2 | THE ABSTRACT. is an experiment in getting people together. | 人が集まること、そのものの実験。 | Live line; full stop per D-081. Pending: D-019 |
+| 01 slide 4 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. | 想像力はもう少し。 / 常識はもう少し控えめに。 | Wording approved (D-082); native check pending |
 | 01 slide 6 | Old friends. New friends. | 昔からの仲間も、はじめましても。 | Live line. NEXT GATHERING: TBA and MADE IN TOKYO removed |
-| 06 | FAMILIAR FACES. / UNFAMILIAR SOUNDS. | 見慣れた顔。 / 聴き慣れない音。 | Owner's draft; D-064 stays pending |
+| 06 | FAMILIAR FACES. / UNFAMILIAR SOUNDS. | 見慣れた顔。 / 聴き慣れない音。 | Wording approved (D-082); native check pending |
 
 ## 04 Balance Reel (prototype)
 
 Two Draft files in `studies/04-playfulness-and-absurdity/motion/` (not
-committed, D-047): `reel-v001.mp4` silent, `reel-v002.mp4` with one wooden
-knock at the near-tip. 1080 × 1920, 30 fps, 8 s, H.264 and AAC.
+committed, D-047): `reel-v001.mp4` silent, **the chosen version (D-083)**,
+and `reel-v002.mp4` with one wooden knock at the near-tip, kept as a Draft. 1080 × 1920, 30 fps, 8 s, H.264 and AAC.
 
 - **Only the block moves.** It rotates about its contact point with the
   banana. The banana, the wall, the painted words and the camera stay still.
@@ -94,7 +94,5 @@ The six exports are Draft derivatives `social/…-carousel-v001` to `v006.png`.
 ## Open before anything is posted
 
 - Native-speaker check of every Japanese line, captions included (D-027).
-- D-054 (01 Japanese) and D-064 (06 Japanese): the owner confirms.
 - 02: final originality review of the mask-like face.
-- 04: review the Reel and choose silent or knock.
 - The Krea commercial licence (D-032) and the profile icon (D-022).
