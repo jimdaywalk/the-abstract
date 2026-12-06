@@ -120,6 +120,11 @@
       "date": "2026-12-06T13:46:14.350Z",
       "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
       "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T14:23:40.425Z",
+      "by": "Owner",
+      "what": "Image-model generation prompt added as historical record (g2), separate from the session prompt (g1)"
     }
   ],
   "provenance": {
@@ -132,7 +137,7 @@
     },
     "promptRecovery": "complete",
     "masterPrompt": "likely",
-    "masterPromptNote": "The session says four works were ready and selects none. The master is matched by content.",
+    "masterPromptNote": "The session says four works were ready and selects none; the master is matched by content. Two historical prompts are recorded: the original creative session prompt (g1) and the image-model generation prompt (g2), reportedly used for all four variations. Neither is confirmed as the prompt behind the master file.",
     "masterVerification": {
       "status": "content-match",
       "date": "2026-12-06",
@@ -218,13 +223,45 @@
         "reuse": false,
         "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
         "recorded": "2026-12-06",
-        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt."
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt.",
+        "label": "original creative session prompt"
+      },
+      {
+        "id": "g2",
+        "kind": "generation",
+        "label": "image-model generation prompt",
+        "status": "historical",
+        "provenance": "owner-retrieved",
+        "verbatim": true,
+        "recordHeading": "Image-model generation prompt (retrieved directly from the Krea conversation)",
+        "session": "NYC Neo-Expressionism",
+        "tool": "Krea",
+        "text": "A wholly original raw downtown New York neo-expressionist painting, 1982: five non-identical symbols share one canvas as equals, arranged in a loose central knot whose overlapping gestures loop, interrupt, and reconnect. The signs are a fragmented anatomical drawing, an irregular human silhouette, an ambiguous mask, a spontaneous charcoal figure, and an abstract painted form. Each has its own distinct personality and visual grammar; none is a leader, and the composition is not a group portrait. Taxi yellow and heavy charcoal black dominate; selective cadmium red and cobalt blue cut across exposed off-white linen. Thick acrylic impasto, aggressive oil stick, confident brushwork, spontaneous visual corrections, rough annotations, crossed-out marks, and torn-paper collage seams. The surface evokes underground artist collectives and the cut-and-remix logic of Brooklyn hip-hop sampling: fragments borrow, collide, repeat, and transform. Raw, mischievous, socially intelligent; fresh rather than artificially aged. No legible text, title, signature, logo, cute characters, identical primary-colored people, or excessive scratching.",
+        "negative": null,
+        "negativeNote": "No separate negative prompt supplied. Avoidance constraints written inside the prompt are listed as embedded constraints; no separate negative prompt has been created.",
+        "embeddedConstraints": [
+          "No legible text, title, signature, logo, cute characters, identical primary-colored people, or excessive scratching."
+        ],
+        "embeddedConstraintsNote": "Sentences inside the prompt that begin with Avoid, No or Do not, copied verbatim. They are part of the prompt, not a separate negative prompt.",
+        "rejectedDevices": [
+          "a named city and borough (current rule: no New York, no named places or artists in prompts)",
+          "crossed-out marks (signature device, design-system §6)",
+          "a mask (signature device, design-system §6)"
+        ],
+        "reuse": false,
+        "reuseNote": "Historical prompt, kept verbatim for documentation. Uses devices the current brand rules reject: do not use for new generations.",
+        "usedFor": "Reportedly all four original generated variations (owner)",
+        "associationNote": "Unverified. Reportedly used for all four variations; the exact association with the selected master (krea-c24f638f) is not confirmed.",
+        "evidence": "studies/provenance/krea-05-image-model-prompt-2026-12-06.md",
+        "evidenceSha256": "328dfbcf730792c4d881b405b1dce81dde6e57d5bf8c5db16c95c14c46a3406c",
+        "recorded": "2026-12-06"
       }
     ],
     "refinement": [],
     "discrepancies": [
       "The session lists krea-bf9bc794 (07) and krea-0fef7401 (01), probably uploaded technique references",
-      "The earlier 02 masters m001 and m002 (archived) are this painting; 02 now has its own (D-074)"
+      "The earlier 02 masters m001 and m002 (archived) are this painting; 02 now has its own (D-074)",
+      "Image-model prompt g2 reportedly produced all four variations; which variation became the master is unverified"
     ],
     "identification": {
       "status": "provisional",

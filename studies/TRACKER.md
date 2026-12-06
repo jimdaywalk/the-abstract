@@ -45,6 +45,7 @@ Strong unused generations kept for future campaigns (`studies/supplementary/`), 
 - 04: The prompt that produced the refined source painting is unknown
 - 05: The session lists krea-bf9bc794 (07) and krea-0fef7401 (01), probably uploaded technique references
 - 05: The earlier 02 masters m001 and m002 (archived) are this painting; 02 now has its own (D-074)
+- 05: Image-model prompt g2 reportedly produced all four variations; which variation became the master is unverified
 - 06: Master m001 is 928 x 1152, about half the size of a full Krea download (1824 x 2288). Exports upscale it (post x1.2, story and reel x1.7). Send the full-resolution file: it becomes v002, and on your word master m002 (m001 archived)
 - 06: Master 928 × 1152: no upscale yet
 - 06: IMG_2551.jpeg (named by the owner as 06) has not been received; the library still holds only the 928 × 1152 master

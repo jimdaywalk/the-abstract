@@ -371,11 +371,13 @@ function Provenance({ s }) {
   if (!p) return null;
   const Hist = ({ q }) => (
     <div className="st-prompt st-hist">
-      <header><b>{q.id}</b> {q.kind} · {q.session} · <em className="chip c-draft">historical, do not reuse</em>{q.sharedFrom ? ` · from study ${q.sharedFrom} (unconfirmed)` : ''}</header>
+      <header><b>{q.id}</b> {q.label || q.kind} · {q.session} · <em className="chip c-draft">historical, do not reuse</em>{q.sharedFrom ? ` · from study ${q.sharedFrom} (unconfirmed)` : ''}</header>
       <p className="mono">{q.text}</p>
       <p className="hint">Separate negative prompt: none retained. Embedded constraints: {q.embeddedConstraints?.length ? q.embeddedConstraints.join(' ') : 'none'}</p>
       {q.rejectedDevices?.length > 0 && <p className="hint">Uses devices the current rules reject: {q.rejectedDevices.join('; ')}.</p>}
       {q.outcome && <p className="hint">Outcome: {q.outcome}</p>}
+      {q.associationNote && <p className="hint">Association with the master: {q.associationNote}</p>}
+      {q.evidence && <p className="hint">Evidence: {q.evidence}</p>}
     </div>
   );
   return (

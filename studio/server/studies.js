@@ -343,6 +343,13 @@ export function verify() {
     for (const m of s.masters || []) { const f = path.join(STUDIES, s.dir, m.file); if (!fs.existsSync(f)) problems.push(`${s.number} missing ${m.file}`); else if (sha256(f) !== m.sha256) problems.push(`${s.number} changed ${m.file}`); }
     const ev = s.provenance?.evidence;
     if (ev) { const f = path.join(ROOT, ev); if (!fs.existsSync(f)) problems.push(`${s.number} missing evidence ${ev}`); else if (sha256(f) !== s.provenance.evidenceSha256) problems.push(`${s.number} evidence changed ${ev}`); }
+    /* a prompt entry can carry its own evidence file (e.g. 05's image-model prompt) */
+    for (const q of [...(s.provenance?.generation || []), ...(s.provenance?.refinement || [])]) {
+      if (!q.evidence) continue;
+      const f = path.join(ROOT, q.evidence);
+      if (!fs.existsSync(f)) problems.push(`${s.number} missing evidence ${q.evidence}`);
+      else if (sha256(f) !== q.evidenceSha256) problems.push(`${s.number} evidence changed ${q.evidence}`);
+    }
   }
   return problems;
 }
