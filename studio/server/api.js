@@ -9,6 +9,11 @@
      POST /api/render           start a PNG or MP4 render (Remotion)
      GET  /api/render/:id       render progress
      GET  /files/:name          finished renders in exports/studio/
+   Social (Plates, social/):
+     GET  /api/social           campaign.json + approved designs
+     POST /api/social/approve   save an approved design -> social/approved/
+     POST /api/social/export    write an exported PNG -> exports/social/
+     GET  /social-art/:file     the untouched originals (read only)
    ================================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,6 +27,16 @@ const EVENT_FILE = path.join(ROOT, 'public', 'event.js');
 const TOKENS_FILE = path.join(ROOT, 'public', 'assets', 'brand', 'tokens.css');
 const LIBRARY = path.join(STUDIO, 'library');
 const OUT = path.join(ROOT, 'exports', 'studio');
+const SOCIAL = path.join(ROOT, 'social');
+const APPROVED = path.join(SOCIAL, 'approved');
+const SOCIAL_OUT = path.join(ROOT, 'exports', 'social');
+
+function listApproved() {
+  if (!fs.existsSync(APPROVED)) return [];
+  return fs.readdirSync(APPROVED).filter((f) => f.endsWith('.json')).map((file) => {
+    try { return { file, ...JSON.parse(fs.readFileSync(path.join(APPROVED, file), 'utf8')) }; } catch { return null; }
+  }).filter(Boolean).sort((a, b) => (b.savedAt || '').localeCompare(a.savedAt || ''));
+}
 
 function readEvent() {
   const sandbox = { window: {} };
@@ -100,6 +115,34 @@ export default function studioApi() {
         try {
           if (url.pathname === '/api/state' && req.method === 'GET') {
             return json(res, 200, { event: readEvent(), tokens: fs.readFileSync(TOKENS_FILE, 'utf8'), library: listLibrary() });
+          }
+          if (url.pathname === '/api/social' && req.method === 'GET') {
+            const campaign = JSON.parse(fs.readFileSync(path.join(SOCIAL, 'campaign.json'), 'utf8'));
+            return json(res, 200, { campaign, approved: listApproved(), tokens: fs.readFileSync(TOKENS_FILE, 'utf8') });
+          }
+          if (url.pathname === '/api/social/approve' && req.method === 'POST') {
+            const { design, format, note } = await body(req);
+            fs.mkdirSync(APPROVED, { recursive: true });
+            const stamp = new Date().toISOString();
+            const file = `${slug(design.id + '-' + (design.title || 'plate'))}-${stamp.slice(0, 19).replace(/[:T]/g, '-')}.json`;
+            fs.writeFileSync(path.join(APPROVED, file), JSON.stringify({ savedAt: stamp, format, note: note || '', design }, null, 2) + '\n');
+            return json(res, 200, { file, approved: listApproved() });
+          }
+          if (url.pathname === '/api/social/export' && req.method === 'POST') {
+            const { name, data } = await body(req);
+            const m = /^data:image\/png;base64,(.+)$/.exec(data || '');
+            if (!m) return json(res, 400, { error: 'expected a PNG data URL' });
+            fs.mkdirSync(SOCIAL_OUT, { recursive: true });
+            const file = slug(name) + '.png';
+            fs.writeFileSync(path.join(SOCIAL_OUT, file), Buffer.from(m[1], 'base64'));
+            return json(res, 200, { file, path: 'exports/social/' + file });
+          }
+          const art = url.pathname.match(/^\/social-art\/([\w.-]+\.png)$/);
+          if (art) {
+            const p = path.join(SOCIAL, 'originals', art[1]);
+            if (!fs.existsSync(p)) { res.statusCode = 404; return res.end('not found'); }
+            res.setHeader('Content-Type', 'image/png');
+            return fs.createReadStream(p).pipe(res);
           }
           if (url.pathname === '/api/library' && req.method === 'POST') {
             const { name, doc, note, tags } = await body(req);

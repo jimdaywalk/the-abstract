@@ -125,6 +125,17 @@ cd studio && npm install && npm run studio
 New brand compositions in `brand/compositions.js` reach the studio with
 `npm run import-brand` (inside `studio/`).
 
+## 7c. Social posts (PLATES)
+
+`cd studio && npm run plates`. The nine artworks as Instagram plates: see
+`social/README.md` and `social/campaign.md`.
+
+1. **Grid:** check the order in the 3:4 profile crop; drag to reorder.
+2. **Edit:** adjust copy, type, placement, ground, branding, in 4:5 and 9:16.
+3. **Approved → Approve this plate** when it is right.
+4. **Export → PNG 1080 × 1350** (and the 9:16 story). Copy the caption.
+5. Publish from the bottom-right of the grid to the top-left.
+
 ## 8. Before anything goes public
 
 The brief's questions (§20), plus the practical ones:

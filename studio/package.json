@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "studio": "vite --host 127.0.0.1 --port 5173 --open",
+    "plates": "vite --host 127.0.0.1 --port 5173 --open /social.html",
     "dev": "vite --host 127.0.0.1 --port 5173",
     "import-brand": "node scripts/import-brand.mjs"
   },

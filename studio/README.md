@@ -12,6 +12,9 @@ npm install            # once
 npm run studio         # opens http://127.0.0.1:5173
 ```
 
+Also in this app: **PLATES**, the social editor for the Krea artworks
+(`npm run plates`, http://127.0.0.1:5173/social.html). See `social/README.md`.
+
 ## What it does
 
 | | |

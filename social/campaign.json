@@ -1,0 +1,604 @@
+{
+  "name": "Plates",
+  "nameJp": "図版",
+  "about": "Nine artworks published as numbered plates, like the pages of an independent arts publication. Three approaches: pure artwork, typography that lives inside the artwork, and editorial statements in English and Japanese. See social/campaign.md.",
+  "approaches": {
+    "pure": "Pure artwork",
+    "type": "Type in the work",
+    "editorial": "Editorial statement"
+  },
+  "order": [
+    "07",
+    "09",
+    "08",
+    "05",
+    "01",
+    "03",
+    "04",
+    "06",
+    "02"
+  ],
+  "artworks": {
+    "01": {
+      "file": "the-abstract-01-human-connection.png",
+      "theme": "Human connection",
+      "title": "Between",
+      "titleJp": "あいだ",
+      "strength": 3,
+      "fit": 2,
+      "status": "use with care",
+      "read": "Two profiles leaning in, a pale disc in the gap between them. Warm and legible, but figurative: it shows people where the brand shows ideas, and the stylised faces have the familiar look of AI editorial illustration.",
+      "bestUse": "A single plate about friendship, framed small on charcoal so it reads as one page of a publication rather than a poster.",
+      "risks": [
+        "Faces push the brand toward personalities (brief §01)",
+        "Generic AI illustration look",
+        "Ivory ground is lighter than the token ivory"
+      ]
+    },
+    "02": {
+      "file": "the-abstract-02-invitation.png",
+      "theme": "Invitation",
+      "title": "Come Up",
+      "titleJp": "上がって、どうぞ。",
+      "strength": 2,
+      "fit": 2,
+      "status": "hold",
+      "read": "A white monolith with a red disc, raised on steps. The red disc on a white field reads as the Japanese flag, and the plinth feels solemn, like an altar. Both work against the brief.",
+      "bestUse": "Cropped close on the steps only, without text: the flag disappears and an invitation to climb remains. Otherwise hold.",
+      "risks": [
+        "Flag imagery and Japan cliché (brief §06)",
+        "Solemn, monumental tone",
+        "Modelled 3D shading instead of flat colour"
+      ]
+    },
+    "03": {
+      "file": "the-abstract-03-rhythm.png",
+      "theme": "Rhythm",
+      "title": "Off-Beat",
+      "titleJp": "裏拍",
+      "strength": 4,
+      "fit": 4,
+      "status": "preferred",
+      "read": "Diagonal bars cut across concentric arcs, one ochre square landing between them. Strong momentum and the clearest picture of syncopation in the set.",
+      "bestUse": "Music announcements. Type can run along the bars, so the words ride the rhythm instead of sitting on top of it.",
+      "risks": [
+        "Concentric arcs can read as record grooves (brief avoids records)",
+        "Violet ground is outside the palette",
+        "Echo of Suprematism: keep the type contemporary"
+      ]
+    },
+    "04": {
+      "file": "the-abstract-04-playfulness.png",
+      "theme": "Playfulness",
+      "title": "Any Minute Now",
+      "titleJp": "そろそろ。",
+      "strength": 3,
+      "fit": 3,
+      "status": "secondary",
+      "read": "A ball balanced at the top of a staircase beside an arch. Suspense and humour, and the stoop is there, but the perspective and shading make it a familiar surreal-architecture image.",
+      "bestUse": "A teaser: something is about to happen, nobody says when.",
+      "risks": [
+        "Modelled 3D and perspective rather than flat planes",
+        "A widely seen AI aesthetic (stairs, arch, sphere)"
+      ]
+    },
+    "05": {
+      "file": "the-abstract-05-individuality.png",
+      "theme": "Individuality",
+      "title": "Odd Ones In",
+      "titleJp": "みんな、ちがう形。",
+      "strength": 4,
+      "fit": 4,
+      "status": "preferred",
+      "read": "Five shapes, none alike, ring an empty dark centre. They only make the circle together. The brand's idea in one image.",
+      "bestUse": "The statement post. The dark space in the middle is a room, so the words go inside it.",
+      "risks": [
+        "Soft, rounded edges where the brand prefers hard ones"
+      ]
+    },
+    "06": {
+      "file": "the-abstract-06-discovery.png",
+      "theme": "Discovery",
+      "title": "Somewhere",
+      "titleJp": "どこか",
+      "strength": 3,
+      "fit": 2,
+      "status": "use with care",
+      "read": "A brick path winds to a lit doorway with a small sun inside. Inviting, but the path recalls the yellow brick road and the glowing door is a common metaphor.",
+      "bestUse": "A story, paired with the live line “Somewhere you’ve never been before.”",
+      "risks": [
+        "Wizard of Oz echo",
+        "Door-of-light cliché",
+        "Illustrative rather than abstract"
+      ]
+    },
+    "07": {
+      "file": "the-abstract-07-movement.png",
+      "theme": "Movement",
+      "title": "Halfway",
+      "titleJp": "途中",
+      "strength": 5,
+      "fit": 5,
+      "status": "key visual",
+      "read": "A red staircase climbs across the horizon from a black full stop to the sky; an ochre dot sits exactly on the line between the two worlds. Flat, hard-edged, the stoop and the full stop together. The strongest piece and the closest to the identity.",
+      "bestUse": "The campaign's key visual and the top-left of the grid. Publish it without a single word.",
+      "risks": [
+        "Blue leans violet against the indigo token (subtle)"
+      ]
+    },
+    "08": {
+      "file": "the-abstract-08-negative-space.png",
+      "theme": "Negative space",
+      "title": "Room to Breathe",
+      "titleJp": "間",
+      "strength": 4,
+      "fit": 5,
+      "status": "preferred",
+      "read": "Almost nothing: the edge of a ring, a disc leaving the frame, a step in the corner, a small square at the foot. Ma, made visible. Confident enough to leave the middle empty.",
+      "bestUse": "A quiet joke about the empty space, set tiny, so the space still wins.",
+      "risks": [
+        "Ground is a cooler, lighter ivory than the token"
+      ]
+    },
+    "09": {
+      "file": "the-abstract-09-not-too-serious.png",
+      "theme": "Not too serious",
+      "title": "Small Attractions",
+      "titleJp": "ささやかな引力",
+      "strength": 5,
+      "fit": 4,
+      "status": "preferred",
+      "read": "A magnet, a ball, a wedge and two paper squares caught mid-tumble. Playful, a little absurd, unmistakably about attraction. The voice of the brand in a picture.",
+      "bestUse": "The editorial post for “It’s deep, but not that deep.” and the profile's lightest moment.",
+      "risks": [
+        "Magnet red is brighter than vermilion",
+        "The wedge has 3D shading"
+      ]
+    }
+  },
+  "designs": [
+    {
+      "id": "07",
+      "artwork": "07",
+      "approach": "pure",
+      "bg": "ivory",
+      "branding": false,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "hidden": true,
+          "style": "label",
+          "en": "PL. 07 Halfway",
+          "jp": "",
+          "size": 17,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 64,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 07. Halfway.",
+        "jp": "図版 07「途中」"
+      }
+    },
+    {
+      "id": "09",
+      "artwork": "09",
+      "approach": "editorial",
+      "bg": "charcoal",
+      "branding": true,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "header",
+          "size": 30,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 64
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 09",
+          "jp": "",
+          "size": 16,
+          "align": "right",
+          "color": "ivory",
+          "x": 1016,
+          "y": 72,
+          "width": 300
+        },
+        {
+          "id": "line",
+          "type": "text",
+          "style": "statement",
+          "en": "It’s deep, but not that deep.",
+          "jp": "深いようで、 / そこまで深くない。",
+          "size": 64,
+          "align": "right",
+          "color": "ivory",
+          "x": 1016,
+          "y": 1010,
+          "width": 470,
+          "jpScale": 0.38,
+          "stop": true
+        }
+      ],
+      "caption": {
+        "en": "Plate 09. Small attractions.",
+        "jp": "図版 09「ささやかな引力」"
+      }
+    },
+    {
+      "id": "08",
+      "artwork": "08",
+      "approach": "type",
+      "bg": "ivory",
+      "branding": true,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "aside",
+          "type": "text",
+          "style": "mono",
+          "en": "(this space is left open on purpose)",
+          "jp": "（この余白は、わざとです。）",
+          "size": 22,
+          "align": "center",
+          "color": "charcoal",
+          "x": 470,
+          "y": 452,
+          "width": 520,
+          "jpScale": 0.86,
+          "jpGap": 10
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "THE ABSTRACT / PL. 08",
+          "jp": "",
+          "size": 15,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 72,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 08. Room to breathe.",
+        "jp": "図版 08「間」"
+      }
+    },
+    {
+      "id": "05",
+      "artwork": "05",
+      "approach": "type",
+      "bg": "indigo",
+      "branding": true,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "statement",
+          "en": "Different people.\nSame room.",
+          "jp": "ちがう人たち、 / 同じ部屋。",
+          "size": 42,
+          "align": "center",
+          "color": "ivory",
+          "x": 560,
+          "y": 700,
+          "width": 400,
+          "jpScale": 0.42,
+          "stop": true
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "line",
+          "size": 34,
+          "align": "center",
+          "color": "ivory",
+          "x": 540,
+          "y": 1232,
+          "story": {
+            "x": 540,
+            "y": 290
+          }
+        }
+      ],
+      "caption": {
+        "en": "Plate 05. Odd ones in.",
+        "jp": "図版 05「みんな、ちがう形。」"
+      }
+    },
+    {
+      "id": "01",
+      "artwork": "01",
+      "approach": "editorial",
+      "bg": "charcoal",
+      "branding": true,
+      "storyFit": "plate",
+      "art": {
+        "x": 230,
+        "y": 96,
+        "s": 620
+      },
+      "items": [
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "PL. 01",
+          "jp": "",
+          "size": 15,
+          "align": "left",
+          "color": "ochre",
+          "x": 230,
+          "y": 900,
+          "width": 300
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "style": "statement",
+          "en": "Old friends. New friends.",
+          "jp": "昔からの仲間も、 / はじめましても。",
+          "size": 52,
+          "align": "left",
+          "color": "ivory",
+          "x": 230,
+          "y": 940,
+          "width": 640,
+          "jpScale": 0.4
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "header",
+          "size": 22,
+          "align": "right",
+          "color": "ivory",
+          "x": 850,
+          "y": 1236
+        }
+      ],
+      "caption": {
+        "en": "Plate 01. Between.",
+        "jp": "図版 01「あいだ」"
+      }
+    },
+    {
+      "id": "03",
+      "artwork": "03",
+      "approach": "type",
+      "bg": "indigo",
+      "branding": true,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "ride",
+          "type": "text",
+          "style": "label",
+          "en": "Familiar faces. Unfamiliar sounds.",
+          "jp": "",
+          "size": 24,
+          "tracking": 0.22,
+          "align": "left",
+          "color": "ivory",
+          "x": 532,
+          "y": 1135,
+          "rot": -63.7,
+          "width": 1400
+        },
+        {
+          "id": "jp",
+          "type": "text",
+          "style": "regular",
+          "en": "",
+          "jp": "見慣れた顔、 / 聴き慣れない音。",
+          "size": 30,
+          "jpScale": 1,
+          "jpWeight": 500,
+          "vertical": true,
+          "align": "left",
+          "color": "ivory",
+          "x": 960,
+          "y": 820
+        },
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "style": "label",
+          "en": "THE ABSTRACT / PL. 03",
+          "jp": "",
+          "size": 15,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 72,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 03. Off-beat.",
+        "jp": "図版 03「裏拍」"
+      }
+    },
+    {
+      "id": "04",
+      "artwork": "04",
+      "approach": "editorial",
+      "bg": "charcoal",
+      "branding": true,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "display",
+          "en": "Any minute now.",
+          "jp": "そろそろ。",
+          "size": 112,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1080,
+          "width": 980,
+          "jpScale": 0.26,
+          "stop": true,
+          "story": {
+            "x": 64,
+            "y": 1370
+          }
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "header",
+          "size": 26,
+          "align": "right",
+          "color": "ivory",
+          "x": 1016,
+          "y": 1258,
+          "story": {
+            "x": 1016,
+            "y": 1548
+          }
+        }
+      ],
+      "caption": {
+        "en": "Plate 04. Any minute now.",
+        "jp": "図版 04「そろそろ。」"
+      }
+    },
+    {
+      "id": "06",
+      "artwork": "06",
+      "approach": "editorial",
+      "bg": "charcoal",
+      "branding": true,
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": [
+        {
+          "id": "line",
+          "type": "text",
+          "style": "lead",
+          "en": "Somewhere you’ve never been before.",
+          "jp": "まだ誰も知らない、 / どこかの夜へ。",
+          "size": 44,
+          "align": "left",
+          "color": "ivory",
+          "x": 640,
+          "y": 170,
+          "width": 380,
+          "jpScale": 0.44
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "brand": true,
+          "lockup": "header",
+          "size": 28,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1250,
+          "story": {
+            "x": 64,
+            "y": 1540
+          }
+        }
+      ],
+      "caption": {
+        "en": "Plate 06. Somewhere.",
+        "jp": "図版 06「どこか」"
+      }
+    },
+    {
+      "id": "02",
+      "artwork": "02",
+      "approach": "pure",
+      "bg": "charcoal",
+      "branding": false,
+      "art": {
+        "x": 0,
+        "y": 448,
+        "s": 1080,
+        "clip": [
+          0.662,
+          1
+        ]
+      },
+      "items": [
+        {
+          "id": "folio",
+          "type": "text",
+          "brand": true,
+          "hidden": true,
+          "style": "label",
+          "en": "PL. 02 Come up",
+          "jp": "",
+          "size": 16,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 64,
+          "width": 600
+        }
+      ],
+      "caption": {
+        "en": "Plate 02. Come up.",
+        "jp": "図版 02「上がって、どうぞ。」"
+      },
+      "storyFit": "plate"
+    }
+  ]
+}

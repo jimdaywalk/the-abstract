@@ -104,6 +104,10 @@ tools/render.js         renders templates to PNG / MP4 / SVG (Playwright, ffmpeg
 studio/                 private creative studio (React + SVG + Remotion), local only,
                         never deployed. See studio/README.md
   library/              approved compositions saved as JSON templates
+social/                 social workspace: PLATES (npm run plates in studio/)
+  originals/            Krea artworks, NEVER modified (SHA256SUMS)
+  campaign.json/.md     plate designs, editorial approach, grid order
+  approved/             approved plate designs (JSON)
 docs/                   brief, design system, copy, decisions, opportunities, workflows
 campaigns/              one folder per gathering: brief, plan, retrospective
 assets/                 masters: photography, print, video, audio (never published)
@@ -120,5 +124,6 @@ node tools/render.js set                         # full announcement set for eve
 node tools/render.js announce --format story --comp stoop
 node tools/render.js loop --format story --line event
 cd studio && npm install && npm run studio       # the creative studio, 127.0.0.1:5173
+cd studio && npm run plates                      # social plates editor (Instagram grid, PNG export)
 ```
 See `docs/workflows.md` for everything else.

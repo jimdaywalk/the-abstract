@@ -30,6 +30,8 @@ Statuses: **Approved** · **Pending** (needs owner) · **Rejected** (do not re-s
 | D-015 | 2026-12-06 | The blue banner scrolls continuously; every phrase uses identical typography; current phrases are "Everybody is somebody. Nobody has to be anybody." and "It’s deep, but not that deep." | Brief §11, §15 | Brief |
 | D-028 | 2026-12-06 | Private creative studio in `studio/` (React, Vite, SVG, Remotion). Runs only on the owner's computer at 127.0.0.1; never deployed, no login page, no admin route on the website | Owner request: keep admin tools away from visitors. Not hosted even behind a password, so there is nothing to attack | Owner request |
 | D-029 | 2026-12-06 | Studio generator: ideas from the brief's symbol vocabulary as rule sets, best of 80 drafts by a balance score; seeded so any result can be recalled; locked shapes survive. Templates open live (current `event.js`) and can be "riffed" | Owner: a creative instrument, not repetitive template artwork | Owner request |
+| D-034 | 2026-12-06 | Social workspace `social/` and the PLATES editor (`npm run plates`): nine Krea artworks published as numbered plates. Originals kept untouched and read-only with checksums. Local only, never deployed | Owner request: an independent arts publication, separate from the website | Owner request |
+| D-035 | 2026-12-06 | 07 Movement, 08 Negative Space, 09 Not Too Serious, 05 Individuality and 03 Rhythm are the reference set for future content. Three approaches: pure artwork, type in the work, editorial statements; no repeated logo-and-text template | Owner preference; also the five strongest in the review (`social/review.md`) | Owner |
 
 ## Pending (needs the owner)
 
@@ -49,6 +51,10 @@ Statuses: **Approved** · **Pending** (needs owner) · **Rejected** (do not re-s
 | D-027 | 2026-12-06 | Japanese drafted by Claude (e.g. "ちがう人たち、同じ部屋。") | A native speaker reviews every `draft` line in `brand/copy.js` before publishing |
 | D-030 | 2026-12-06 | Remotion (studio video) is free for individuals and companies of up to 3 people; bigger companies need a paid company licence | Confirm who owns THE ABSTRACT and how many people it employs. If more than 3, buy the licence before using studio video commercially, or ask for an ffmpeg-only renderer instead |
 | D-031 | 2026-12-06 | Studio motion modes Assemble, Register, Rhythm and Build are for social video only | Keep them off the website: the site's artwork moves only with scroll (brief) |
+| D-032 | 2026-12-06 | The brief's avoid list includes an “AI-generated look”, and the Krea images are AI-generated. Also: does the Krea plan used allow commercial use? | Publish the flat, graphic five (07, 08, 09, 05, 03), which don't show it. Use 01, 04 and 06 sparingly. Confirm the licence before posting |
+| D-033 | 2026-12-06 | The Krea artworks drift from the palette (lighter ivory, violet blues, orange ochre) | Fine for this campaign: type, grounds and wordmark use the tokens exactly. For a long-running series, regenerate with hex values in the prompt or redraw the preferred five as vectors |
+| D-036 | 2026-12-06 | 02 Invitation shows a red disc on white (flag) | Hold. If used, only the cropped steps, without text (as set up in PLATES) |
+| D-037 | 2026-12-06 | New Japanese in PLATES: plate titles, 「（この余白は、わざとです。）」, 「そろそろ。」, 「上がって、どうぞ。」 | Native-speaker review before posting (as D-027) |
 
 ## Rejected (do not suggest again)
 
