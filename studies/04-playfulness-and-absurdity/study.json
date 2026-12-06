@@ -4,13 +4,58 @@
   "title": "Playfulness and Absurdity",
   "titleJp": "遊びとナンセンス",
   "titleJpStatus": "draft",
-  "status": "draft",
-  "development": "In development",
-  "concept": "Something enormous balanced on something tiny, and nobody minds. Absurd enough to make you smile, never a joke at anyone’s expense.",
-  "symbolism": [],
-  "master": null,
-  "masters": [],
-  "versions": [],
+  "status": "approved",
+  "development": "",
+  "concept": "An impossibly heavy black block balances on a tiny yellow banana. Handwritten annotations undermine the apparent seriousness of the composition. The work combines pop-art irreverence, downtown neo-expressionism and Japanese spatial restraint. It embodies our philosophy of taking creativity seriously without taking ourselves too seriously.",
+  "symbolism": [
+    {
+      "mark": "A huge charcoal-black block, tilted, all weight and no explanation",
+      "meaning": "Seriousness: the heavy, important thing"
+    },
+    {
+      "mark": "A small yellow banana holding it up",
+      "meaning": "Play carries the weight. The joke is load-bearing"
+    },
+    {
+      "mark": "“VERY IMPORTANT.” with IMPORTANT struck through in red",
+      "meaning": "The painting correcting itself: importance cancelled, “very” left hanging"
+    },
+    {
+      "mark": "“NOTHING SERIOUS.” and “DO NOT OVERTHINK.” in small capitals",
+      "meaning": "Instructions that undercut the image, quietly, in the corners"
+    },
+    {
+      "mark": "Most of the canvas left empty around the block",
+      "meaning": "Japanese restraint: the absurd thing is given room, not crowded with jokes"
+    },
+    {
+      "mark": "Red smears at the block’s edges",
+      "meaning": "Friction: the moment just before it tips"
+    }
+  ],
+  "master": "masters/ta-04-playfulness-and-absurdity-master-v001.webp",
+  "masters": [
+    {
+      "m": 1,
+      "file": "masters/ta-04-playfulness-and-absurdity-master-v001.webp",
+      "from": 1,
+      "date": "2026-12-06",
+      "sha256": "0d0eb4efedee9f2b9ed839c9ba2d4d906545445dcf2e35a0ece45e1c08814135",
+      "note": "Owner instruction: final approved master for study 04 (no earlier versions to archive)"
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "file": "variations/ta-04-playfulness-and-absurdity-v001.webp",
+      "date": "2026-12-06",
+      "source": "Krea (owner upload, WebP)",
+      "sourceName": "IMG_2527.webp",
+      "sha256": "0d0eb4efedee9f2b9ed839c9ba2d4d906545445dcf2e35a0ece45e1c08814135",
+      "prompt": null,
+      "note": "Uploaded by the owner 2026-12-06 as the final approved master (IMG_2527.webp). A compressed WebP, not the full-resolution file"
+    }
+  ],
   "references": [],
   "prompts": [
     {
@@ -26,10 +71,10 @@
     }
   ],
   "captions": {
-    "en": "Study 04. Playfulness and absurdity.\nA little more imagination. A little less convention.",
-    "jp": "習作 04「遊びとナンセンス」\n想像力はもう少し、常識はもう少し控えめに。",
+    "en": "Study 04. Playfulness and absurdity.\nMAKES PERFECT NONSENSE.",
+    "jp": "習作 04「遊びとナンセンス」\n意味があるようで、ない。",
     "jpChecked": false,
-    "note": "Lines from docs/copy-library.md where possible; Japanese titles are drafts"
+    "note": "The line and its Japanese are the owner’s. The previous draft line (the imagination line) belongs to study 01. The Japanese study title is a Claude draft"
   },
   "publication": {
     "post": {
@@ -55,6 +100,74 @@
       "date": "2026-12-06T09:50:00.000Z",
       "by": "Claude",
       "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T11:37:20.228Z",
+      "by": "owner",
+      "what": "Imported variation v001 from Krea (owner upload, WebP): Uploaded by the owner 2026-12-06 as the final approved master (IMG_2527.webp). A compressed WebP, not the full-resolution file"
+    },
+    {
+      "date": "2026-12-06T11:37:20.274Z",
+      "by": "owner",
+      "what": "Master m001 made from variation v001: Owner instruction: final approved master for study 04 (no earlier versions to archive)"
+    },
+    {
+      "date": "2026-12-06T11:37:20.307Z",
+      "by": "owner (owner message 2026-12-06: final approved master)",
+      "what": "Artwork status: Draft → Approved"
+    },
+    {
+      "date": "2026-12-06T11:37:46.936Z",
+      "by": "Claude",
+      "what": "Concept from the owner (previous concept: “Something enormous balanced on something tiny, and nobody minds. Absurd enough to make you smile, never a joke at anyone’s expense.”); symbolism, captions and four planned pieces (all Draft) recorded"
     }
-  ]
+  ],
+  "conceptBy": "owner",
+  "conceptNote": "The owner's brief says “New York pop-art irreverence”; New York is left out of this record because it must not reach public copy (brief)",
+  "related": [
+    {
+      "study": "09",
+      "via": "Contradictory handwritten instructions; not taking everything seriously"
+    }
+  ],
+  "plans": [
+    {
+      "id": "standalone",
+      "format": "post",
+      "title": "Standalone artwork post",
+      "copy": null,
+      "status": "draft",
+      "note": "The painted lines already carry the joke: no overlay needed"
+    },
+    {
+      "id": "editorial",
+      "format": "post",
+      "title": "Brand philosophy editorial post",
+      "copy": {
+        "en": "MAKES PERFECT NONSENSE.",
+        "jp": "意味があるようで、ない。",
+        "by": "owner"
+      },
+      "status": "draft",
+      "note": "The painting has its own text: use Band so the line sits above it, never over the painted words (D-052)"
+    },
+    {
+      "id": "reel",
+      "format": "reel",
+      "title": "Reel: the block balancing precariously on the banana",
+      "copy": null,
+      "status": "draft",
+      "note": "A real wobble needs the block cut out as a separate layer (a new motion mode); Drift and Climb only travel across the painting"
+    },
+    {
+      "id": "stories",
+      "format": "story",
+      "title": "Playful Instagram Stories",
+      "copy": null,
+      "status": "draft",
+      "note": "e.g. one painted instruction per frame; polls and stickers in Instagram"
+    }
+  ],
+  "resolutionNote": "Master m001 is 819 x 1024, a compressed WebP (like 08). Exports upscale it (post x1.3, story and reel x1.9). Send the full-resolution Krea file: it becomes v002, and on your word master m002 (m001 archived)",
+  "promptMissing": "The generation prompt for v001 was not supplied. Add it with: node studio/scripts/study.mjs prompt 04 --file prompt.txt"
 }

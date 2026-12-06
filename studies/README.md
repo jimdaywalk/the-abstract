@@ -17,7 +17,7 @@ npm run study -- list    # the library from the command line
 | 01 | Human Connection | **Approved** (master is a half-size file, D-055) |
 | 02 | An Invitation to Come Together | **Approved** (master is a half-size file, D-062) |
 | 03 | Musical Rhythm and Improvisation | **Approved** (master to be imported) |
-| 04 | Playfulness and Absurdity | In development |
+| 04 | Playfulness and Absurdity | **Approved** (master is a compressed WebP, D-068) |
 | 05 | Individuality Within a Collective | **Approved** (master to be imported) |
 | 06 | Familiarity and Discovery | **Approved** (master is a half-size file, D-063) |
 | 07 | Movement Between Spaces | **Approved** |
