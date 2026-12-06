@@ -6,23 +6,11 @@
   <title>THE ABSTRACT. — Tokyo After Dark</title>
   <meta name="description" content="THE ABSTRACT. Same city. Different world. An experiment in getting people together in Tokyo.">
   <link rel="canonical" href="https://theabstract.jp/">
+  <link rel="stylesheet" href="/assets/brand/tokens.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --charcoal: #151515;
-      --charcoal-elevated: #1c1b1a;
-      --ivory: #E5D0A8;
-      --ivory-muted: rgba(229, 208, 168, 0.72);
-      --ivory-jp: rgba(229, 208, 168, 0.68);
-      --ivory-faint: rgba(229, 208, 168, 0.14);
-      --vermilion: #B83F2D;
-      --indigo: #294768;
-      --ochre: #CBA34C;
-      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
 
     *, *::before, *::after {
       box-sizing: border-box;
@@ -39,7 +27,7 @@
     body {
       background-color: var(--charcoal);
       color: var(--ivory);
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: var(--font-mono);
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
@@ -68,7 +56,7 @@
     /* ================= BILINGUAL TYPOGRAPHY ================= */
     .jp {
       display: block;
-      font-family: 'Noto Sans JP', sans-serif;
+      font-family: var(--font-jp);
       font-weight: 400;
       color: var(--ivory-jp);
       letter-spacing: 0.05em;
@@ -124,7 +112,7 @@
       display: inline-flex;
       align-items: baseline;
       gap: 0.04em;
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 15px;
       font-weight: 700;
       letter-spacing: -0.03em;
@@ -136,7 +124,7 @@
     }
 
     .brand-wordmark .wm-the {
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: var(--font-mono);
       font-size: 10px;
       font-weight: 500;
       letter-spacing: 0.14em;
@@ -180,7 +168,7 @@
       min-height: 40px;
       padding: 5px 12px;
       border: 1px solid var(--ivory-faint);
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: var(--font-mono);
       font-size: 11px;
       font-weight: 500;
       letter-spacing: 0.14em;
@@ -194,7 +182,7 @@
     .header-ig-link:focus-visible {
       border-color: var(--ochre);
       color: var(--ochre);
-      background-color: rgba(203, 163, 76, 0.06);
+      background-color: var(--ochre-a06);
       outline: none;
     }
 
@@ -272,7 +260,7 @@
 
     .menu-link:hover,
     .menu-link:focus-visible {
-      background-color: rgba(229, 208, 168, 0.06);
+      background-color: var(--ivory-a06);
       color: var(--ochre);
       padding-left: 26px;
       outline: none;
@@ -347,7 +335,7 @@
     }
 
     .cta-primary .jp {
-      color: rgba(21, 21, 21, 0.72);
+      color: var(--charcoal-a72);
       transition: color 220ms var(--ease-out);
     }
 
@@ -360,7 +348,7 @@
 
     .cta-primary:hover .jp,
     .cta-primary:focus-visible .jp {
-      color: rgba(229, 208, 168, 0.88);
+      color: var(--ivory-a88);
     }
 
     .cta-primary:active {
@@ -386,7 +374,7 @@
     .cta-secondary:focus-visible {
       border-color: var(--ochre);
       color: var(--ochre);
-      background-color: rgba(203, 163, 76, 0.06);
+      background-color: var(--ochre-a06);
       outline: none;
     }
 
@@ -474,7 +462,7 @@
     }
 
     .hero-wordmark {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(3.35rem, 13.5vw, 6.4rem);
       line-height: 0.88;
       font-weight: 700;
@@ -499,7 +487,7 @@
     }
 
     .hero-lead {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(1.25rem, 4.2vw, 1.75rem);
       font-weight: 500;
       line-height: 1.25;
@@ -582,7 +570,7 @@
     }
 
     .banner-phrase-text {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 13px;
       font-weight: 500;
       font-style: normal;
@@ -596,14 +584,14 @@
     }
 
     .banner-phrase-jp {
-      font-family: 'Noto Sans JP', sans-serif;
+      font-family: var(--font-jp);
       font-size: 9.5px;
       font-weight: 400;
       font-style: normal;
       font-variant: normal;
       line-height: 1.2;
       letter-spacing: 0.08em;
-      color: rgba(229, 208, 168, 0.78);
+      color: var(--ivory-a78);
       white-space: nowrap;
       display: block;
     }
@@ -685,7 +673,7 @@
       z-index: 3;
       background-color: var(--ochre);
       color: var(--charcoal);
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.16em;
@@ -698,7 +686,7 @@
 
     .poster-badge .jp {
       font-size: 8.5px;
-      color: rgba(21, 21, 21, 0.78);
+      color: var(--charcoal-a78);
       font-weight: 500;
       margin-top: 2px;
       line-height: 1.15;
@@ -710,7 +698,7 @@
     }
 
     .section-headline {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(2.15rem, 7vw, 3.6rem);
       line-height: 0.96;
       font-weight: 700;
@@ -762,7 +750,7 @@
     }
 
     .event-value {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(1.15rem, 3.5vw, 1.5rem);
       font-weight: 500;
       letter-spacing: -0.01em;
@@ -858,7 +846,7 @@
     }
 
     .lineup-name {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(1.9rem, 6.5vw, 3.35rem);
       line-height: 1.04;
       font-weight: 700;
@@ -915,7 +903,7 @@
       padding: 5px 11px;
       background-color: var(--indigo);
       color: var(--ivory);
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: var(--font-mono);
       font-size: 11px;
       font-weight: 500;
       letter-spacing: 0.2em;
@@ -937,7 +925,7 @@
     }
 
     .vj-name {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(1.35rem, 4vw, 1.9rem);
       font-weight: 700;
       letter-spacing: 0.04em;
@@ -947,7 +935,7 @@
     }
 
     .food-sub {
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: var(--font-mono);
       font-size: 10px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
@@ -981,7 +969,7 @@
     }
 
     .about-lead {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(1.65rem, 5vw, 2.75rem);
       line-height: 1.18;
       font-weight: 700;
@@ -1001,7 +989,7 @@
     }
 
     .about-body {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(1.15rem, 3.2vw, 1.55rem);
       line-height: 1.45;
       font-weight: 400;
@@ -1015,7 +1003,7 @@
     }
 
     .about-punch {
-      font-family: 'IBM Plex Mono', monospace;
+      font-family: var(--font-mono);
       font-size: 14px;
       font-weight: 500;
       letter-spacing: 0.08em;
@@ -1029,7 +1017,7 @@
 
     .about-punch .jp {
       font-size: 11px;
-      color: rgba(229, 208, 168, 0.84);
+      color: var(--ivory-a84);
       margin-top: 5px;
       line-height: 1.55;
     }
@@ -1066,7 +1054,7 @@
     }
 
     .footer-wordmark {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(2.2rem, 8vw, 4.25rem);
       line-height: 0.95;
       font-weight: 700;
@@ -1340,48 +1328,48 @@
             <svg class="artwork-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
               <!-- Dusty brick red angled plane -->
               <g class="art-piece" data-parallax="0.06">
-                <polygon points="58,116 402,68 380,224 90,284" fill="#B83F2D" />
+                <polygon points="58,116 402,68 380,224 90,284" class="fill-vermilion" />
               </g>
 
               <!-- Subdued blue architectural arc -->
               <g class="art-piece" data-parallax="-0.05">
-                <path d="M312 150 C414 150 464 222 464 328 L364 328 C364 264 342 224 312 210 Z" fill="#294768" />
+                <path d="M312 150 C414 150 464 222 464 328 L364 328 C364 264 342 224 312 210 Z" class="fill-indigo" />
               </g>
 
               <!-- Aged mustard trapezoid block -->
               <g class="art-piece" data-parallax="0.08">
-                <polygon points="72,344 218,344 206,448 104,448" fill="#CBA34C" />
+                <polygon points="72,344 218,344 206,448 104,448" class="fill-ochre" />
               </g>
 
               <!-- Subdued blue counterweight -->
               <g class="art-piece" data-parallax="-0.03">
-                <path d="M218 308 L296 308 C318 338 304 388 218 408 Z" fill="#294768" />
+                <path d="M218 308 L296 308 C318 338 304 388 218 408 Z" class="fill-indigo" />
               </g>
 
               <!-- Warm cream angular crown-like motif -->
               <g class="art-piece" data-parallax="-0.07">
-                <path d="M138 54 L204 126 L256 34 L296 122 L360 64 L354 206 L142 206 Z M174 172 L320 172 L322 128 L274 158 L254 108 L216 164 L172 122 Z" fill="#E5D0A8" fill-rule="evenodd" />
+                <path d="M138 54 L204 126 L256 34 L296 122 L360 64 L354 206 L142 206 Z M174 172 L320 172 L322 128 L274 158 L254 108 L216 164 L172 122 Z" class="fill-ivory" fill-rule="evenodd" />
               </g>
 
               <!-- Warm cream circular disc -->
               <g class="art-piece" data-parallax="0.04">
-                <circle cx="304" cy="252" r="44" fill="#E5D0A8" />
+                <circle cx="304" cy="252" r="44" class="fill-ivory" />
               </g>
 
               <!-- Warm cream stepped path -->
               <g class="art-piece" data-parallax="-0.04">
-                <path d="M464 328 L364 328 L364 378 L310 378 L310 426 L252 426 L252 466 L224 466 L224 398 L282 398 L282 350 L334 350 L334 298 L464 298 Z" fill="#E5D0A8" />
+                <path d="M464 328 L364 328 L364 378 L310 378 L310 426 L252 426 L252 466 L224 466 L224 398 L282 398 L282 350 L334 350 L334 298 L464 298 Z" class="fill-ivory" />
               </g>
 
               <!-- Expressive gestural marks -->
               <g class="art-piece" data-parallax="0.05">
-                <rect x="30" y="216" width="68" height="22" fill="#E5D0A8" />
-                <rect x="24" y="286" width="130" height="24" fill="#E5D0A8" />
+                <rect x="30" y="216" width="68" height="22" class="fill-ivory" />
+                <rect x="24" y="286" width="130" height="24" class="fill-ivory" />
               </g>
 
               <!-- Dusty brick red grounding accent -->
               <g class="art-piece" data-parallax="0.02">
-                <polygon points="154,466 224,418 224,466" fill="#B83F2D" />
+                <polygon points="154,466 224,418 224,466" class="fill-vermilion" />
               </g>
             </svg>
           </div>
@@ -1576,25 +1564,25 @@
             <svg class="artwork-svg" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
               <g class="art-piece lineup-plane" data-plane="indigo">
                 <g class="kinetic-piece" data-scroll-x="-18" data-scroll-y="-14" data-scroll-rot="-4">
-                  <rect x="32" y="48" width="236" height="332" fill="#294768" />
+                  <rect x="32" y="48" width="236" height="332" class="fill-indigo" />
                 </g>
               </g>
               <g class="art-piece lineup-plane" data-plane="vermilion">
                 <g class="kinetic-piece" data-scroll-x="22" data-scroll-y="-18" data-scroll-rot="6">
-                  <polygon points="148,140 368,108 352,324 148,356" fill="#B83F2D" />
+                  <polygon points="148,140 368,108 352,324 148,356" class="fill-vermilion" />
                 </g>
               </g>
               <g class="art-piece lineup-plane" data-plane="ochre">
                 <g class="kinetic-piece" data-scroll-x="-16" data-scroll-y="20" data-scroll-rot="-7">
-                  <path d="M96 380 A120 120 0 0 1 336 380 L276 380 A60 60 0 0 0 156 380 Z" fill="#CBA34C" />
+                  <path d="M96 380 A120 120 0 0 1 336 380 L276 380 A60 60 0 0 0 156 380 Z" class="fill-ochre" />
                 </g>
               </g>
               <g class="art-piece lineup-plane" data-plane="ivory">
                 <g class="kinetic-piece" data-scroll-x="26" data-scroll-y="16" data-scroll-rot="0">
-                  <circle cx="294" cy="116" r="34" fill="#E5D0A8" />
+                  <circle cx="294" cy="116" r="34" class="fill-ivory" />
                 </g>
                 <g class="kinetic-piece" data-scroll-x="28" data-scroll-y="-10" data-scroll-rot="4.5">
-                  <rect x="64" y="418" width="142" height="18" fill="#E5D0A8" />
+                  <rect x="64" y="418" width="142" height="18" class="fill-ivory" />
                 </g>
               </g>
             </svg>
@@ -1636,27 +1624,27 @@
             <svg class="artwork-svg" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
               <g class="art-piece">
                 <g class="kinetic-piece" data-scroll-x="8" data-scroll-y="-8" data-scroll-rot="12">
-                  <circle cx="150" cy="150" r="112" stroke="#E5D0A8" stroke-opacity="0.24" stroke-width="1.5" />
+                  <circle cx="150" cy="150" r="112" class="stroke-ivory" stroke-opacity="0.24" stroke-width="1.5" />
                 </g>
               </g>
               <g class="art-piece">
                 <g class="kinetic-piece" data-scroll-x="-18" data-scroll-y="-14" data-scroll-rot="-6.5">
-                  <polygon points="62,92 214,68 196,178 78,196" fill="#294768" />
+                  <polygon points="62,92 214,68 196,178 78,196" class="fill-indigo" />
                 </g>
               </g>
               <g class="art-piece">
                 <g class="kinetic-piece" data-scroll-x="20" data-scroll-y="16" data-scroll-rot="7.5">
-                  <rect x="138" y="136" width="108" height="96" fill="#B83F2D" />
+                  <rect x="138" y="136" width="108" height="96" class="fill-vermilion" />
                 </g>
               </g>
               <g class="art-piece">
                 <g class="kinetic-piece" data-scroll-x="22" data-scroll-y="-20" data-scroll-rot="0">
-                  <circle cx="116" cy="212" r="28" fill="#CBA34C" />
+                  <circle cx="116" cy="212" r="28" class="fill-ochre" />
                 </g>
               </g>
               <g class="art-piece">
                 <g class="kinetic-piece" data-scroll-x="-22" data-scroll-y="14" data-scroll-rot="-8">
-                  <rect x="184" y="88" width="52" height="16" fill="#E5D0A8" />
+                  <rect x="184" y="88" width="52" height="16" class="fill-ivory" />
                 </g>
               </g>
             </svg>
