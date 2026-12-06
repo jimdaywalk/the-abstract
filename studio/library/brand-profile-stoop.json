@@ -1,0 +1,94 @@
+{
+  "name": "Profile Stoop",
+  "note": "Profile A (recommended). The stoop and the full stop: steps up to a red dot. Clearest at 32 px.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Profile Stoop",
+    "format": "square",
+    "preset": "art",
+    "ground": "charcoal",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-profileStoop-0",
+        "type": "shape",
+        "color": "indigo",
+        "rot": 0,
+        "kind": "poly",
+        "x": 260,
+        "y": 250,
+        "w": 420,
+        "h": 440,
+        "params": {
+          "pts": [
+            [
+              0,
+              0.11
+            ],
+            [
+              0.9,
+              0
+            ],
+            [
+              1,
+              0.89
+            ],
+            [
+              0.1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s-profileStoop-1",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "stair",
+        "x": 230,
+        "y": 275,
+        "w": 540,
+        "h": 495,
+        "params": {
+          "n": 3,
+          "mirror": false
+        }
+      },
+      {
+        "id": "s-profileStoop-2",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "disc",
+        "x": 618,
+        "y": 163,
+        "w": 124,
+        "h": 124,
+        "params": {}
+      }
+    ]
+  }
+}

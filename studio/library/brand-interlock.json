@@ -1,0 +1,138 @@
+{
+  "name": "Interlock",
+  "note": "Interlocking. Two shapes that only make sense together, with a gap left open between them.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Interlock",
+    "format": "square",
+    "preset": "art",
+    "ground": "charcoal",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-interlock-0",
+        "type": "shape",
+        "color": "indigo",
+        "rot": 0,
+        "kind": "poly",
+        "x": 190,
+        "y": 190,
+        "w": 380,
+        "h": 580,
+        "params": {
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0.21
+            ],
+            [
+              0.34,
+              0.21
+            ],
+            [
+              0.34,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s-interlock-1",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "poly",
+        "x": 430,
+        "y": 230,
+        "w": 380,
+        "h": 580,
+        "params": {
+          "pts": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0.79
+            ],
+            [
+              0.66,
+              0.79
+            ],
+            [
+              0.66,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s-interlock-2",
+        "type": "shape",
+        "color": "ochre",
+        "rot": 0,
+        "kind": "disc",
+        "x": 428,
+        "y": 428,
+        "w": 144,
+        "h": 144,
+        "params": {}
+      },
+      {
+        "id": "s-interlock-3",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 380,
+        "y": 880,
+        "w": 240,
+        "h": 28,
+        "params": {}
+      }
+    ]
+  }
+}

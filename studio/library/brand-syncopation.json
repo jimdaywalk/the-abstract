@@ -1,0 +1,134 @@
+{
+  "name": "Syncopation",
+  "note": "Syncopation. A stack of marks with one beat arriving early. Rhythm you can see.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Syncopation",
+    "format": "square",
+    "preset": "art",
+    "ground": "charcoal",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-syncopation-0",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 150,
+        "y": 210,
+        "w": 430,
+        "h": 40,
+        "params": {}
+      },
+      {
+        "id": "s-syncopation-1",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 150,
+        "y": 300,
+        "w": 260,
+        "h": 40,
+        "params": {}
+      },
+      {
+        "id": "s-syncopation-2",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 230,
+        "y": 352,
+        "w": 170,
+        "h": 40,
+        "params": {}
+      },
+      {
+        "id": "s-syncopation-3",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 150,
+        "y": 480,
+        "w": 520,
+        "h": 40,
+        "params": {}
+      },
+      {
+        "id": "s-syncopation-4",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 150,
+        "y": 570,
+        "w": 120,
+        "h": 40,
+        "params": {}
+      },
+      {
+        "id": "s-syncopation-5",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "disc",
+        "x": 602,
+        "y": 212,
+        "w": 236,
+        "h": 236,
+        "params": {}
+      },
+      {
+        "id": "s-syncopation-6",
+        "type": "shape",
+        "color": "indigo",
+        "rot": 0,
+        "kind": "arc",
+        "x": 410,
+        "y": 630,
+        "w": 420,
+        "h": 210,
+        "params": {
+          "t": 0.35
+        }
+      },
+      {
+        "id": "s-syncopation-7",
+        "type": "shape",
+        "color": "ochre",
+        "rot": 18,
+        "kind": "rect",
+        "x": 760,
+        "y": 600,
+        "w": 74,
+        "h": 74,
+        "params": {}
+      }
+    ]
+  }
+}

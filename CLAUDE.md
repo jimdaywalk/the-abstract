@@ -76,7 +76,9 @@ social posts, flyers and video, and the record of decisions.
 **Technical**
 - Static site: plain HTML/CSS/JS in `public/`. No framework, build step,
   database, backend or AI API (D-002). The Node tooling in `tools/` is for
-  making assets only and is never deployed.
+  making assets only and is never deployed. The same goes for `studio/`
+  (D-028): never link to it from the site, never move it into `public/`,
+  never bind its server beyond 127.0.0.1.
 - Self-host every published asset. Never hotlink.
 - iPhone performance: animate only transform and opacity; one passive scroll
   listener into `requestAnimationFrame`; update only on-screen artwork; read
@@ -99,6 +101,9 @@ brand/
 templates/              HTML templates: announce, statement, study, share, icon, loop
   _shared/              engine.js (motifs, layout, timeline), template.css
 tools/render.js         renders templates to PNG / MP4 / SVG (Playwright, ffmpeg)
+studio/                 private creative studio (React + SVG + Remotion), local only,
+                        never deployed. See studio/README.md
+  library/              approved compositions saved as JSON templates
 docs/                   brief, design system, copy, decisions, opportunities, workflows
 campaigns/              one folder per gathering: brief, plan, retrospective
 assets/                 masters: photography, print, video, audio (never published)
@@ -114,5 +119,6 @@ npm install                                      # once, for the renderer
 node tools/render.js set                         # full announcement set for event.js
 node tools/render.js announce --format story --comp stoop
 node tools/render.js loop --format story --line event
+cd studio && npm install && npm run studio       # the creative studio, 127.0.0.1:5173
 ```
 See `docs/workflows.md` for everything else.

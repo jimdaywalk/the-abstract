@@ -1,0 +1,133 @@
+{
+  "name": "Stoop",
+  "note": "The stoop. A staircase is an invitation; the full stop sits at the top like someone who just arrived.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Stoop",
+    "format": "square",
+    "preset": "art",
+    "ground": "charcoal",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-stoop-0",
+        "type": "shape",
+        "color": "indigo",
+        "rot": 0,
+        "kind": "poly",
+        "x": 170,
+        "y": 120,
+        "w": 580,
+        "h": 580,
+        "params": {
+          "pts": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.91,
+              0
+            ],
+            [
+              1,
+              0.9
+            ],
+            [
+              0.07,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s-stoop-1",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "stair",
+        "x": 290,
+        "y": 432,
+        "w": 500,
+        "h": 448,
+        "params": {
+          "n": 4,
+          "mirror": false
+        }
+      },
+      {
+        "id": "s-stoop-2",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "disc",
+        "x": 666,
+        "y": 306,
+        "w": 124,
+        "h": 124,
+        "params": {}
+      },
+      {
+        "id": "s-stoop-3",
+        "type": "shape",
+        "color": "ochre",
+        "rot": -6,
+        "kind": "rect",
+        "x": 110,
+        "y": 770,
+        "w": 230,
+        "h": 34,
+        "params": {}
+      },
+      {
+        "id": "s-stoop-4",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "poly",
+        "x": 120,
+        "y": 800,
+        "w": 130,
+        "h": 80,
+        "params": {
+          "pts": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

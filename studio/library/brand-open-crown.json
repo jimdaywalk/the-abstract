@@ -1,0 +1,125 @@
+{
+  "name": "Open Crown",
+  "note": "Open crown. Every post has a different height and none of them is the top; the crown is open, nobody wears it.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Open Crown",
+    "format": "square",
+    "preset": "art",
+    "ground": "charcoal",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-openCrown-0",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "poly",
+        "x": 130,
+        "y": 230,
+        "w": 520,
+        "h": 560,
+        "params": {
+          "pts": [
+            [
+              0,
+              0.11
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0.92,
+              1
+            ],
+            [
+              0.06,
+              0.93
+            ]
+          ]
+        }
+      },
+      {
+        "id": "s-openCrown-1",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "crown",
+        "x": 290,
+        "y": 380,
+        "w": 450,
+        "h": 402,
+        "params": {
+          "heights": [
+            0.68,
+            1,
+            0.5
+          ],
+          "base": 0.15,
+          "post": 0.17
+        }
+      },
+      {
+        "id": "s-openCrown-2",
+        "type": "shape",
+        "color": "ochre",
+        "rot": 0,
+        "kind": "disc",
+        "x": 465,
+        "y": 218,
+        "w": 100,
+        "h": 100,
+        "params": {}
+      },
+      {
+        "id": "s-openCrown-3",
+        "type": "shape",
+        "color": "indigo",
+        "rot": 4,
+        "kind": "rect",
+        "x": 560,
+        "y": 800,
+        "w": 320,
+        "h": 42,
+        "params": {}
+      },
+      {
+        "id": "s-openCrown-4",
+        "type": "shape",
+        "color": "indigo",
+        "rot": 90,
+        "kind": "arc",
+        "x": 740,
+        "y": 270,
+        "w": 240,
+        "h": 120,
+        "params": {
+          "t": 0.38
+        }
+      }
+    ]
+  }
+}

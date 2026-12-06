@@ -1,0 +1,27 @@
+{
+  "name": "the-abstract-studio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "THE ABSTRACT. STUDIO: private creative instrument. Runs locally only; never deployed.",
+  "type": "module",
+  "scripts": {
+    "studio": "vite --host 127.0.0.1 --port 5173 --open",
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "import-brand": "node scripts/import-brand.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.0",
+    "@fontsource/noto-sans-jp": "^5.2.0",
+    "@fontsource/space-grotesk": "^5.2.0",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/player": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.1.0"
+  }
+}

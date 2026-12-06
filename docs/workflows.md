@@ -103,6 +103,28 @@ decision is pending (D-022).
 3. Japanese: write it for Japanese readers, mark break points with ` / `,
    and have a native speaker check it.
 
+## 7b. Make artwork in the studio
+
+The studio (`studio/`) is the creative instrument: generate, edit, animate
+and export compositions. Private and local; see `studio/README.md`.
+
+```sh
+cd studio && npm install && npm run studio
+```
+
+1. Pick a format (top bar), a preset (Announcement, Statement, Study, Art only)
+   and a ground colour.
+2. Press **G** until something has an idea in it. Lock (L) what you like and
+   keep pressing G. Use the sliders to tune; **V** for small moves, **C** for colour.
+3. Edit words in **Inspect**. Event details come from `public/event.js`.
+4. **Motion**: choose a mode and press Space to watch the loop.
+5. **Export**: SVG, PNG, MP4 to `exports/studio/`.
+6. If it is approved, **Library → Save approved**, and log it in
+   `docs/decisions.md` if it becomes part of a campaign.
+
+New brand compositions in `brand/compositions.js` reach the studio with
+`npm run import-brand` (inside `studio/`).
+
 ## 8. Before anything goes public
 
 The brief's questions (§20), plus the practical ones:

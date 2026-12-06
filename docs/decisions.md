@@ -28,6 +28,8 @@ Statuses: **Approved** · **Pending** (needs owner) · **Rejected** (do not re-s
 | D-013 | 2026-12-06 | Social metadata (Open Graph, Twitter card), 1200 × 630 share image rendered from the `share` template, full-stop favicon (vermilion dot on charcoal) | Brief §17. The favicon uses only the approved wordmark dot, not an unapproved icon concept | Brief |
 | D-014 | 2026-12-06 | Page title `THE ABSTRACT. Tokyo After Dark` (em dash removed) | Brief §10: no em dashes | Brief |
 | D-015 | 2026-12-06 | The blue banner scrolls continuously; every phrase uses identical typography; current phrases are "Everybody is somebody. Nobody has to be anybody." and "It’s deep, but not that deep." | Brief §11, §15 | Brief |
+| D-028 | 2026-12-06 | Private creative studio in `studio/` (React, Vite, SVG, Remotion). Runs only on the owner's computer at 127.0.0.1; never deployed, no login page, no admin route on the website | Owner request: keep admin tools away from visitors. Not hosted even behind a password, so there is nothing to attack | Owner request |
+| D-029 | 2026-12-06 | Studio generator: ideas from the brief's symbol vocabulary as rule sets, best of 80 drafts by a balance score; seeded so any result can be recalled; locked shapes survive. Templates open live (current `event.js`) and can be "riffed" | Owner: a creative instrument, not repetitive template artwork | Owner request |
 
 ## Pending (needs the owner)
 
@@ -45,6 +47,8 @@ Statuses: **Approved** · **Pending** (needs owner) · **Rejected** (do not re-s
 | D-025 | 2026-12-06 | The full stop in running copy: the site writes "THE ABSTRACT. is an experiment…"; the brief writes "THE ABSTRACT is an experiment…" | Keep the full stop in the wordmark and lockups; drop it mid-sentence |
 | D-026 | 2026-12-06 | Primary button hover is 12px ivory on vermilion (3.68:1, fails WCAG AA) | Hover to charcoal text on vermilion, or keep ivory and lift the label to 14px / 500 |
 | D-027 | 2026-12-06 | Japanese drafted by Claude (e.g. "ちがう人たち、同じ部屋。") | A native speaker reviews every `draft` line in `brand/copy.js` before publishing |
+| D-030 | 2026-12-06 | Remotion (studio video) is free for individuals and companies of up to 3 people; bigger companies need a paid company licence | Confirm who owns THE ABSTRACT and how many people it employs. If more than 3, buy the licence before using studio video commercially, or ask for an ffmpeg-only renderer instead |
+| D-031 | 2026-12-06 | Studio motion modes Assemble, Register, Rhythm and Build are for social video only | Keep them off the website: the site's artwork moves only with scroll (brief) |
 
 ## Rejected (do not suggest again)
 

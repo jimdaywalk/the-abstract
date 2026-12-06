@@ -1,0 +1,100 @@
+{
+  "name": "Sample",
+  "note": "Sampling. One disc, cut in half and put back slightly wrong. Something familiar becomes something new.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Sample",
+    "format": "square",
+    "preset": "art",
+    "ground": "charcoal",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-sample-0",
+        "type": "shape",
+        "color": "indigo",
+        "rot": 0,
+        "kind": "rect",
+        "x": 180,
+        "y": 150,
+        "w": 500,
+        "h": 560,
+        "params": {}
+      },
+      {
+        "id": "s-sample-1",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "halfDisc",
+        "x": 260,
+        "y": 240,
+        "w": 210,
+        "h": 420,
+        "params": {
+          "flat": "right"
+        }
+      },
+      {
+        "id": "s-sample-2",
+        "type": "shape",
+        "color": "ochre",
+        "rot": 0,
+        "kind": "halfDisc",
+        "x": 500,
+        "y": 310,
+        "w": 210,
+        "h": 420,
+        "params": {
+          "flat": "left"
+        }
+      },
+      {
+        "id": "s-sample-3",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 120,
+        "y": 800,
+        "w": 360,
+        "h": 36,
+        "params": {}
+      },
+      {
+        "id": "s-sample-4",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "rect",
+        "x": 560,
+        "y": 830,
+        "w": 170,
+        "h": 36,
+        "params": {}
+      }
+    ]
+  }
+}

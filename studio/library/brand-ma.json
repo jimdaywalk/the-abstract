@@ -1,0 +1,63 @@
+{
+  "name": "Ma",
+  "note": "Ma (間). Almost nothing: a small staircase and a full stop, far apart. The space between them is the point.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Ma",
+    "format": "square",
+    "preset": "art",
+    "ground": "charcoal",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-ma-0",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "stair",
+        "x": 610,
+        "y": 646,
+        "w": 192,
+        "h": 174,
+        "params": {
+          "n": 3,
+          "mirror": false
+        }
+      },
+      {
+        "id": "s-ma-1",
+        "type": "shape",
+        "color": "vermilion",
+        "rot": 0,
+        "kind": "disc",
+        "x": 212,
+        "y": 222,
+        "w": 56,
+        "h": 56,
+        "params": {}
+      }
+    ]
+  }
+}

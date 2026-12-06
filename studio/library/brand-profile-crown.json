@@ -1,0 +1,68 @@
+{
+  "name": "Profile Crown",
+  "note": "Profile B. The open crown alone on vermilion. Bold at small sizes, but closest to a crown cliché.",
+  "tags": [
+    "brand"
+  ],
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "doc": {
+    "version": 1,
+    "name": "Profile Crown",
+    "format": "square",
+    "preset": "art",
+    "ground": "vermilion",
+    "height": 1000,
+    "zone": {
+      "x": 40,
+      "y": 40,
+      "w": 920,
+      "h": 920
+    },
+    "seed": 1,
+    "gen": {
+      "idea": "any",
+      "density": 0.5,
+      "disorder": 0.4,
+      "space": 0.35
+    },
+    "motion": {
+      "mode": "assemble",
+      "seconds": 8,
+      "bpm": 96
+    },
+    "layers": [
+      {
+        "id": "s-profileCrown-0",
+        "type": "shape",
+        "color": "ivory",
+        "rot": 0,
+        "kind": "crown",
+        "x": 255,
+        "y": 330,
+        "w": 490,
+        "h": 430,
+        "params": {
+          "heights": [
+            0.69,
+            1,
+            0.69
+          ],
+          "base": 0.16,
+          "post": 0.2
+        }
+      },
+      {
+        "id": "s-profileCrown-1",
+        "type": "shape",
+        "color": "ochre",
+        "rot": 0,
+        "kind": "disc",
+        "x": 448,
+        "y": 193,
+        "w": 104,
+        "h": 104,
+        "params": {}
+      }
+    ]
+  }
+}
