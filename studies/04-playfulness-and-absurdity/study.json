@@ -124,7 +124,44 @@
     "wordmark": "bl",
     "wordmarkColor": "charcoal"
   },
-  "derivatives": [],
+  "derivatives": [
+    {
+      "date": "2026-12-06",
+      "from": "masters/ta-04-playfulness-and-absurdity-master-v002.png",
+      "kind": "reel",
+      "v": 1,
+      "file": "motion/ta-04-playfulness-and-absurdity-reel-v001.mp4",
+      "status": "Draft",
+      "settings": {
+        "name": "Balance Reel prototype, silent",
+        "duration": 8,
+        "fps": 30,
+        "size": "1080x1920",
+        "audio": "silent track",
+        "method": "Block isolated with a refined soft mask; wall behind it reconstructed from this painting's own bare canvas (tone by normalised convolution, weave from a canvas patch); block rotated about its contact point with the banana; banana, wall, annotations and camera still; first and last frames identical.",
+        "sequence": "still 0-1.5 s, lean 1.5-3.0, overcorrect 3.0-4.4, near-tip 4.4-4.7 (7 deg), recover and settle 4.7-6.4, still to 8.0",
+        "layout": "charcoal 1080x1920, painting plate 880x1100 at 60,250, small wordmark at 60,1392 below it; everything inside the Reels interface-safe area"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "from": "masters/ta-04-playfulness-and-absurdity-master-v002.png",
+      "kind": "reel",
+      "v": 2,
+      "file": "motion/ta-04-playfulness-and-absurdity-reel-v002.mp4",
+      "status": "Draft",
+      "settings": {
+        "name": "Balance Reel prototype, one wooden knock at the near-tip (4.4 s)",
+        "duration": 8,
+        "fps": 30,
+        "size": "1080x1920",
+        "audio": "synthesised wooden knock, peak -14 dBFS, no music",
+        "method": "Block isolated with a refined soft mask; wall behind it reconstructed from this painting's own bare canvas (tone by normalised convolution, weave from a canvas patch); block rotated about its contact point with the banana; banana, wall, annotations and camera still; first and last frames identical.",
+        "sequence": "still 0-1.5 s, lean 1.5-3.0, overcorrect 3.0-4.4, near-tip 4.4-4.7 (7 deg), recover and settle 4.7-6.4, still to 8.0",
+        "layout": "charcoal 1080x1920, painting plate 880x1100 at 60,250, small wordmark at 60,1392 below it; everything inside the Reels interface-safe area"
+      }
+    }
+  ],
   "revisions": [
     {
       "date": "2026-12-06T09:50:00.000Z",
@@ -180,6 +217,16 @@
       "date": "2026-12-06T13:46:14.310Z",
       "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
       "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T15:32:26.529Z",
+      "by": "Claude",
+      "what": "reel v001 rendered"
+    },
+    {
+      "date": "2026-12-06T15:33:10.525Z",
+      "by": "Claude",
+      "what": "reel v002 rendered"
     }
   ],
   "conceptBy": "owner",

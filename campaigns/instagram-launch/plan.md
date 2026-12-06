@@ -1,122 +1,100 @@
 # Campaign: Instagram launch sequence
 
-Status: **draft previews for creative review.** Nothing is published, scheduled
-or approved for posting. Every piece is Draft. All Japanese is pending
-native-speaker review (D-027).
+Status: **V2 draft previews for creative review.** Nothing is published,
+scheduled or approved for posting. Every piece is Draft. All Japanese is
+pending native-speaker review (D-027).
 
-The owner approved the five pieces and their order on 2026-12-06 (D-077).
-No dates are set, and none are committed publicly.
+The owner approved the five pieces and their order on 2026-12-06 (D-077) and
+set the V2 direction the same day (D-080). No dates are set, and none are
+committed publicly.
+
+**Direction (D-080):** human, mischievous and spontaneous. Less design agency,
+less museum catalogue. No overbranding, no repeated layouts, no extra
+typography, no explaining the paintings. Instagram is related to the website
+but not identical: the website keeps its geometric identity and is not
+redesigned.
 
 ## Sequence
 
-| # | Study | Piece | Layout | Status |
+| # | Study | Piece | Layout | Draft file |
 |---|---|---|---|---|
-| 1 | 08 Japanese Negative Space | Standalone artwork post | The painting alone, no type | Draft |
-| 2 | 02 An Invitation to Come Together | Editorial post: COME AS YOU ARE. | Band (D-052): line in a clear band above a smaller painting, on paper | Draft |
-| 3 | 04 Playfulness and Absurdity | Reel: the block balancing on the banana | Painting as an 880 px plate on charcoal, clear of the Reels interface | Cover drafted; **motion not built** (method proposed below) |
-| 4 | 01 Human Connection | Brand introduction carousel, 6 slides | Painting, type card, detail, type card, detail, sign-off | Slides drafted; **carousel tool not built** (method proposed below) |
-| 5 | 06 Familiarity and Discovery | Editorial post: FAMILIAR FACES. UNFAMILIAR SOUNDS. | Call and response: one half of the line above the painting, one below, on charcoal | Draft |
+| 1 | 08 Japanese Negative Space | Standalone post | The painting alone: no logo, type or frame | `drafts/p1-08-standalone.png` |
+| 2 | 02 An Invitation to Come Together | COME AS YOU ARE. | Band, painting 840 px (was 756), line aligned to its left edge, Japanese at 0.50 | `drafts/p2-02-editorial-v2.png` |
+| 3 | 04 Playfulness and Absurdity | Balance Reel, 8 s loop | Painting as an 880 px plate on charcoal; small wordmark below it; everything inside the Reels safe area | `drafts/p3-04-reel-cover-v2.png` + two MP4s |
+| 4 | 01 Human Connection | Six-slide carousel | Painting, statement, detail, statement, detail, sign-off | built in the studio carousel panel |
+| 5 | 06 Familiarity and Discovery | FAMILIAR FACES. UNFAMILIAR SOUNDS. | Call and response on charcoal, painting 780 px from master m002 (was 720), Japanese at 0.56 | `drafts/p5-06-editorial-v2.png` |
 
 On the grid (newest first) this reads 06, 01, 04 / 02, 08.
 
-**Why the five don't look alike:** each uses a different approach from D-035.
-- **Pure artwork:** 08.
-- **Words in a clear band:** 02.
-- **Motion:** 04.
-- **A sequence:** 01.
-- **Type set around the painting:** 06.
+V1 drafts stay in `drafts/` for comparison. `designs.json` holds the exact
+layout of every draft, V1 and V2.
 
-The type system stays the same throughout: Space Grotesk, IBM Plex Mono and
-Noto Sans JP, colours from the tokens, and the vermilion full stop. Only the
-layout changes.
+## Captions
 
-## Files
+English first, natural Japanese beneath. No study numbers, titles or labels in
+the caption.
 
-- `drafts/`: full-resolution drafts (1080 × 1350 posts, 1080 × 1920 Reel cover).
-  They were drawn with the studio's own type engine (`studio/src/social/render.js`)
-  from the approved masters, which are untouched.
-- `designs.json`: the exact layout of every draft (positions, sizes, copy), so
-  any draft can be redrawn.
-- Phone previews (profile grid, post views, Reel view, storyboard) are render
-  output in `exports/instagram-launch/` (not committed).
-- The 01 carousel uses three crops of master m002, cut on the fly and never
-  saved as artwork:
+| # | English | Japanese |
+|---|---|---|
+| 1 | A little more room. | もう少し、余白を。 |
+| 2 | Nothing to prove. Somewhere to be. | 飾らなくていい。集まる場所があれば。 |
+| 3 | A very serious experiment in not being serious. | 真面目になりすぎないための、真面目な実験。 |
+| 4 | Good things happen when nobody has the whole plan. | 誰も先を決めていないから、面白いことが起きる。 |
+| 5 | Something familiar. Something not quite. | どこか懐かしい。だけど、何かがちがう。 |
 
-  | Crop | x | y | width | Shows |
-  |---|---|---|---|---|
-  | c1 | 28% | 0% | 60% | Roller and staircase |
-  | c2 | 45% | 15% | 55% | The laughing faces |
-  | c3 | 0% | 5% | 50% | Torn-paper detail |
-
-  Each crop is 4:5. x, y and width are fractions of the master.
-
-## Copy
+## On-image copy
 
 | Piece | English | Japanese | Status |
 |---|---|---|---|
-| 08 caption | Study 08. Negative space. / A LITTLE MORE ROOM. | 習作 08「間」 / もう少し、余白を。 | Owner's line; the JP title is a Claude draft |
-| 02 image + caption | COME AS YOU ARE. | そのままの自分で。 | Owner's line; JP not yet checked |
-| 04 caption | Study 04. Playfulness and absurdity. / MAKES PERFECT NONSENSE. | 習作 04「遊びとナンセンス」 / 意味があるようで、ない。 | Owner's line; JP not yet checked |
-| 01 slide 2 | THE ABSTRACT is an experiment in getting people together. | 人が集まること、そのものの実験。 | Live line. Pending: the full stop mid-sentence (D-025) and the website's JP repeating the brand (D-019) |
-| 01 slide 4 + caption | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. | もう少し自由な発想を。型にはまらずに。 | Owner's JP; differs from the live About (D-054) |
-| 01 slide 6 | Old friends. New friends. / MADE IN TOKYO. / NEXT GATHERING: TBA | 昔からの仲間も、はじめましても。 / 東京発。 / 次回の開催：近日公開 | Live lines and labels |
-| 06 image + caption | FAMILIAR FACES. UNFAMILIAR SOUNDS. | 見慣れた顔。 / 聴き慣れない音。 | Owner's version with a full stop; the website hero uses a comma (D-064) |
+| 02 | COME AS YOU ARE. | そのままの自分で。 | Owner's line; JP not yet checked |
+| 01 slide 2 | THE ABSTRACT is an experiment in getting people together. | 人が集まること、そのものの実験。 | Live line. Pending: D-025, D-019 |
+| 01 slide 4 | A LITTLE MORE IMAGINATION. A LITTLE LESS CONVENTION. | 想像力はもう少し。 / 常識はもう少し控えめに。 | Owner-supplied draft; D-054 stays pending |
+| 01 slide 6 | Old friends. New friends. | 昔からの仲間も、はじめましても。 | Live line. NEXT GATHERING: TBA and MADE IN TOKYO removed |
+| 06 | FAMILIAR FACES. / UNFAMILIAR SOUNDS. | 見慣れた顔。 / 聴き慣れない音。 | Owner's draft; D-064 stays pending |
 
-## Proposed production methods (not built; need the owner's approval)
+## 04 Balance Reel (prototype)
 
-**Study 04 Reel: "Balance"**
+Two Draft files in `studies/04-playfulness-and-absurdity/motion/` (not
+committed, D-047): `reel-v001.mp4` silent, `reel-v002.mp4` with one wooden
+knock at the near-tip. 1080 × 1920, 30 fps, 8 s, H.264 and AAC.
 
-The Reel is an 8 s seamless loop at 1080 × 1920 and 30 fps.
+- **Only the block moves.** It rotates about its contact point with the
+  banana. The banana, the wall, the painted words and the camera stay still.
+- **Sequence:** still (0 to 1.5 s), lean −2° (to 3.0 s), overcorrect (to
+  4.4 s), near-tip at +7° (4.4 to 4.7 s), damped recovery and settle (to
+  6.4 s), still to 8.0 s. The first and last frames are identical, so the loop
+  has no seam.
+- **Block layer:** a soft mask from the block's own tone, with the charcoal
+  fringe at partial opacity. Red smears and the banana stay on the wall.
+- **Wall behind the block:** rebuilt only from this painting's bare canvas.
+  Tone comes from normalised convolution over clean canvas; weave comes from a
+  canvas patch of the same painting. No generated pixels. At most 7° of
+  rotation reveals only thin slivers.
+- **Sound:** the knock is synthesised from a few wooden partials, peak
+  −14 dBFS. No music and no effects.
+- **The master is only read.** The scripts are in `tools/balance-reel/`.
 
-*Storyboard:*
-- **0 to 1.5 s:** still.
-- **1.5 to 3 s:** the block leans 2° left.
-- **3 to 4.2 s:** it swings 4° right.
-- **4.2 to 5 s:** it hangs at 7° for six frames.
-- **5 to 6.2 s:** a damped recovery.
-- **6.2 to 8 s:** it settles back on the painted pose.
+## 01 carousel (studio panel)
 
-*Fixed rules:* the painted words never move. No camera moves, zooms or
-generic drift.
+The carousel lives in `studies/01-human-connection/study.json` under
+`carousels`. Each slide names its source (`master`) and a crop rectangle in
+fractions of the master. No image is copied. The panel in the Studies
+dashboard supports:
 
-*Method:*
-1. **Cut the block.** Separate the block from master m002 as its own layer,
-   with a hand-refined edge. A quick tonal-mask test shows it separates
-   cleanly.
-2. **Fill the clean plate.** Rotating the block reveals thin slivers of
-   canvas behind its edges. Options:
-   - **Recommended:** the owner fills them with Photoshop Content-Aware Fill,
-     so they stay real canvas texture.
-   - **Alternative:** Krea inpainting. This adds generated pixels to an
-     approved painting, so it needs the owner's approval.
-   - **Alternative:** cap the rotation near 3°, so almost nothing is revealed.
-3. **Build the motion mode.** Add a new Remotion mode in the studio that
-   rotates the block about the banana tip. The banana stays still in v1.
-4. **Save the output.** The Reel is saved as a new Draft in
-   `studies/04-playfulness-and-absurdity/motion/`. The master is not changed.
-5. **Sound** is the owner's call: silent, or one dry knock at the moment it
-   nearly tips.
+- reordering, adding and removing slides;
+- cropping;
+- text position, size and alignment;
+- EN and JP text;
+- background and text colour;
+- the profile grid preview;
+- PNG export of one slide or all slides.
 
-**Carousels**
-
-1. Add a Carousel panel to the Studies dashboard, holding an ordered list of
-   slides for each study.
-2. Each slide is one of:
-   - the whole painting;
-   - a crop of the master, stored as numbers only, with no new image file;
-   - a type card on paper or charcoal.
-3. Export the slides as numbered Draft PNGs, plus a preview of the grid crop.
+The six exports are Draft derivatives `social/…-carousel-v001` to `v006.png`.
 
 ## Open before anything is posted
 
-- Native-speaker check of every Japanese line (D-027, D-037).
-- Choose the JP version for the 01 line (D-054) and the 06 line (D-064).
-- 02's mask face and other signature devices: publish as is with plain
-  captions, or hold (OPEN_DECISIONS item 20, D-043 and D-059).
-- The Krea commercial licence (D-032).
-- The Instagram profile icon (D-022). The previews show the approved favicon
-  mark as a stand-in.
-- 06's master is 928 × 1152 and IMG_2551 hasn't arrived. The post shows it at
-  720 px, so it is never enlarged.
-- The Reel's motion and the carousel tool, once the methods above are
-  approved.
+- Native-speaker check of every Japanese line, captions included (D-027).
+- D-054 (01 Japanese) and D-064 (06 Japanese): the owner confirms.
+- 02: final originality review of the mask-like face.
+- 04: review the Reel and choose silent or knock.
+- The Krea commercial licence (D-032) and the profile icon (D-022).

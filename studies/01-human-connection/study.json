@@ -114,7 +114,110 @@
     "wordmark": "bl",
     "wordmarkColor": "charcoal"
   },
-  "derivatives": [],
+  "derivatives": [
+    {
+      "kind": "carousel",
+      "v": 1,
+      "file": "social/ta-01-human-connection-carousel-v001.png",
+      "date": "2026-12-06",
+      "from": "masters/ta-01-human-connection-master-v002.png",
+      "settings": {
+        "carousel": "launch-v2",
+        "name": "Launch carousel V2 (post 4)",
+        "slide": 1,
+        "of": 6,
+        "source": "masters/ta-01-human-connection-master-v002.png",
+        "crop": null
+      }
+    },
+    {
+      "kind": "carousel",
+      "v": 2,
+      "file": "social/ta-01-human-connection-carousel-v002.png",
+      "date": "2026-12-06",
+      "from": "masters/ta-01-human-connection-master-v002.png",
+      "settings": {
+        "carousel": "launch-v2",
+        "name": "Launch carousel V2 (post 4)",
+        "slide": 2,
+        "of": 6,
+        "source": "masters/ta-01-human-connection-master-v002.png",
+        "crop": {
+          "x": 0,
+          "y": 0.05,
+          "w": 0.5
+        }
+      }
+    },
+    {
+      "kind": "carousel",
+      "v": 3,
+      "file": "social/ta-01-human-connection-carousel-v003.png",
+      "date": "2026-12-06",
+      "from": "masters/ta-01-human-connection-master-v002.png",
+      "settings": {
+        "carousel": "launch-v2",
+        "name": "Launch carousel V2 (post 4)",
+        "slide": 3,
+        "of": 6,
+        "source": "masters/ta-01-human-connection-master-v002.png",
+        "crop": {
+          "x": 0.28,
+          "y": 0,
+          "w": 0.6
+        }
+      }
+    },
+    {
+      "kind": "carousel",
+      "v": 4,
+      "file": "social/ta-01-human-connection-carousel-v004.png",
+      "date": "2026-12-06",
+      "from": "masters/ta-01-human-connection-master-v002.png",
+      "settings": {
+        "carousel": "launch-v2",
+        "name": "Launch carousel V2 (post 4)",
+        "slide": 4,
+        "of": 6,
+        "source": null,
+        "crop": null
+      }
+    },
+    {
+      "kind": "carousel",
+      "v": 5,
+      "file": "social/ta-01-human-connection-carousel-v005.png",
+      "date": "2026-12-06",
+      "from": "masters/ta-01-human-connection-master-v002.png",
+      "settings": {
+        "carousel": "launch-v2",
+        "name": "Launch carousel V2 (post 4)",
+        "slide": 5,
+        "of": 6,
+        "source": "masters/ta-01-human-connection-master-v002.png",
+        "crop": {
+          "x": 0.45,
+          "y": 0.15,
+          "w": 0.55
+        }
+      }
+    },
+    {
+      "kind": "carousel",
+      "v": 6,
+      "file": "social/ta-01-human-connection-carousel-v006.png",
+      "date": "2026-12-06",
+      "from": "masters/ta-01-human-connection-master-v002.png",
+      "settings": {
+        "carousel": "launch-v2",
+        "name": "Launch carousel V2 (post 4)",
+        "slide": 6,
+        "of": 6,
+        "source": null,
+        "crop": null
+      }
+    }
+  ],
   "revisions": [
     {
       "date": "2026-12-06T09:50:00.000Z",
@@ -165,6 +268,41 @@
       "date": "2026-12-06T13:46:14.191Z",
       "by": "Claude (owner instruction 2026-12-06: paintings provisionally identified)",
       "what": "Provisional identification recorded"
+    },
+    {
+      "date": "2026-12-06T15:27:13.222Z",
+      "by": "Claude",
+      "what": "Carousel \"Launch carousel V2 (post 4)\" added (draft, references the master and crops only)"
+    },
+    {
+      "date": "2026-12-06T15:29:01.942Z",
+      "by": "dashboard",
+      "what": "carousel v001 exported"
+    },
+    {
+      "date": "2026-12-06T15:29:02.037Z",
+      "by": "dashboard",
+      "what": "carousel v002 exported"
+    },
+    {
+      "date": "2026-12-06T15:29:02.408Z",
+      "by": "dashboard",
+      "what": "carousel v003 exported"
+    },
+    {
+      "date": "2026-12-06T15:29:02.603Z",
+      "by": "dashboard",
+      "what": "carousel v004 exported"
+    },
+    {
+      "date": "2026-12-06T15:29:02.872Z",
+      "by": "dashboard",
+      "what": "carousel v005 exported"
+    },
+    {
+      "date": "2026-12-06T15:29:03.046Z",
+      "by": "dashboard",
+      "what": "carousel v006 exported"
     }
   ],
   "conceptBy": "owner, 2026-12-06",
@@ -305,5 +443,143 @@
       "file": "krea-0fef7401 / IMG_2538 upscale",
       "method": "Visual check of the local master"
     }
-  }
+  },
+  "carousels": [
+    {
+      "id": "launch-v2",
+      "name": "Launch carousel V2 (post 4)",
+      "status": "draft",
+      "plan": "campaigns/instagram-launch/plan.md",
+      "caption": {
+        "en": "Good things happen when nobody has the whole plan.",
+        "jp": "誰も先を決めていないから、面白いことが起きる。",
+        "jpStatus": "draft"
+      },
+      "note": "V2: NEXT GATHERING: TBA and the MADE IN TOKYO label removed; slide 4 Japanese is the owner-supplied draft (D-054 pending native review). Slides reference the master and crops only.",
+      "slides": [
+        {
+          "id": "s1",
+          "source": "master",
+          "crop": null,
+          "art": {
+            "x": 0,
+            "y": 0,
+            "s": 1080
+          },
+          "bg": "paper",
+          "text": null,
+          "wordmark": null
+        },
+        {
+          "id": "s2",
+          "source": "master",
+          "crop": {
+            "x": 0,
+            "y": 0.05,
+            "w": 0.5
+          },
+          "art": {
+            "x": 586,
+            "y": 732,
+            "s": 430
+          },
+          "bg": "paper",
+          "text": {
+            "style": "statement",
+            "x": 64,
+            "y": 96,
+            "size": 78,
+            "width": 900,
+            "align": "left",
+            "color": "charcoal",
+            "jpScale": 0.42,
+            "en": "THE ABSTRACT is an experiment in getting people together.",
+            "jp": "人が集まること、そのものの実験。"
+          },
+          "wordmark": null
+        },
+        {
+          "id": "s3",
+          "source": "master",
+          "crop": {
+            "x": 0.28,
+            "y": 0,
+            "w": 0.6
+          },
+          "art": {
+            "x": 0,
+            "y": 0,
+            "s": 1080
+          },
+          "bg": "paper",
+          "text": null,
+          "wordmark": null
+        },
+        {
+          "id": "s4",
+          "source": null,
+          "crop": null,
+          "art": null,
+          "bg": "charcoal",
+          "text": {
+            "style": "display",
+            "x": 64,
+            "y": 300,
+            "size": 118,
+            "width": 960,
+            "align": "left",
+            "color": "ivory",
+            "jpScale": 0.36,
+            "en": "A LITTLE MORE\nIMAGINATION.\nA LITTLE LESS\nCONVENTION.",
+            "jp": "想像力はもう少し。\n常識はもう少し控えめに。"
+          },
+          "wordmark": null
+        },
+        {
+          "id": "s5",
+          "source": "master",
+          "crop": {
+            "x": 0.45,
+            "y": 0.15,
+            "w": 0.55
+          },
+          "art": {
+            "x": 0,
+            "y": 0,
+            "s": 1080
+          },
+          "bg": "paper",
+          "text": null,
+          "wordmark": null
+        },
+        {
+          "id": "s6",
+          "source": null,
+          "crop": null,
+          "art": null,
+          "bg": "paper",
+          "text": {
+            "style": "statement",
+            "x": 64,
+            "y": 96,
+            "size": 78,
+            "width": 900,
+            "align": "left",
+            "color": "charcoal",
+            "jpScale": 0.42,
+            "en": "Old friends. New friends.",
+            "jp": "昔からの仲間も、はじめましても。"
+          },
+          "wordmark": {
+            "lockup": "stacked",
+            "size": 150,
+            "color": "charcoal",
+            "x": 64,
+            "y": 990,
+            "align": "left"
+          }
+        }
+      ]
+    }
+  ]
 }

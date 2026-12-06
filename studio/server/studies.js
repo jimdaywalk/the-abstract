@@ -27,7 +27,7 @@ export const ART_STATUS = { draft: 'Draft', review: 'Under Review', approved: 'A
 export const PUB_STATUS = { draft: 'Draft', review: 'Under Review', approved: 'Approved', ready: 'Ready to Publish', published: 'Published' };
 export const PUB_FORMATS = ['post', 'story', 'reel'];
 export const FOLDERS = ['references', 'variations', 'masters', 'social', 'motion'];
-const DERIV = { post: 'post', story: 'story', 'reel-cover': 'reel-cover', reel: 'reel' };
+const DERIV = { post: 'post', story: 'story', 'reel-cover': 'reel-cover', reel: 'reel', carousel: 'carousel' };
 
 const today = () => new Date().toISOString().slice(0, 10);
 const pad = (n) => String(n).padStart(3, '0');
@@ -332,6 +332,21 @@ export function patchStudy(number, patch, by = 'dashboard') {
   }
   if (patch.tags) { const t = [...new Set(patch.tags.map((x) => String(x).trim().toLowerCase()).filter(Boolean))]; if (JSON.stringify(t) !== JSON.stringify(s.tags || [])) { s.tags = t; log(s, by, 'Tags: ' + t.join(', ')); } }
   if (patch.social) s.social = { ...(s.social || {}), ...patch.social };
+  if (patch.carousels) {
+    /* carousels are references only: a slide names its source ('master') and a crop, never image data */
+    const num = (v) => typeof v === 'number' && Number.isFinite(v);
+    for (const c of patch.carousels) {
+      if (!c.id || !Array.isArray(c.slides) || !c.slides.length) throw new Error('a carousel needs an id and slides');
+      if (c.status && c.status !== 'draft' && c.status !== (s.carousels || []).find((x) => x.id === c.id)?.status) throw new Error('carousel status changes only on the owner\'s word');
+      for (const sl of c.slides) {
+        if (sl.source && sl.source !== 'master') throw new Error('a slide can only reference the master');
+        if (sl.source && !s.master) throw new Error('this study has no master yet');
+        if (sl.crop && !['x', 'y', 'w'].every((k) => num(sl.crop[k]) && sl.crop[k] >= 0 && sl.crop[k] <= 1)) throw new Error('crop values are fractions from 0 to 1');
+        if (/data:|base64/.test(JSON.stringify(sl))) throw new Error('slides store references, not image data');
+      }
+    }
+    if (JSON.stringify(patch.carousels) !== JSON.stringify(s.carousels || [])) { s.carousels = patch.carousels; log(s, by, 'Carousels edited'); }
+  }
   return writeStudy(s);
 }
 

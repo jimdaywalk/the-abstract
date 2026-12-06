@@ -173,3 +173,22 @@
 .st-plans li > span { display: flex; flex-direction: column; }
 .st-hist { border-style: dashed; }
 .st-hist p.mono { white-space: pre-wrap; }
+
+/* carousels */
+.cr-name { font: inherit; padding: 4px 6px; min-width: 240px; }
+.cr-strip { display: flex; gap: 10px; padding: 8px 16px; overflow-x: auto; }
+.cr-thumb { position: relative; padding: 0; border: 2px solid transparent; background: none; cursor: pointer; }
+.cr-thumb.on { border-color: var(--accent, #B83F2D); }
+.cr-thumb i { position: absolute; left: 4px; top: 2px; font: 500 10px/1 var(--mono, monospace); font-style: normal; color: #fff; mix-blend-mode: difference; }
+.cr-edit { display: flex; gap: 24px; padding: 8px 16px 16px; align-items: flex-start; flex-wrap: wrap; }
+.cr-form { flex: 1; min-width: 320px; display: flex; flex-direction: column; gap: 6px; }
+.cr-form textarea { font: inherit; padding: 6px; width: 100%; box-sizing: border-box; }
+.cr-form .num { width: 64px; }
+.cr-range { display: inline-flex; align-items: center; gap: 4px; margin-right: 8px; font-size: 11px; }
+.cr-range input { width: 90px; }
+.cr-grid-wrap { padding: 8px 16px 24px; }
+.cr-grid { display: grid; grid-template-columns: repeat(3, 150px); gap: 3px; margin-top: 8px; }
+.cr-tile { width: 150px; height: 200px; overflow: hidden; background: #222; }
+.cr-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cr-tile.on { outline: 2px solid var(--accent, #B83F2D); outline-offset: -2px; }
+.cr-form .row-c { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }

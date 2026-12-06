@@ -280,5 +280,112 @@
     }
    ]
   }
+ },
+ "p2-02-editorial-v2": {
+  "fmt": "post",
+  "img": "02",
+  "d": {
+   "bg": "paper",
+   "art": {
+    "x": 120,
+    "y": 258,
+    "s": 840
+   },
+   "items": [
+    {
+     "type": "text",
+     "style": "display",
+     "stop": true,
+     "id": "stmt",
+     "en": "COME AS YOU ARE.",
+     "jp": "そのままの自分で。",
+     "size": 76,
+     "align": "left",
+     "color": "charcoal",
+     "x": 120,
+     "y": 80,
+     "width": 840,
+     "jpScale": 0.5
+    }
+   ]
+  }
+ },
+ "p5-06-editorial-v2": {
+  "fmt": "post",
+  "img": "06",
+  "d": {
+   "bg": "charcoal",
+   "art": {
+    "x": 150,
+    "y": 180,
+    "s": 780
+   },
+   "items": [
+    {
+     "type": "text",
+     "style": "display",
+     "stop": true,
+     "id": "a",
+     "en": "FAMILIAR FACES.",
+     "jp": "見慣れた顔。",
+     "size": 66,
+     "align": "left",
+     "color": "ivory",
+     "x": 64,
+     "y": 44,
+     "width": 900,
+     "jpScale": 0.56
+    },
+    {
+     "type": "text",
+     "style": "display",
+     "stop": true,
+     "id": "b",
+     "en": "UNFAMILIAR SOUNDS.",
+     "jp": "聴き慣れない音。",
+     "size": 66,
+     "align": "right",
+     "color": "ivory",
+     "x": 1016,
+     "y": 1180,
+     "width": 900,
+     "jpScale": 0.56
+    }
+   ]
+  }
+ },
+ "p3-04-reel-cover-v2": {
+  "fmt": "story",
+  "img": "04",
+  "d": {
+   "bg": "charcoal",
+   "storyFit": "plate",
+   "art": {
+    "x": 0,
+    "y": 0,
+    "s": 1080,
+    "story": {
+     "x": 60,
+     "y": 250,
+     "s": 880
+    }
+   },
+   "items": [
+    {
+     "id": "wm",
+     "type": "wordmark",
+     "lockup": "header",
+     "size": 30,
+     "align": "left",
+     "color": "ivory",
+     "x": 64,
+     "y": 150,
+     "story": {
+      "x": 60,
+      "y": 1392
+     }
+    }
+   ]
+  }
  }
 }

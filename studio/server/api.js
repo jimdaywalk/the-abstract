@@ -142,7 +142,7 @@ async function runStudyRender(job, { number, mode, seconds, origin }) {
 }
 
 const ART_TYPES = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4' };
-const ART_PATH = /^\/art\/((?:studies\/(?:\d\d|supplementary\/S\d\d)-[a-z0-9-]+\/(?:variations|masters|references|social|motion))|(?:archive\/geometric\/(?:krea-set-1|krea-set-2|krea-set-2-working)))\/([\w.-]+\.(png|jpe?g|webp|svg|mp4))$/;
+const ART_PATH = /^\/art\/((?:studies\/(?:\d\d|supplementary\/S\d\d)-[a-z0-9-]+\/(?:variations|masters|references|social|motion))|(?:archive\/geometric\/(?:krea-set-1|krea-set-2|krea-set-2-working))|(?:campaigns\/instagram-launch\/(?:drafts|previews)))\/([\w.-]+\.(png|jpe?g|webp|svg|mp4))$/;
 
 export default function studioApi() {
   return {

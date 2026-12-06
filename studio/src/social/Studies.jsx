@@ -10,6 +10,7 @@ import { PostCanvas, renderPng } from './PostCanvas.jsx';
 import { Colors } from './Editor.jsx';
 import { Section, Seg, Btn } from '../ui/controls.jsx';
 import { COLOR_NAMES, loadFontsFor } from './render.js';
+import { CarouselPanel } from './Carousel.jsx';
 
 const PUB_FORMATS = { post: 'Post 4:5', story: 'Story 9:16', reel: 'Reel 9:16' };
 const STATUS_ORDER = ['draft', 'review', 'approved', 'ready', 'published'];
@@ -292,6 +293,8 @@ function Detail({ s, data, palette, colorNames, image, tick, act, say }) {
           <ul className="st-list">{s.derivatives.slice().reverse().map((d) => <li key={d.file}><a href={fileUrl(s, d.file)} target="_blank" rel="noreferrer">{d.file.split('/').pop()}</a><span>{d.date}</span></li>)}</ul>
         )}
       </Section>
+
+      <CarouselPanel s={s} image={image} palette={palette} colorNames={colorNames} tick={tick} act={act} say={say} />
 
       <Section title="Versions" aside={<span className="st-imp"><input value={importNote} onChange={(e) => setImportNote(e.target.value)} placeholder="Note for the new version" /><Btn quiet onClick={() => fileRef.current.click()}>Import version</Btn><input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden onChange={(e) => e.target.files[0] && importFile(e.target.files[0])} /></span>}>
         {(s.versions || []).length === 0 ? <p className="hint">No versions yet. Upload one here or send it to Claude with its study number.</p> : (
