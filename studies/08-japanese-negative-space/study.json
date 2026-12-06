@@ -11,7 +11,38 @@
   "master": null,
   "masters": [],
   "versions": [],
-  "references": [],
+  "references": [
+    {
+      "r": 1,
+      "file": "references/ta-08-japanese-negative-space-ref-001-krea-25ed09c6-d772-46ed-b0c8-e52c6ffb0d8c.png",
+      "date": "2026-12-06",
+      "note": "Owner reference for the ma companion painting (Krea). Central cobalt column with black arc marks, red slash, charcoal symbols and torn paper at both edges"
+    },
+    {
+      "r": 2,
+      "file": "references/ta-08-japanese-negative-space-ref-002-ma-layout-a.png",
+      "date": "2026-12-06",
+      "note": "Composition plan A by Claude (about 60 percent bare linen). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    },
+    {
+      "r": 3,
+      "file": "references/ta-08-japanese-negative-space-ref-003-ma-layout-b.png",
+      "date": "2026-12-06",
+      "note": "Composition plan B by Claude (about 60 percent bare linen). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    },
+    {
+      "r": 4,
+      "file": "references/ta-08-japanese-negative-space-ref-004-ma-layout-c.png",
+      "date": "2026-12-06",
+      "note": "Composition plan C by Claude (about 60 percent bare linen). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    },
+    {
+      "r": 5,
+      "file": "references/ta-08-japanese-negative-space-ref-005-ma-layout-d.png",
+      "date": "2026-12-06",
+      "note": "Composition plan D by Claude (about 60 percent bare linen). A plan, not a style reference: its flat shapes would push Krea toward vector"
+    }
+  ],
   "prompts": [
     {
       "id": "p1",
@@ -22,6 +53,50 @@
       "negative": "copyright symbol, crown, skull, crossed-out words, legible text, letters, words, numbers, signature, named artists, Basquiat, Haring, graffiti tags, spray paint, drips, aged or stained paper, sepia, vintage filter, film grain, frame, gallery wall, photo of a room, 3D render, gradients, neon, Japanese flag, red sun, realistic people",
       "forVersion": null,
       "note": "Proposed by Claude for the next generation; not used yet. Avoids the signature devices noted in the 07 review.",
+      "by": "Claude"
+    },
+    {
+      "id": "p2",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Ma A, Across the room. A dense cluster in the lower-left corner: a slab of cobalt impasto, charcoal oil-stick strokes leaning toward the upper right, a torn paper scrap and a small patch of taxi yellow. A much smaller answer in the upper-right corner: one short cadmium red oil-stick stroke and a few charcoal marks. In the middle of the bare linen, a single small red dot that has wandered off on its own. raw expressive painting on exposed off-white linen, about 60 percent of the canvas left completely bare, acrylic impasto, oil stick, torn kraft-paper collage and handwritten charcoal symbols concentrated into two asymmetrical areas that seem to talk to each other across the empty linen, early 1980s downtown painting energy made today, Japanese spatial intelligence, the empty space feels charged, intentional and slightly mischievous, cadmium red, taxi yellow, cobalt blue and charcoal black used sparingly, freshly painted, portrait 4:5",
+      "negative": "Japanese motifs, kanji, calligraphy, enso circle, torii, cherry blossom, wave pattern, red sun, flag, clean vector graphics, flat graphic shapes, gradients, logo, text, letters, words, signature, copyright symbol, crown, skull, faces, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, a central vertical column of blue, frame, gallery wall, photo of a room, 3D render",
+      "forVersion": null,
+      "note": "Ma companion, composition A. Style reference: ref-001 (the owner's painting), medium strength. Layout plan: ref layout-A",
+      "by": "Claude"
+    },
+    {
+      "id": "p3",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Ma B, Call and response. Along the top-left edge, a horizontal phrase of taxi yellow and charcoal with a row of small repeated charcoal arcs like a rhythm. Near the bottom-right, cobalt brushwork repeats the same row of arcs, slightly off the beat and out of order, with one cadmium red accent. A single charcoal line leaves the top cluster toward the other and stops halfway. raw expressive painting on exposed off-white linen, about 60 percent of the canvas left completely bare, acrylic impasto, oil stick, torn kraft-paper collage and handwritten charcoal symbols concentrated into two asymmetrical areas that seem to talk to each other across the empty linen, early 1980s downtown painting energy made today, Japanese spatial intelligence, the empty space feels charged, intentional and slightly mischievous, cadmium red, taxi yellow, cobalt blue and charcoal black used sparingly, freshly painted, portrait 4:5",
+      "negative": "Japanese motifs, kanji, calligraphy, enso circle, torii, cherry blossom, wave pattern, red sun, flag, clean vector graphics, flat graphic shapes, gradients, logo, text, letters, words, signature, copyright symbol, crown, skull, faces, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, a central vertical column of blue, frame, gallery wall, photo of a room, 3D render",
+      "forVersion": null,
+      "note": "Ma companion, composition B. Style reference: ref-001 (the owner's painting), medium strength. Layout plan: ref layout-B",
+      "by": "Claude"
+    },
+    {
+      "id": "p4",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Ma C, Edge talk. A tall narrow column of charcoal, cobalt and torn paper pressed against the left edge. A smaller knot of cadmium red, taxi yellow and charcoal against the lower-right edge. Each side has a hand-drawn charcoal arrow pointing at the other, and both arrows miss. raw expressive painting on exposed off-white linen, about 60 percent of the canvas left completely bare, acrylic impasto, oil stick, torn kraft-paper collage and handwritten charcoal symbols concentrated into two asymmetrical areas that seem to talk to each other across the empty linen, early 1980s downtown painting energy made today, Japanese spatial intelligence, the empty space feels charged, intentional and slightly mischievous, cadmium red, taxi yellow, cobalt blue and charcoal black used sparingly, freshly painted, portrait 4:5",
+      "negative": "Japanese motifs, kanji, calligraphy, enso circle, torii, cherry blossom, wave pattern, red sun, flag, clean vector graphics, flat graphic shapes, gradients, logo, text, letters, words, signature, copyright symbol, crown, skull, faces, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, a central vertical column of blue, frame, gallery wall, photo of a room, 3D render",
+      "forVersion": null,
+      "note": "Ma companion, composition C. Style reference: ref-001 (the owner's painting), medium strength. Layout plan: ref layout-C",
+      "by": "Claude"
+    },
+    {
+      "id": "p5",
+      "date": "2026-12-06",
+      "status": "proposed",
+      "tool": "Krea",
+      "text": "Ma D, Big and small. A heavy band of cobalt impasto and charcoal across the top of the canvas with a scrap of taxi yellow and torn paper. Far below, in the bottom-right corner, a tiny defiant cluster answers back: one cadmium red stroke, a torn scrap and a few charcoal marks. raw expressive painting on exposed off-white linen, about 60 percent of the canvas left completely bare, acrylic impasto, oil stick, torn kraft-paper collage and handwritten charcoal symbols concentrated into two asymmetrical areas that seem to talk to each other across the empty linen, early 1980s downtown painting energy made today, Japanese spatial intelligence, the empty space feels charged, intentional and slightly mischievous, cadmium red, taxi yellow, cobalt blue and charcoal black used sparingly, freshly painted, portrait 4:5",
+      "negative": "Japanese motifs, kanji, calligraphy, enso circle, torii, cherry blossom, wave pattern, red sun, flag, clean vector graphics, flat graphic shapes, gradients, logo, text, letters, words, signature, copyright symbol, crown, skull, faces, aged or stained paper, yellowed canvas, sepia, vintage filter, film grain, a central vertical column of blue, frame, gallery wall, photo of a room, 3D render",
+      "forVersion": null,
+      "note": "Ma companion, composition D. Style reference: ref-001 (the owner's painting), medium strength. Layout plan: ref layout-D",
       "by": "Claude"
     }
   ],
@@ -55,6 +130,51 @@
       "date": "2026-12-06T09:50:00.000Z",
       "by": "Claude",
       "what": "Study created from the owner’s creative direction of 2026-12-06"
+    },
+    {
+      "date": "2026-12-06T10:00:56.774Z",
+      "by": "Claude",
+      "what": "Reference 001 added"
+    },
+    {
+      "date": "2026-12-06T10:02:14.207Z",
+      "by": "Claude",
+      "what": "Prompt p2 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:02:14.303Z",
+      "by": "Claude",
+      "what": "Prompt p3 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:02:14.401Z",
+      "by": "Claude",
+      "what": "Prompt p4 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:02:14.502Z",
+      "by": "Claude",
+      "what": "Prompt p5 recorded (proposed)"
+    },
+    {
+      "date": "2026-12-06T10:02:14.608Z",
+      "by": "Claude",
+      "what": "Reference 002 added"
+    },
+    {
+      "date": "2026-12-06T10:02:14.714Z",
+      "by": "Claude",
+      "what": "Reference 003 added"
+    },
+    {
+      "date": "2026-12-06T10:02:14.818Z",
+      "by": "Claude",
+      "what": "Reference 004 added"
+    },
+    {
+      "date": "2026-12-06T10:02:14.925Z",
+      "by": "Claude",
+      "what": "Reference 005 added"
     }
   ]
 }
