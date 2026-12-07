@@ -1798,7 +1798,11 @@
 
       const mapsEl = byId('eventMapsLink');
       const mapsQuery = String(EVENT.mapsQuery || '').trim();
-      if (mapsEl && mapsQuery) {
+      const mapsUrl = String(EVENT.mapsUrl || '').trim();
+      if (mapsEl && /^https:\/\//.test(mapsUrl)) {
+        mapsEl.href = mapsUrl;
+        mapsEl.hidden = false;
+      } else if (mapsEl && mapsQuery) {
         mapsEl.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapsQuery);
         mapsEl.hidden = false;
       }

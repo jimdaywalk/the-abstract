@@ -24,7 +24,7 @@ window.THE_ABSTRACT_EVENT = {
      Never put a guessed or placeholder value here: use TBA / TBD. */
   date:     { en: 'FRI 18 DEC 2026', jp: '2026年12月18日（金）' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
   time:     { en: '23:00 TILL LATE', jp: '23時から' },   // e.g. { en: '18:00 TILL LATE', jp: '18時から' }
-  location: { en: 'Tokyo', jp: '東京' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
+  location: { en: 'S TOKYO', jp: '' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
 
   /* Venue name, shown as its own row once confirmed.
      e.g. { en: 'Bar Name', jp: '' }   (venue names are not translated) */
@@ -40,6 +40,10 @@ window.THE_ABSTRACT_EVENT = {
      Venue name and/or address, e.g. 'WWW X, Shibuya, Tokyo'.
      Leave empty ('') and the FIND US button is hidden. */
   mapsQuery: '',
+
+  /* Exact Google Maps link for the FIND US button (e.g. a maps.app.goo.gl
+     share link). When filled in it is used instead of mapsQuery. */
+  mapsUrl: 'https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A',
 
   /* ---------- Flyer ----------
      Put the image in public/assets/flyers/.

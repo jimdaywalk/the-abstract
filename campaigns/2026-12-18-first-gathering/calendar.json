@@ -10,12 +10,11 @@
     "confirmed": [
       "date",
       "city",
-      "time"
+      "time",
+      "venue"
     ],
     "unconfirmed": [
-      "venue",
       "admission",
-      "directions",
       "lineup beyond DayWalk and Redog (D-023)",
       "VJ",
       "FOOD"
@@ -25,7 +24,9 @@
       "Redog",
       "DayWalk",
       "More TBA"
-    ]
+    ],
+    "venue": "S TOKYO",
+    "mapsUrl": "https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A"
   },
   "channels": {
     "feed": "Feed post or carousel",
