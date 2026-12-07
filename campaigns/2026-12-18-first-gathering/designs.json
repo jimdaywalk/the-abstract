@@ -1829,5 +1829,300 @@
         }
       ]
     }
+  },
+  "flyer-A-arrival-v3": {
+    "fmt": "post",
+    "img": "07",
+    "d": {
+      "bg": "indigo",
+      "art": {
+        "x": 64,
+        "y": 64,
+        "s": 560
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "stacked",
+          "size": 68,
+          "color": "ivory",
+          "x": 660,
+          "y": 70,
+          "align": "left"
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRI 18 DEC",
+          "jp": "12月18日（金）",
+          "size": 150,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 830,
+          "width": 900,
+          "jpScale": 0.24,
+          "stop": false
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "S TOKYO",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 330,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "lk",
+          "type": "text",
+          "style": "label",
+          "en": "DJ",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 660,
+          "y": 420,
+          "width": 330,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "style": "display",
+          "en": "REDOG",
+          "jp": "",
+          "size": 50,
+          "align": "left",
+          "color": "ivory",
+          "x": 660,
+          "y": 470,
+          "width": 330,
+          "jpScale": 0.5,
+          "stop": false
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "style": "display",
+          "en": "DAYWALK",
+          "jp": "",
+          "size": 50,
+          "align": "left",
+          "color": "ivory",
+          "x": 660,
+          "y": 540,
+          "width": 330,
+          "jpScale": 0.5,
+          "stop": false
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "style": "label",
+          "en": "MORE TBA",
+          "jp": "近日発表",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 660,
+          "y": 630,
+          "width": 330,
+          "jpScale": 0.95,
+          "stop": false
+        }
+      ]
+    }
+  },
+  "flyer-A-arrival-story-v2": {
+    "fmt": "story",
+    "img": "07",
+    "d": {
+      "bg": "indigo",
+      "art": {
+        "x": 90,
+        "y": 300,
+        "s": 600,
+        "story": {
+          "x": 90,
+          "y": 300,
+          "s": 600
+        }
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "stacked",
+          "size": 56,
+          "color": "ivory",
+          "x": 660,
+          "y": 70,
+          "align": "left",
+          "story": {
+            "x": 720,
+            "y": 306
+          }
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRI 18 DEC",
+          "jp": "12月18日（金）",
+          "size": 150,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 830,
+          "width": 900,
+          "jpScale": 0.24,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1110
+          }
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "S TOKYO",
+          "jp": "",
+          "size": 28,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1470
+          }
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 28,
+          "align": "left",
+          "color": "ochre",
+          "x": 330,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 380,
+            "y": 1470
+          }
+        },
+        {
+          "id": "lk",
+          "type": "text",
+          "style": "label",
+          "en": "DJ",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 720,
+          "y": 600,
+          "width": 330,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 720,
+            "y": 600
+          }
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "style": "display",
+          "en": "REDOG",
+          "jp": "",
+          "size": 50,
+          "align": "left",
+          "color": "ivory",
+          "x": 720,
+          "y": 650,
+          "width": 330,
+          "jpScale": 0.5,
+          "stop": false,
+          "story": {
+            "x": 720,
+            "y": 650
+          }
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "style": "display",
+          "en": "DAYWALK",
+          "jp": "",
+          "size": 50,
+          "align": "left",
+          "color": "ivory",
+          "x": 720,
+          "y": 720,
+          "width": 330,
+          "jpScale": 0.5,
+          "stop": false,
+          "story": {
+            "x": 720,
+            "y": 720
+          }
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "style": "label",
+          "en": "MORE TBA",
+          "jp": "近日発表",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 720,
+          "y": 810,
+          "width": 330,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 720,
+            "y": 810
+          }
+        }
+      ]
+    }
   }
 }
