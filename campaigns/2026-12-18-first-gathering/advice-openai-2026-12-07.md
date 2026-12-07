@@ -924,3 +924,837 @@ If you only do 10 things, do these:
 8. Place posters and flyers in 15 high-fit locations.
 9. Create arrival cards with playlist and email QR.
 10. Capture the night beautifully and collect contacts for the next signal.
+
+---
+
+# Follow-up (same day): 200+ followers, Stories, new designs
+
+## Immediate priority
+
+With 200+ followers, you now have enough attention to start converting, but you still have one major blocker:
+
+**Admission and RSVP must be decided in the next 24 hours.**
+
+Until then, every post has hidden friction. People may like the identity, but they cannot easily decide to come.
+
+If you cannot decide ticketing today, use this interim path:
+
+- Add a simple **interest form** today: name, email, Instagram, “I may come”
+- Frame it as: **“Leave a signal. We will send final details.”**
+- Then decide admission by Tuesday evening at the latest
+
+Do not wait for the perfect system.
+
+---
+
+# 1. Exact Stories for the next 3 days
+
+The goal of the next 3 days is not more awareness. It is to identify who is warm, get replies and move people into DMs or an RSVP list.
+
+Use 5 to 7 frames per day. Keep them calm, direct and useful.
+
+---
+
+## Monday 7 Dec, tonight
+
+### Purpose
+Turn passive followers into signal-givers. Do not over-explain the brand.
+
+### Story 1
+**Visual:** Poster A, full-screen
+
+**Text:**
+> THE ABSTRACT. 01  
+> Friday 18 December  
+> 23:00 till late  
+> S TOKYO
+
+**Sticker:** Link sticker to theabstract.jp  
+**Sticker text:** Details
+
+---
+
+### Story 2
+**Visual:** black or ivory background, logo small
+
+**Text:**
+> 11 days.  
+> First gathering.  
+> Warm sounds, open faces, no performance required.
+
+Japanese:
+> あと11日。  
+> 初めての集まりです。  
+> 無理に話さなくても大丈夫です。
+
+No sticker.
+
+---
+
+### Story 3
+**Visual:** one approved painting, preferably staircase-related
+
+**Text:**
+> Come alone or bring someone curious.
+
+Japanese:
+> ひとりでも、誰かと一緒でも。
+
+**Sticker:** Poll  
+Options:
+> Coming alone  
+> Bringing someone
+
+This is very useful. Anyone who votes is a warm lead.
+
+---
+
+### Story 4
+**Visual:** playlist cover or cropped painting
+
+**Text:**
+> What should the room sound like?
+
+Japanese:
+> どんな音が流れてほしいですか？
+
+**Sticker:** Question sticker  
+Prompt:
+> Send us one track
+
+Reply to every answer. These people are your best prospects.
+
+---
+
+### Story 5
+**Visual:** simple structured card
+
+**Text:**
+> Want final details when they are ready?
+
+Japanese:
+> 詳細が決まり次第、受け取りたい方へ。
+
+**Sticker:** Question sticker  
+Prompt:
+> Leave your email or IG
+
+Better if you can use a link sticker to a form:
+> Leave a signal
+
+If no form exists yet, use question sticker tonight and manually collect.
+
+---
+
+### Story 6
+**Visual:** Poster A or logo
+
+**Text:**
+> If someone came to mind, send this to them.
+
+Japanese:
+> 思い浮かぶ人がいたら、送ってください。
+
+**Sticker:** Link sticker to site
+
+---
+
+### What to do after posting tonight
+
+For every poll vote, track reply or question response:
+
+1. React quickly
+2. Send a short DM
+3. Do not hard sell
+
+Example DM:
+
+> Thank you. We are gathering the first room now. If Friday 18 fits, we would love to see you there.
+
+For track responses:
+
+> This is a good one. It fits the room. Are you thinking of coming on the 18th?
+
+For people who vote “Coming alone”:
+
+> Coming alone is completely welcome. That is part of the idea. We will share final details soon.
+
+---
+
+## Tuesday 8 Dec
+
+### Purpose
+Answer hesitation. Make the night feel easy to enter.
+
+If admission or RSVP is decided by then, include it. If not, do not fake certainty.
+
+---
+
+### Story 1
+**Visual:** calm structured card
+
+**Text:**
+> Can I come alone?  
+> Yes.
+
+Japanese:
+> ひとりでも大丈夫ですか？  
+> はい。
+
+No sticker.
+
+---
+
+### Story 2
+**Visual:** approved painting or logo
+
+**Text:**
+> Is it a club night?  
+> Not exactly.  
+> Music first. Conversation if it happens. No VIP.
+
+Japanese:
+> クラブイベントですか？  
+> 少し違います。  
+> 音楽が中心。会話は自然に。VIPはありません。
+
+No sticker.
+
+---
+
+### Story 3
+**Visual:** playlist screenshot
+
+**Text:**
+> Jazz, soul, funk, golden-era hip-hop, downtempo, underground house.
+
+Japanese:
+> ジャズ、ソウル、ファンク、ヒップホップ、ダウンテンポ、ハウス。
+
+**Sticker:** Link sticker to Spotify playlist  
+**Sticker text:** Listen
+
+---
+
+### Story 4
+**Visual:** black background, small logo
+
+**Text:**
+> What time would you arrive?
+
+Japanese:
+> 何時ごろ来ますか？
+
+**Sticker:** Poll  
+Options:
+> Around 23:00  
+> After midnight
+
+This helps operations and gives DM targets.
+
+---
+
+### Story 5
+**Visual:** Poster A
+
+If admission is decided:
+
+> Friday 18 December  
+> 23:00 till late  
+> S TOKYO  
+> Admission: ¥____  
+> Details in bio
+
+Japanese:
+> 12月18日 金曜日  
+> 23:00から  
+> S TOKYO  
+> 入場: ¥____  
+> 詳細はプロフィールへ
+
+**Sticker:** Link to site or RSVP
+
+If admission is still undecided:
+
+> Friday 18 December  
+> 23:00 till late  
+> S TOKYO  
+> Final entry details this week
+
+Japanese:
+> 12月18日 金曜日  
+> 23:00から  
+> S TOKYO  
+> 入場詳細は今週お知らせします
+
+**Sticker:** Link to site
+
+But candidly: avoid being in this second version by Tuesday night.
+
+---
+
+### Story 6
+**Visual:** simple structured card
+
+**Text:**
+> Want us to send the final details?
+
+Japanese:
+> 詳細を受け取りたい方へ。
+
+**Sticker:** Link to interest form  
+Sticker text:
+> Leave a signal
+
+If no form:
+Question sticker:
+> Email or IG
+
+---
+
+### Story 7
+**Visual:** repost any replies from Monday, anonymised
+
+**Text:**
+> Tracks people sent us.
+
+Japanese:
+> 届いた曲。
+
+Tag nobody unless they want it.
+
+---
+
+### What to do Tuesday
+
+Create a “warm follower” list manually:
+
+- People who voted in polls
+- People who sent tracks
+- People who clicked links if visible
+- People who replied to Stories
+- People who followed after seeing Poster A
+- People who are Tokyo-based and high-fit
+
+DM 25 to 40 of them.
+
+Message:
+
+> Thanks for following. We are putting together the first gathering on Friday 18 at S TOKYO. If the music and feeling fit you, we would love to see you there.
+
+If you have RSVP:
+
+> You can leave a signal here so we can send final details.
+
+---
+
+## Wednesday 9 Dec
+
+### Purpose
+Use distribution through people with trust. This should be DJ or venue day.
+
+If possible, make Wednesday a **Redog Collab day** in the feed, then support it with Stories.
+
+---
+
+### Story 1
+**Visual:** Redog card or cropped artwork with name
+
+**Text:**
+> Redog plays THE ABSTRACT. 01  
+> Friday 18 December  
+> S TOKYO
+
+Japanese:
+> Redog 出演  
+> 12月18日 金曜日  
+> S TOKYO
+
+**Sticker:** Mention Redog
+
+---
+
+### Story 2
+**Visual:** simple type card
+
+Ask Redog for 3 words or 3 moods. Example:
+
+> Redog’s room:  
+> warm  
+> percussive  
+> unexpected
+
+Japanese:
+> Redogの空気:  
+> あたたかい  
+> リズム  
+> 予想外
+
+No sticker.
+
+---
+
+### Story 3
+**Visual:** playlist screenshot or track artwork if allowed
+
+**Text:**
+> One track from Redog’s orbit.
+
+Japanese:
+> Redogからの一曲。
+
+**Sticker:** Music sticker if available, or link to playlist
+
+Only post if Redog actually supplied it. Do not invent.
+
+---
+
+### Story 4
+**Visual:** Poster A
+
+**Text:**
+> Who should come with you?
+
+Japanese:
+> 誰と来たいですか？
+
+**Sticker:** “Add yours” sticker or question sticker  
+Prompt:
+> Tag someone curious
+
+Use this carefully. If it feels too thirsty, use:
+> Send this to one person
+
+---
+
+### Story 5
+**Visual:** venue map screenshot or access crop
+
+**Text:**
+> S TOKYO  
+> Map linked in bio
+
+Japanese:
+> S TOKYO  
+> 地図はプロフィールから
+
+**Sticker:** Link to Google Maps or site
+
+---
+
+### Story 6
+**Visual:** structured card
+
+If RSVP exists:
+
+> RSVP helps us prepare the room.
+
+Japanese:
+> RSVPしてもらえると準備の参考になります。
+
+**Sticker:** RSVP link
+
+If no RSVP:
+
+> Reply “18” and we will send final details.
+
+Japanese:
+> 「18」と返信してくれたら詳細を送ります。
+
+**Sticker:** DM me sticker if available
+
+---
+
+### Story 7
+**Visual:** black background, logo
+
+**Text:**
+> First gathering.  
+> No VIP.  
+> No dress code.  
+> Come as you are.
+
+Japanese:
+> 初めての集まり。  
+> VIPなし。  
+> ドレスコードなし。  
+> そのままでどうぞ。
+
+**Sticker:** Countdown sticker to event
+
+---
+
+## How to turn the 200 followers into attendees
+
+You need to move people through this path:
+
+**Follower → interaction → DM → detail link → attendance**
+
+Do not hope they just see the poster and come.
+
+### Do this manually
+
+Create a simple spreadsheet or Notes list:
+
+Columns:
+- IG handle
+- Tokyo-based?
+- interacted?
+- track sent?
+- RSVP?
+- likely coming?
+- invited personally?
+- follow-up date
+
+### Segment followers into 4 groups
+
+#### Group 1: Warmest
+People who reply, vote or send tracks.
+
+Action:
+- DM within 2 hours
+- Ask if they are thinking of coming
+- Send details
+
+#### Group 2: High-fit but quiet
+Designers, musicians, photographers, writers, stylists, café people, venue people.
+
+Action:
+- Personal DM
+- Mention why they came to mind
+
+Example:
+
+> Your work came to mind for this. We are making a first gathering around warm music and easy conversation on Friday 18 at S TOKYO. No pressure, but we would love to see you there.
+
+#### Group 3: Friends of DJs and venue
+People engaging with Redog, DayWalk and S TOKYO.
+
+Action:
+- Use Collab posts and ask DJs to repost
+- Reply to their Story reactions
+- Do not cold-spam everyone
+
+#### Group 4: Passive followers
+People who only followed.
+
+Action:
+- Stories with polls and questions
+- Repost the practical info
+- Link sticker daily
+
+### Target numbers for the next 3 days
+
+From 200 followers, aim for:
+
+- 60 Story interactions
+- 40 DMs
+- 25 clear maybes
+- 15 to 20 RSVPs or email signals
+- 10 personal shares by trusted people
+
+That would be good at this stage.
+
+---
+
+# 2. Do you need new visual designs?
+
+## Short answer
+
+You do **not** need more paintings.
+
+You need a few practical visual assets that make the event easier to understand, easier to share and easier to attend.
+
+Right now you have enough expressive material. What is missing is conversion design.
+
+---
+
+## Make these 6 lean assets
+
+### 1. Master event information card
+
+Format:
+- 4:5 feed
+- 9:16 Story
+- optionally square
+
+Use:
+- structured visual language
+- ivory or black background
+- small logo
+- no new artwork needed
+
+Must include:
+- THE ABSTRACT. 01
+- Friday 18 December
+- 23:00 till late
+- S TOKYO
+- Redog
+- DayWalk
+- More TBA only if still true
+- admission once decided
+- theabstract.jp
+
+This becomes your pinned clarity post.
+
+---
+
+### 2. Story FAQ cards
+
+Make 6 templates:
+
+- Can I come alone?
+- What kind of music?
+- Is there a dress code?
+- Where is it?
+- Do I need to RSVP?
+- How much is admission?
+
+Use the same structured design. Keep them plain.
+
+These will outperform another beautiful abstract image because they remove hesitation.
+
+---
+
+### 3. DJ cards for Collab posts
+
+One for Redog, one for DayWalk.
+
+Format:
+- 4:5 feed
+- 9:16 Story
+
+Use:
+- one approved painting crop
+- DJ name
+- date
+- S TOKYO
+- 3 words from the DJ, if supplied
+
+Do not make it look like a generic DJ flyer. No big posed DJ imagery unless it is tasteful and supplied.
+
+---
+
+### 4. Access card and Reel cover
+
+You need one clean access asset.
+
+Format:
+- Story
+- Reel cover
+
+Text:
+> How to arrive  
+> S TOKYO  
+> Friday 18 December
+
+Use a map crop only in Stories or on the site. For feed, use a calm venue approach shot or structured card.
+
+---
+
+### 5. RSVP or “leave a signal” card
+
+If you use a form, make one card that says:
+
+> Leave a signal.  
+> We will send final details.
+
+Japanese:
+> 合図を残してください。  
+> 詳細をお送りします。
+
+This is more on-brand than “RSVP now.”
+
+Use it in Stories and on the website.
+
+---
+
+### 6. Coin card
+
+Only make this if delivery is confirmed or if the wording is careful.
+
+Safe wording before delivery:
+
+> A small signal is being made for the first gathering.
+
+Japanese:
+> 初めての集まりのために、小さな合図を制作中です。
+
+Do **not** say:
+- available at the door
+- first 50 get one
+- bring this Friday
+
+unless the coins are physically in hand.
+
+Once delivered:
+
+> Some will be handed person to person before Friday.
+
+This keeps it warm, not exclusive.
+
+---
+
+## What to reuse
+
+Reuse:
+- Poster A for direct event reminders
+- the official logo for profile, final info cards and Story end cards
+- the nine paintings as texture and mood
+- playlist cover for music-related posts
+
+Do not generate more Krea paintings unless there is a specific gap.
+
+---
+
+## What to make new
+
+Make new:
+- structured information card
+- FAQ Story cards
+- DJ Collab cards
+- RSVP or signal card
+- access card
+- coin photo card after delivery
+
+That is enough.
+
+---
+
+## Important candid note on the AI paintings
+
+Since you are using Krea, be careful with public language.
+
+Avoid saying or implying that the images are physical oil paintings, charcoal works or torn-paper originals unless they actually exist physically.
+
+Publicly, you can call them:
+- paintings
+- images
+- visual studies
+- artwork
+- visual language
+
+But I would avoid:
+- handmade
+- original oil painting
+- charcoal on paper
+- torn paper work
+
+unless accurate. The identity can still be strong without overclaiming process.
+
+---
+
+# 3. What I would change now given 200+ followers
+
+## 1. Move faster than the original plan
+
+With 200 followers already, do not spend 3 to 4 days “introducing” the brand.
+
+You have attention now. Convert it.
+
+This means:
+- practical info sooner
+- DJ Collabs sooner
+- RSVP or signal form sooner
+- more DMs now
+
+---
+
+## 2. Post less beautifully, communicate more clearly
+
+The approved launch sequence is still useful, but do not let it delay:
+
+- admission
+- RSVP
+- access
+- artist posts
+- final info
+
+If a beautiful brand carousel is not helping people decide to come, deprioritise it.
+
+---
+
+## 3. Treat Stories as the main conversion channel
+
+At 200 followers, Stories are more important than feed polish.
+
+Stories should now do four things daily:
+
+1. remind
+2. reduce hesitation
+3. ask for interaction
+4. move to DM or RSVP
+
+Every Story sequence should include one action:
+- link
+- poll
+- question
+- reply
+- countdown
+- send to someone
+
+---
+
+## 4. Start DMs tonight
+
+Do not wait until the account looks more complete.
+
+Tonight:
+- DM everyone who votes
+- DM everyone who sends a track
+- DM 15 to 20 high-fit followers manually
+
+Tuesday:
+- another 25 to 40
+
+Wednesday:
+- everyone who engages with the DJ Collab
+
+This is how a first gathering fills.
+
+---
+
+## 5. Do not promote the coin until it is real
+
+The coin is strong, but uncertain delivery makes it risky.
+
+Use it internally as motivation. Publicly, wait until either:
+
+- delivery is confirmed, or
+- you phrase it as “being made”
+
+If it arrives Sunday, great. Then use it Monday or Tuesday as a person-to-person object.
+
+---
+
+## 6. Add one simple capture system now
+
+Even before admission is decided, start collecting signals.
+
+Best wording:
+
+> Leave a signal for the first gathering.
+
+Fields:
+- email
+- Instagram
+- name, optional
+- coming alone or with someone, optional
+- one track, optional
+
+This fits the concept better than a normal RSVP.
+
+---
+
+## Revised priority list for the next 24 hours
+
+1. Decide admission.
+2. Create a simple signal or RSVP form.
+3. Update website and Instagram bio.
+4. Post tonight’s Story sequence.
+5. Start replying and DMing manually.
+6. Make the master event info card.
+7. Prepare Redog and DayWalk Collab cards.
+8. Ask venue and DJs to repost or Collab.
+9. Submit listings.
+10. Do not make more paintings. Make useful assets.
