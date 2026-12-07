@@ -12,7 +12,7 @@ an invitation. "Come up."
 
 ## Facts (from `public/event.js`, 2026-12-06)
 - Date: TBA · Time: TBA · Location: TBD · Venue: none
-- DJ: Special Guest, DayWalk, Redog, Yutaka Ushiro, Takumi Watanabe (confirmation pending, D-023)
+- DJ: DayWalk, Redog. No other DJs are confirmed (D-099); add names only when confirmed
 - VJ: TBD · Food: TBD
 
 ## Open decisions before announcing

@@ -167,8 +167,8 @@ The existing collection covers every piece. The genuine gaps are:
 
 1. **Time, venue and admission.** These decide whether the announcement can
    move to 11 December.
-2. **Lineup:** are Special Guest, Yutaka Ushiro and Takumi Watanabe confirmed
-   (D-023)? Until then only DayWalk and Redog appear.
+2. **Lineup:** resolved (D-099). Only DayWalk and Redog are confirmed; no
+   other DJ is named anywhere until confirmed.
 3. **VJ and FOOD:** confirmed or not, and names as they write them.
 4. **The schedule:** approve it, including the save-the-date Story on
    10 December.
