@@ -286,6 +286,13 @@
       color: var(--ochre);
     }
 
+    /* Contact: an email link, not a page section, set apart below the three destinations */
+    .menu-link--contact {
+      margin-top: 6px;
+      border-top: 1px solid var(--ivory-faint);
+      padding-top: 14px;
+    }
+
     /* ================= SHARED LAYOUT ================= */
     .section {
       position: relative;
@@ -1331,6 +1338,10 @@
           <a href="#about" class="menu-link">
             <span>About</span>
             <span class="jp" lang="ja">この場所について</span>
+          </a>
+          <a href="mailto:hello@theabstract.jp" class="menu-link menu-link--contact">
+            <span>Contact <span class="arrow-icon" aria-hidden="true">↗</span></span>
+            <span class="jp" lang="ja">お問い合わせ</span>
           </a>
         </nav>
       </div>

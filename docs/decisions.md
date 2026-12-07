@@ -119,6 +119,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-091 | 2026-12-06 | Website lineup for 18 December: Redog, DayWalk, then More TBA. Special Guest, Yutaka Ushiro and Takumi Watanabe removed until confirmed (resolves the website side of D-023) | Owner instruction | Owner |
 | D-092 | 2026-12-06 | Website hosted on Cloudflare Workers static assets (Git-connected Workers Builds) instead of Pages; only `public/` is deployed. Live at the workers.dev address until theabstract.jp is added to Cloudflare | Direct upload from the cloud session was blocked; the dashboard Git connection deploys every push | Owner |
 | D-093 | 2026-12-07 | Venue for 18 December: S TOKYO. The site's LOCATION row reads S TOKYO and FIND US opens the owner's Google Maps link (new optional `mapsUrl` in `event.js`, used before `mapsQuery`) | Owner instruction | Owner |
+| D-094 | 2026-12-07 | CONTACT / お問い合わせ added to the header menu as a mailto link to hello@theabstract.jp, set apart below the three section destinations by a hairline. The navigation still has three destinations; the footer CONTACT link stays | Owner request: a visible contact link | Owner |
 
 ## Rejected (do not suggest again)
 
