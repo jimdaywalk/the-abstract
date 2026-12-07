@@ -1,4 +1,4 @@
-# The Walk: DJ introduction (draft, not approved)
+# The Walk: DJ introduction (carousel and Story posted 7 December, D-100; Reel still a draft)
 
 Source: two Krea generations from prompt D "The Walk" (`../../krea-dj-intro.md`),
 supplied by the owner on 7 December 2026. Originals kept untouched as `krea-*-v001.jpg`.
