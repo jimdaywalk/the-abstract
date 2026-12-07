@@ -1,1348 +1,1559 @@
 {
- "05-option-1": {
-  "fmt": "post",
-  "img": "05",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 300,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "ODD ONES IN.",
-     "jp": "変わり者、どうぞ中へ。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
+  "05-option-1": {
+    "fmt": "post",
+    "img": "05",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 300,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "ODD ONES IN.",
+          "jp": "変わり者、どうぞ中へ。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
     }
-   ]
+  },
+  "05-option-2": {
+    "fmt": "post",
+    "img": "05",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 380,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "NOBODY MATCHES.\nNOBODY MINDS.",
+          "jp": "だれも似てない。 / だれも気にしない。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
+    }
+  },
+  "05-option-3": {
+    "fmt": "post",
+    "img": "05",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 380,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "SAME ROOM.\nDIFFERENT PLANETS.",
+          "jp": "同じ部屋。 / ちがう惑星。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
+    }
+  },
+  "05-option-4": {
+    "fmt": "post",
+    "img": "05",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 380,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "ASSEMBLY\nNOT REQUIRED.",
+          "jp": "集まっても、そろわない。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
+    }
+  },
+  "05-option-5": {
+    "fmt": "post",
+    "img": "05",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 300,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "ONE OF EACH.",
+          "jp": "ひとりずつ、ぜんぶ別物。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
+    }
+  },
+  "09-editorial": {
+    "fmt": "post",
+    "img": "09",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 380,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "IT’S DEEP,\nBUT NOT THAT DEEP.",
+          "jp": "深いけど、そこまで深くない。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
+    }
+  },
+  "flyer-A-arrival": {
+    "fmt": "post",
+    "img": "07",
+    "d": {
+      "bg": "indigo",
+      "art": {
+        "x": 64,
+        "y": 64,
+        "s": 560
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "stacked",
+          "size": 68,
+          "color": "ivory",
+          "x": 660,
+          "y": 70,
+          "align": "left"
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRI 18 DEC",
+          "jp": "12月18日（金）",
+          "size": 150,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 830,
+          "width": 900,
+          "jpScale": 0.24,
+          "stop": false
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "TOKYO",
+          "jp": "東京",
+          "size": 24,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "TIME TBA",
+          "jp": "時間は近日公開",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 330,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "style": "label",
+          "en": "VENUE TBA",
+          "jp": "会場は近日公開",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 640,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        }
+      ]
+    }
+  },
+  "flyer-B-ticket": {
+    "fmt": "post",
+    "img": "09-ladder",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 560,
+        "y": 520,
+        "s": 456
+      },
+      "items": [
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "12.18.",
+          "jp": "2026年12月18日（金）",
+          "size": 290,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 90,
+          "width": 900,
+          "jpScale": 0.12,
+          "stop": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "style": "label",
+          "en": "FRIDAY",
+          "jp": "金曜日",
+          "size": 24,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 600,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "TOKYO",
+          "jp": "東京",
+          "size": 24,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 700,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "TIME TBA",
+          "jp": "時間は近日公開",
+          "size": 24,
+          "align": "left",
+          "color": "vermilion",
+          "x": 64,
+          "y": 800,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "style": "label",
+          "en": "VENUE TBA",
+          "jp": "会場は近日公開",
+          "size": 24,
+          "align": "left",
+          "color": "vermilion",
+          "x": 64,
+          "y": 900,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "charcoal",
+          "x": 64,
+          "y": 1258,
+          "align": "left"
+        }
+      ]
+    }
+  },
+  "flyer-C-the-room": {
+    "fmt": "post",
+    "img": "05",
+    "d": {
+      "bg": "charcoal",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080,
+        "clip": [
+          0.0,
+          0.7
+        ]
+      },
+      "items": [
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRIDAY 18 DECEMBER. TOKYO.",
+          "jp": "12月18日（金）、東京。",
+          "size": 58,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1000,
+          "width": 950,
+          "jpScale": 0.45,
+          "stop": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "TIME TBA",
+          "jp": "時間は近日公開",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 64,
+          "y": 1190,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "style": "label",
+          "en": "VENUE TBA",
+          "jp": "会場は近日公開",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 360,
+          "y": 1190,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 1016,
+          "y": 1258,
+          "align": "right"
+        }
+      ]
+    }
+  },
+  "lineup-1-cover": {
+    "fmt": "post",
+    "img": "05-figs",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 380,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "TWO NAMES.\nMORE SOON.",
+          "jp": "まずは、ふたり。 / 続きは近日。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
+    }
+  },
+  "lineup-2-names": {
+    "fmt": "post",
+    "img": "03-arcs",
+    "d": {
+      "bg": "charcoal",
+      "art": {
+        "x": 700,
+        "y": 830,
+        "s": 316
+      },
+      "items": [
+        {
+          "id": "k",
+          "type": "text",
+          "style": "label",
+          "en": "DJ",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 64,
+          "y": 96,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "style": "display",
+          "en": "DAYWALK",
+          "jp": "",
+          "size": 150,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 180,
+          "width": 900,
+          "jpScale": 0.5,
+          "stop": false
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "style": "display",
+          "en": "REDOG",
+          "jp": "",
+          "size": 150,
+          "align": "left",
+          "color": "ivory",
+          "x": 250,
+          "y": 380,
+          "width": 900,
+          "jpScale": 0.5,
+          "stop": false
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "style": "label",
+          "en": "MORE TO BE ANNOUNCED",
+          "jp": "近日発表",
+          "size": 24,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 880,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 64,
+          "y": 1258,
+          "align": "left"
+        }
+      ]
+    }
+  },
+  "dj-intro-1-name": {
+    "fmt": "post",
+    "img": "03-red",
+    "d": {
+      "bg": "charcoal",
+      "art": {
+        "x": 64,
+        "y": 64,
+        "s": 700
+      },
+      "items": [
+        {
+          "id": "k",
+          "type": "text",
+          "style": "label",
+          "en": "DJ",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 64,
+          "y": 1000,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "style": "display",
+          "en": "DAYWALK",
+          "jp": "",
+          "size": 140,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1050,
+          "width": 900,
+          "jpScale": 0.5,
+          "stop": false
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 1016,
+          "y": 1258,
+          "align": "right"
+        }
+      ]
+    }
+  },
+  "dj-intro-2-question": {
+    "fmt": "post",
+    "img": "03-arcs",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 760,
+        "y": 1000,
+        "s": 256
+      },
+      "items": [
+        {
+          "id": "k",
+          "type": "text",
+          "style": "label",
+          "en": "ONE QUESTION",
+          "jp": "ひとつだけ質問",
+          "size": 24,
+          "align": "left",
+          "color": "vermilion",
+          "x": 64,
+          "y": 96,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "style": "statement",
+          "en": "What would you play for a vending machine at 3 a.m.?",
+          "jp": "深夜3時の自販機に、一曲かけるなら？",
+          "size": 72,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 170,
+          "width": 900,
+          "jpScale": 0.42,
+          "stop": false
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "style": "statement",
+          "en": "[DayWalk’s answer, in their own words]",
+          "jp": "[本人の言葉で]",
+          "size": 40,
+          "align": "left",
+          "color": "ochre",
+          "x": 64,
+          "y": 640,
+          "width": 900,
+          "jpScale": 0.6,
+          "stop": false
+        }
+      ]
+    }
+  },
+  "vj-intro-story": {
+    "fmt": "story",
+    "img": "06-ring",
+    "d": {
+      "bg": "charcoal",
+      "storyFit": "plate",
+      "art": {
+        "x": 180,
+        "y": 470,
+        "s": 720,
+        "story": {
+          "x": 180,
+          "y": 470,
+          "s": 720
+        }
+      },
+      "items": [
+        {
+          "id": "k",
+          "type": "text",
+          "style": "label",
+          "en": "VJ",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 140,
+          "y": 260,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 140,
+            "y": 260
+          }
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "style": "display",
+          "en": "TO BE ANNOUNCED",
+          "jp": "近日発表",
+          "size": 64,
+          "align": "left",
+          "color": "ivory",
+          "x": 140,
+          "y": 300,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": false,
+          "story": {
+            "x": 140,
+            "y": 300
+          }
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "style": "statement",
+          "en": "What colour is a bassline?",
+          "jp": "ベースラインって、何色？",
+          "size": 52,
+          "align": "left",
+          "color": "ivory",
+          "x": 140,
+          "y": 1400,
+          "width": 800,
+          "jpScale": 0.5,
+          "stop": false,
+          "story": {
+            "x": 140,
+            "y": 1400
+          }
+        }
+      ]
+    }
+  },
+  "food-intro-story": {
+    "fmt": "story",
+    "img": "S01-hand",
+    "d": {
+      "bg": "paper",
+      "storyFit": "plate",
+      "art": {
+        "x": 180,
+        "y": 470,
+        "s": 720,
+        "story": {
+          "x": 180,
+          "y": 470,
+          "s": 720
+        }
+      },
+      "items": [
+        {
+          "id": "k",
+          "type": "text",
+          "style": "label",
+          "en": "FOOD",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "vermilion",
+          "x": 140,
+          "y": 260,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 140,
+            "y": 260
+          }
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "style": "display",
+          "en": "TO BE ANNOUNCED",
+          "jp": "近日発表",
+          "size": 64,
+          "align": "left",
+          "color": "charcoal",
+          "x": 140,
+          "y": 300,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": false,
+          "story": {
+            "x": 140,
+            "y": 300
+          }
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "style": "statement",
+          "en": "What should never be served at a party?",
+          "jp": "パーティーで、絶対に出しちゃいけない料理は？",
+          "size": 48,
+          "align": "left",
+          "color": "charcoal",
+          "x": 140,
+          "y": 1400,
+          "width": 800,
+          "jpScale": 0.5,
+          "stop": false,
+          "story": {
+            "x": 140,
+            "y": 1400
+          }
+        }
+      ]
+    }
+  },
+  "music-reel-cover": {
+    "fmt": "story",
+    "img": "03",
+    "d": {
+      "bg": "charcoal",
+      "storyFit": "plate",
+      "art": {
+        "x": 60,
+        "y": 250,
+        "s": 880,
+        "story": {
+          "x": 60,
+          "y": 250,
+          "s": 880
+        }
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 60,
+          "y": 1392,
+          "align": "left",
+          "story": {
+            "x": 60,
+            "y": 1392
+          }
+        }
+      ]
+    }
+  },
+  "countdown-1": {
+    "fmt": "story",
+    "img": "07-s1",
+    "d": {
+      "bg": "ochre",
+      "storyFit": "plate",
+      "art": {
+        "x": 140,
+        "y": 520,
+        "s": 800,
+        "story": {
+          "x": 140,
+          "y": 520,
+          "s": 800
+        }
+      },
+      "items": [
+        {
+          "id": "c",
+          "type": "text",
+          "style": "display",
+          "en": "3 DAYS.",
+          "jp": "あと3日。",
+          "size": 140,
+          "align": "left",
+          "color": "charcoal",
+          "x": 140,
+          "y": 250,
+          "width": 900,
+          "jpScale": 0.3,
+          "stop": true,
+          "story": {
+            "x": 140,
+            "y": 250
+          }
+        }
+      ]
+    }
+  },
+  "countdown-2": {
+    "fmt": "story",
+    "img": "07-s2",
+    "d": {
+      "bg": "ochre",
+      "storyFit": "plate",
+      "art": {
+        "x": 140,
+        "y": 520,
+        "s": 800,
+        "story": {
+          "x": 140,
+          "y": 520,
+          "s": 800
+        }
+      },
+      "items": [
+        {
+          "id": "c",
+          "type": "text",
+          "style": "display",
+          "en": "2 DAYS.",
+          "jp": "あと2日。",
+          "size": 140,
+          "align": "left",
+          "color": "charcoal",
+          "x": 140,
+          "y": 250,
+          "width": 900,
+          "jpScale": 0.3,
+          "stop": true,
+          "story": {
+            "x": 140,
+            "y": 250
+          }
+        }
+      ]
+    }
+  },
+  "countdown-3": {
+    "fmt": "story",
+    "img": "07-s3",
+    "d": {
+      "bg": "ochre",
+      "storyFit": "plate",
+      "art": {
+        "x": 140,
+        "y": 520,
+        "s": 800,
+        "story": {
+          "x": 140,
+          "y": 520,
+          "s": 800
+        }
+      },
+      "items": [
+        {
+          "id": "c",
+          "type": "text",
+          "style": "display",
+          "en": "TOMORROW.",
+          "jp": "明日。",
+          "size": 140,
+          "align": "left",
+          "color": "charcoal",
+          "x": 140,
+          "y": 250,
+          "width": 900,
+          "jpScale": 0.3,
+          "stop": true,
+          "story": {
+            "x": 140,
+            "y": 250
+          }
+        }
+      ]
+    }
+  },
+  "practical-info-story": {
+    "fmt": "story",
+    "img": null,
+    "d": {
+      "bg": "charcoal",
+      "storyFit": "plate",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 0
+      },
+      "items": [
+        {
+          "id": "h",
+          "type": "text",
+          "style": "display",
+          "en": "THE DETAILS.",
+          "jp": "くわしくは、こちら。",
+          "size": 96,
+          "align": "left",
+          "color": "ivory",
+          "x": 90,
+          "y": 250,
+          "width": 900,
+          "jpScale": 0.4,
+          "stop": true,
+          "story": {
+            "x": 90,
+            "y": 250
+          }
+        },
+        {
+          "id": "k0",
+          "type": "text",
+          "style": "label",
+          "en": "DATE",
+          "jp": "",
+          "size": 22,
+          "align": "left",
+          "color": "ochre",
+          "x": 90,
+          "y": 520,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 520
+          }
+        },
+        {
+          "id": "v0",
+          "type": "text",
+          "style": "statement",
+          "en": "FRI 18 DEC 2026",
+          "jp": "2026年12月18日（金）",
+          "size": 56,
+          "align": "left",
+          "color": "ivory",
+          "x": 90,
+          "y": 560,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 560
+          }
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "style": "label",
+          "en": "TIME",
+          "jp": "",
+          "size": 22,
+          "align": "left",
+          "color": "ochre",
+          "x": 90,
+          "y": 710,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 710
+          }
+        },
+        {
+          "id": "v1",
+          "type": "text",
+          "style": "statement",
+          "en": "TBA",
+          "jp": "近日公開",
+          "size": 56,
+          "align": "left",
+          "color": "ivory",
+          "x": 90,
+          "y": 750,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 750
+          }
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "style": "label",
+          "en": "VENUE",
+          "jp": "",
+          "size": 22,
+          "align": "left",
+          "color": "ochre",
+          "x": 90,
+          "y": 900,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 900
+          }
+        },
+        {
+          "id": "v2",
+          "type": "text",
+          "style": "statement",
+          "en": "TBA",
+          "jp": "近日公開",
+          "size": 56,
+          "align": "left",
+          "color": "ivory",
+          "x": 90,
+          "y": 940,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 940
+          }
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "style": "label",
+          "en": "ADMISSION",
+          "jp": "",
+          "size": 22,
+          "align": "left",
+          "color": "ochre",
+          "x": 90,
+          "y": 1090,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1090
+          }
+        },
+        {
+          "id": "v3",
+          "type": "text",
+          "style": "statement",
+          "en": "TBA",
+          "jp": "近日公開",
+          "size": 56,
+          "align": "left",
+          "color": "ivory",
+          "x": 90,
+          "y": 1130,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1130
+          }
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "style": "label",
+          "en": "GETTING THERE",
+          "jp": "",
+          "size": 22,
+          "align": "left",
+          "color": "ochre",
+          "x": 90,
+          "y": 1280,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1280
+          }
+        },
+        {
+          "id": "v4",
+          "type": "text",
+          "style": "statement",
+          "en": "TBA",
+          "jp": "近日公開",
+          "size": 56,
+          "align": "left",
+          "color": "ivory",
+          "x": 90,
+          "y": 1320,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1320
+          }
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 90,
+          "y": 1500,
+          "align": "left",
+          "story": {
+            "x": 90,
+            "y": 1500
+          }
+        }
+      ]
+    }
+  },
+  "day-of-story": {
+    "fmt": "story",
+    "img": "07",
+    "d": {
+      "bg": "paper",
+      "storyFit": "plate",
+      "art": {
+        "x": 140,
+        "y": 520,
+        "s": 800,
+        "story": {
+          "x": 140,
+          "y": 520,
+          "s": 800
+        }
+      },
+      "items": [
+        {
+          "id": "c",
+          "type": "text",
+          "style": "display",
+          "en": "TONIGHT.",
+          "jp": "今夜。",
+          "size": 160,
+          "align": "left",
+          "color": "charcoal",
+          "x": 140,
+          "y": 250,
+          "width": 900,
+          "jpScale": 0.3,
+          "stop": true,
+          "story": {
+            "x": 140,
+            "y": 250
+          }
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "style": "label",
+          "en": "DETAILS IN THE NEXT STORY",
+          "jp": "次のストーリーで詳細を",
+          "size": 24,
+          "align": "left",
+          "color": "charcoal",
+          "x": 140,
+          "y": 1550,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 140,
+            "y": 1550
+          }
+        }
+      ]
+    }
+  },
+  "photo-1": {
+    "fmt": "post",
+    "img": "photo1",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": []
+    }
+  },
+  "photo-2-thanks": {
+    "fmt": "post",
+    "img": "S01-faces",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 160,
+        "y": 380,
+        "s": 760
+      },
+      "items": [
+        {
+          "id": "l",
+          "type": "text",
+          "style": "display",
+          "en": "THANK YOU\nFOR COMING.",
+          "jp": "来てくれて、ありがとう。",
+          "size": 70,
+          "align": "left",
+          "color": "charcoal",
+          "x": 160,
+          "y": 72,
+          "width": 860,
+          "jpScale": 0.48,
+          "stop": true
+        }
+      ]
+    }
+  },
+  "photo-3": {
+    "fmt": "post",
+    "img": "photo2",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080
+      },
+      "items": []
+    }
+  },
+  "recap-reel-cover": {
+    "fmt": "story",
+    "img": "photo3",
+    "d": {
+      "bg": "charcoal",
+      "storyFit": "plate",
+      "art": {
+        "x": 60,
+        "y": 250,
+        "s": 880,
+        "story": {
+          "x": 60,
+          "y": 250,
+          "s": 880
+        }
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 60,
+          "y": 1392,
+          "align": "left",
+          "story": {
+            "x": 60,
+            "y": 1392
+          }
+        }
+      ]
+    }
+  },
+  "flyer-A-arrival-v2": {
+    "fmt": "post",
+    "img": "07",
+    "d": {
+      "bg": "indigo",
+      "art": {
+        "x": 64,
+        "y": 64,
+        "s": 560
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "stacked",
+          "size": 68,
+          "color": "ivory",
+          "x": 660,
+          "y": 70,
+          "align": "left"
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRI 18 DEC",
+          "jp": "12月18日（金）",
+          "size": 150,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 830,
+          "width": 900,
+          "jpScale": 0.24,
+          "stop": false
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "S TOKYO",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 330,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        }
+      ]
+    }
+  },
+  "flyer-B-ticket-v2": {
+    "fmt": "post",
+    "img": "09-ladder",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 560,
+        "y": 520,
+        "s": 456
+      },
+      "items": [
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "12.18.",
+          "jp": "2026年12月18日（金）",
+          "size": 290,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 90,
+          "width": 900,
+          "jpScale": 0.12,
+          "stop": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "style": "label",
+          "en": "FRIDAY",
+          "jp": "金曜日",
+          "size": 24,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 600,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "S TOKYO",
+          "jp": "",
+          "size": 24,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 700,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 24,
+          "align": "left",
+          "color": "vermilion",
+          "x": 64,
+          "y": 800,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "charcoal",
+          "x": 64,
+          "y": 1258,
+          "align": "left"
+        }
+      ]
+    }
+  },
+  "flyer-C-the-room-v2": {
+    "fmt": "post",
+    "img": "05",
+    "d": {
+      "bg": "charcoal",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080,
+        "clip": [
+          0.0,
+          0.7
+        ]
+      },
+      "items": [
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRIDAY 18 DECEMBER. S TOKYO.",
+          "jp": "12月18日（金）",
+          "size": 58,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1000,
+          "width": 950,
+          "jpScale": 0.45,
+          "stop": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 24,
+          "align": "left",
+          "color": "ochre",
+          "x": 64,
+          "y": 1190,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 1016,
+          "y": 1258,
+          "align": "right"
+        }
+      ]
+    }
   }
- },
- "05-option-2": {
-  "fmt": "post",
-  "img": "05",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 380,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "NOBODY MATCHES.\nNOBODY MINDS.",
-     "jp": "だれも似てない。 / だれも気にしない。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
-    }
-   ]
-  }
- },
- "05-option-3": {
-  "fmt": "post",
-  "img": "05",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 380,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "SAME ROOM.\nDIFFERENT PLANETS.",
-     "jp": "同じ部屋。 / ちがう惑星。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
-    }
-   ]
-  }
- },
- "05-option-4": {
-  "fmt": "post",
-  "img": "05",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 380,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "ASSEMBLY\nNOT REQUIRED.",
-     "jp": "集まっても、そろわない。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
-    }
-   ]
-  }
- },
- "05-option-5": {
-  "fmt": "post",
-  "img": "05",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 300,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "ONE OF EACH.",
-     "jp": "ひとりずつ、ぜんぶ別物。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
-    }
-   ]
-  }
- },
- "09-editorial": {
-  "fmt": "post",
-  "img": "09",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 380,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "IT’S DEEP,\nBUT NOT THAT DEEP.",
-     "jp": "深いけど、そこまで深くない。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
-    }
-   ]
-  }
- },
- "flyer-A-arrival": {
-  "fmt": "post",
-  "img": "07",
-  "d": {
-   "bg": "indigo",
-   "art": {
-    "x": 64,
-    "y": 64,
-    "s": 560
-   },
-   "items": [
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "stacked",
-     "size": 68,
-     "color": "ivory",
-     "x": 660,
-     "y": 70,
-     "align": "left"
-    },
-    {
-     "id": "d",
-     "type": "text",
-     "style": "display",
-     "en": "FRI 18 DEC",
-     "jp": "12月18日（金）",
-     "size": 150,
-     "align": "left",
-     "color": "ivory",
-     "x": 64,
-     "y": 830,
-     "width": 900,
-     "jpScale": 0.24,
-     "stop": false
-    },
-    {
-     "id": "c",
-     "type": "text",
-     "style": "label",
-     "en": "TOKYO",
-     "jp": "東京",
-     "size": 24,
-     "align": "left",
-     "color": "ivory",
-     "x": 64,
-     "y": 1140,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "t",
-     "type": "text",
-     "style": "label",
-     "en": "TIME TBA",
-     "jp": "時間は近日公開",
-     "size": 24,
-     "align": "left",
-     "color": "ochre",
-     "x": 330,
-     "y": 1140,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "v",
-     "type": "text",
-     "style": "label",
-     "en": "VENUE TBA",
-     "jp": "会場は近日公開",
-     "size": 24,
-     "align": "left",
-     "color": "ochre",
-     "x": 640,
-     "y": 1140,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    }
-   ]
-  }
- },
- "flyer-B-ticket": {
-  "fmt": "post",
-  "img": "09-ladder",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 560,
-    "y": 520,
-    "s": 456
-   },
-   "items": [
-    {
-     "id": "d",
-     "type": "text",
-     "style": "display",
-     "en": "12.18.",
-     "jp": "2026年12月18日（金）",
-     "size": 290,
-     "align": "left",
-     "color": "charcoal",
-     "x": 64,
-     "y": 90,
-     "width": 900,
-     "jpScale": 0.12,
-     "stop": true
-    },
-    {
-     "id": "f",
-     "type": "text",
-     "style": "label",
-     "en": "FRIDAY",
-     "jp": "金曜日",
-     "size": 24,
-     "align": "left",
-     "color": "charcoal",
-     "x": 64,
-     "y": 600,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "c",
-     "type": "text",
-     "style": "label",
-     "en": "TOKYO",
-     "jp": "東京",
-     "size": 24,
-     "align": "left",
-     "color": "charcoal",
-     "x": 64,
-     "y": 700,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "t",
-     "type": "text",
-     "style": "label",
-     "en": "TIME TBA",
-     "jp": "時間は近日公開",
-     "size": 24,
-     "align": "left",
-     "color": "vermilion",
-     "x": 64,
-     "y": 800,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "v",
-     "type": "text",
-     "style": "label",
-     "en": "VENUE TBA",
-     "jp": "会場は近日公開",
-     "size": 24,
-     "align": "left",
-     "color": "vermilion",
-     "x": 64,
-     "y": 900,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "header",
-     "size": 26,
-     "color": "charcoal",
-     "x": 64,
-     "y": 1258,
-     "align": "left"
-    }
-   ]
-  }
- },
- "flyer-C-the-room": {
-  "fmt": "post",
-  "img": "05",
-  "d": {
-   "bg": "charcoal",
-   "art": {
-    "x": 0,
-    "y": 0,
-    "s": 1080,
-    "clip": [
-     0.0,
-     0.7
-    ]
-   },
-   "items": [
-    {
-     "id": "d",
-     "type": "text",
-     "style": "display",
-     "en": "FRIDAY 18 DECEMBER. TOKYO.",
-     "jp": "12月18日（金）、東京。",
-     "size": 58,
-     "align": "left",
-     "color": "ivory",
-     "x": 64,
-     "y": 1000,
-     "width": 950,
-     "jpScale": 0.45,
-     "stop": true
-    },
-    {
-     "id": "t",
-     "type": "text",
-     "style": "label",
-     "en": "TIME TBA",
-     "jp": "時間は近日公開",
-     "size": 24,
-     "align": "left",
-     "color": "ochre",
-     "x": 64,
-     "y": 1190,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "v",
-     "type": "text",
-     "style": "label",
-     "en": "VENUE TBA",
-     "jp": "会場は近日公開",
-     "size": 24,
-     "align": "left",
-     "color": "ochre",
-     "x": 360,
-     "y": 1190,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "header",
-     "size": 26,
-     "color": "ivory",
-     "x": 1016,
-     "y": 1258,
-     "align": "right"
-    }
-   ]
-  }
- },
- "lineup-1-cover": {
-  "fmt": "post",
-  "img": "05-figs",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 380,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "TWO NAMES.\nMORE SOON.",
-     "jp": "まずは、ふたり。 / 続きは近日。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
-    }
-   ]
-  }
- },
- "lineup-2-names": {
-  "fmt": "post",
-  "img": "03-arcs",
-  "d": {
-   "bg": "charcoal",
-   "art": {
-    "x": 700,
-    "y": 830,
-    "s": 316
-   },
-   "items": [
-    {
-     "id": "k",
-     "type": "text",
-     "style": "label",
-     "en": "DJ",
-     "jp": "",
-     "size": 24,
-     "align": "left",
-     "color": "ochre",
-     "x": 64,
-     "y": 96,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "a",
-     "type": "text",
-     "style": "display",
-     "en": "DAYWALK",
-     "jp": "",
-     "size": 150,
-     "align": "left",
-     "color": "ivory",
-     "x": 64,
-     "y": 180,
-     "width": 900,
-     "jpScale": 0.5,
-     "stop": false
-    },
-    {
-     "id": "b",
-     "type": "text",
-     "style": "display",
-     "en": "REDOG",
-     "jp": "",
-     "size": 150,
-     "align": "left",
-     "color": "ivory",
-     "x": 250,
-     "y": 380,
-     "width": 900,
-     "jpScale": 0.5,
-     "stop": false
-    },
-    {
-     "id": "m",
-     "type": "text",
-     "style": "label",
-     "en": "MORE TO BE ANNOUNCED",
-     "jp": "近日発表",
-     "size": 24,
-     "align": "left",
-     "color": "ivory",
-     "x": 64,
-     "y": 880,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "header",
-     "size": 26,
-     "color": "ivory",
-     "x": 64,
-     "y": 1258,
-     "align": "left"
-    }
-   ]
-  }
- },
- "dj-intro-1-name": {
-  "fmt": "post",
-  "img": "03-red",
-  "d": {
-   "bg": "charcoal",
-   "art": {
-    "x": 64,
-    "y": 64,
-    "s": 700
-   },
-   "items": [
-    {
-     "id": "k",
-     "type": "text",
-     "style": "label",
-     "en": "DJ",
-     "jp": "",
-     "size": 24,
-     "align": "left",
-     "color": "ochre",
-     "x": 64,
-     "y": 1000,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "n",
-     "type": "text",
-     "style": "display",
-     "en": "DAYWALK",
-     "jp": "",
-     "size": 140,
-     "align": "left",
-     "color": "ivory",
-     "x": 64,
-     "y": 1050,
-     "width": 900,
-     "jpScale": 0.5,
-     "stop": false
-    },
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "header",
-     "size": 26,
-     "color": "ivory",
-     "x": 1016,
-     "y": 1258,
-     "align": "right"
-    }
-   ]
-  }
- },
- "dj-intro-2-question": {
-  "fmt": "post",
-  "img": "03-arcs",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 760,
-    "y": 1000,
-    "s": 256
-   },
-   "items": [
-    {
-     "id": "k",
-     "type": "text",
-     "style": "label",
-     "en": "ONE QUESTION",
-     "jp": "ひとつだけ質問",
-     "size": 24,
-     "align": "left",
-     "color": "vermilion",
-     "x": 64,
-     "y": 96,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false
-    },
-    {
-     "id": "q",
-     "type": "text",
-     "style": "statement",
-     "en": "What would you play for a vending machine at 3 a.m.?",
-     "jp": "深夜3時の自販機に、一曲かけるなら？",
-     "size": 72,
-     "align": "left",
-     "color": "charcoal",
-     "x": 64,
-     "y": 170,
-     "width": 900,
-     "jpScale": 0.42,
-     "stop": false
-    },
-    {
-     "id": "a",
-     "type": "text",
-     "style": "statement",
-     "en": "[DayWalk’s answer, in their own words]",
-     "jp": "[本人の言葉で]",
-     "size": 40,
-     "align": "left",
-     "color": "ochre",
-     "x": 64,
-     "y": 640,
-     "width": 900,
-     "jpScale": 0.6,
-     "stop": false
-    }
-   ]
-  }
- },
- "vj-intro-story": {
-  "fmt": "story",
-  "img": "06-ring",
-  "d": {
-   "bg": "charcoal",
-   "storyFit": "plate",
-   "art": {
-    "x": 180,
-    "y": 470,
-    "s": 720,
-    "story": {
-     "x": 180,
-     "y": 470,
-     "s": 720
-    }
-   },
-   "items": [
-    {
-     "id": "k",
-     "type": "text",
-     "style": "label",
-     "en": "VJ",
-     "jp": "",
-     "size": 24,
-     "align": "left",
-     "color": "ochre",
-     "x": 140,
-     "y": 260,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 140,
-      "y": 260
-     }
-    },
-    {
-     "id": "n",
-     "type": "text",
-     "style": "display",
-     "en": "TO BE ANNOUNCED",
-     "jp": "近日発表",
-     "size": 64,
-     "align": "left",
-     "color": "ivory",
-     "x": 140,
-     "y": 300,
-     "width": 900,
-     "jpScale": 0.45,
-     "stop": false,
-     "story": {
-      "x": 140,
-      "y": 300
-     }
-    },
-    {
-     "id": "q",
-     "type": "text",
-     "style": "statement",
-     "en": "What colour is a bassline?",
-     "jp": "ベースラインって、何色？",
-     "size": 52,
-     "align": "left",
-     "color": "ivory",
-     "x": 140,
-     "y": 1400,
-     "width": 800,
-     "jpScale": 0.5,
-     "stop": false,
-     "story": {
-      "x": 140,
-      "y": 1400
-     }
-    }
-   ]
-  }
- },
- "food-intro-story": {
-  "fmt": "story",
-  "img": "S01-hand",
-  "d": {
-   "bg": "paper",
-   "storyFit": "plate",
-   "art": {
-    "x": 180,
-    "y": 470,
-    "s": 720,
-    "story": {
-     "x": 180,
-     "y": 470,
-     "s": 720
-    }
-   },
-   "items": [
-    {
-     "id": "k",
-     "type": "text",
-     "style": "label",
-     "en": "FOOD",
-     "jp": "",
-     "size": 24,
-     "align": "left",
-     "color": "vermilion",
-     "x": 140,
-     "y": 260,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 140,
-      "y": 260
-     }
-    },
-    {
-     "id": "n",
-     "type": "text",
-     "style": "display",
-     "en": "TO BE ANNOUNCED",
-     "jp": "近日発表",
-     "size": 64,
-     "align": "left",
-     "color": "charcoal",
-     "x": 140,
-     "y": 300,
-     "width": 900,
-     "jpScale": 0.45,
-     "stop": false,
-     "story": {
-      "x": 140,
-      "y": 300
-     }
-    },
-    {
-     "id": "q",
-     "type": "text",
-     "style": "statement",
-     "en": "What should never be served at a party?",
-     "jp": "パーティーで、絶対に出しちゃいけない料理は？",
-     "size": 48,
-     "align": "left",
-     "color": "charcoal",
-     "x": 140,
-     "y": 1400,
-     "width": 800,
-     "jpScale": 0.5,
-     "stop": false,
-     "story": {
-      "x": 140,
-      "y": 1400
-     }
-    }
-   ]
-  }
- },
- "music-reel-cover": {
-  "fmt": "story",
-  "img": "03",
-  "d": {
-   "bg": "charcoal",
-   "storyFit": "plate",
-   "art": {
-    "x": 60,
-    "y": 250,
-    "s": 880,
-    "story": {
-     "x": 60,
-     "y": 250,
-     "s": 880
-    }
-   },
-   "items": [
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "header",
-     "size": 26,
-     "color": "ivory",
-     "x": 60,
-     "y": 1392,
-     "align": "left",
-     "story": {
-      "x": 60,
-      "y": 1392
-     }
-    }
-   ]
-  }
- },
- "countdown-1": {
-  "fmt": "story",
-  "img": "07-s1",
-  "d": {
-   "bg": "ochre",
-   "storyFit": "plate",
-   "art": {
-    "x": 140,
-    "y": 520,
-    "s": 800,
-    "story": {
-     "x": 140,
-     "y": 520,
-     "s": 800
-    }
-   },
-   "items": [
-    {
-     "id": "c",
-     "type": "text",
-     "style": "display",
-     "en": "3 DAYS.",
-     "jp": "あと3日。",
-     "size": 140,
-     "align": "left",
-     "color": "charcoal",
-     "x": 140,
-     "y": 250,
-     "width": 900,
-     "jpScale": 0.3,
-     "stop": true,
-     "story": {
-      "x": 140,
-      "y": 250
-     }
-    }
-   ]
-  }
- },
- "countdown-2": {
-  "fmt": "story",
-  "img": "07-s2",
-  "d": {
-   "bg": "ochre",
-   "storyFit": "plate",
-   "art": {
-    "x": 140,
-    "y": 520,
-    "s": 800,
-    "story": {
-     "x": 140,
-     "y": 520,
-     "s": 800
-    }
-   },
-   "items": [
-    {
-     "id": "c",
-     "type": "text",
-     "style": "display",
-     "en": "2 DAYS.",
-     "jp": "あと2日。",
-     "size": 140,
-     "align": "left",
-     "color": "charcoal",
-     "x": 140,
-     "y": 250,
-     "width": 900,
-     "jpScale": 0.3,
-     "stop": true,
-     "story": {
-      "x": 140,
-      "y": 250
-     }
-    }
-   ]
-  }
- },
- "countdown-3": {
-  "fmt": "story",
-  "img": "07-s3",
-  "d": {
-   "bg": "ochre",
-   "storyFit": "plate",
-   "art": {
-    "x": 140,
-    "y": 520,
-    "s": 800,
-    "story": {
-     "x": 140,
-     "y": 520,
-     "s": 800
-    }
-   },
-   "items": [
-    {
-     "id": "c",
-     "type": "text",
-     "style": "display",
-     "en": "TOMORROW.",
-     "jp": "明日。",
-     "size": 140,
-     "align": "left",
-     "color": "charcoal",
-     "x": 140,
-     "y": 250,
-     "width": 900,
-     "jpScale": 0.3,
-     "stop": true,
-     "story": {
-      "x": 140,
-      "y": 250
-     }
-    }
-   ]
-  }
- },
- "practical-info-story": {
-  "fmt": "story",
-  "img": null,
-  "d": {
-   "bg": "charcoal",
-   "storyFit": "plate",
-   "art": {
-    "x": 0,
-    "y": 0,
-    "s": 0
-   },
-   "items": [
-    {
-     "id": "h",
-     "type": "text",
-     "style": "display",
-     "en": "THE DETAILS.",
-     "jp": "くわしくは、こちら。",
-     "size": 96,
-     "align": "left",
-     "color": "ivory",
-     "x": 90,
-     "y": 250,
-     "width": 900,
-     "jpScale": 0.4,
-     "stop": true,
-     "story": {
-      "x": 90,
-      "y": 250
-     }
-    },
-    {
-     "id": "k0",
-     "type": "text",
-     "style": "label",
-     "en": "DATE",
-     "jp": "",
-     "size": 22,
-     "align": "left",
-     "color": "ochre",
-     "x": 90,
-     "y": 520,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 520
-     }
-    },
-    {
-     "id": "v0",
-     "type": "text",
-     "style": "statement",
-     "en": "FRI 18 DEC 2026",
-     "jp": "2026年12月18日（金）",
-     "size": 56,
-     "align": "left",
-     "color": "ivory",
-     "x": 90,
-     "y": 560,
-     "width": 900,
-     "jpScale": 0.45,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 560
-     }
-    },
-    {
-     "id": "k1",
-     "type": "text",
-     "style": "label",
-     "en": "TIME",
-     "jp": "",
-     "size": 22,
-     "align": "left",
-     "color": "ochre",
-     "x": 90,
-     "y": 710,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 710
-     }
-    },
-    {
-     "id": "v1",
-     "type": "text",
-     "style": "statement",
-     "en": "TBA",
-     "jp": "近日公開",
-     "size": 56,
-     "align": "left",
-     "color": "ivory",
-     "x": 90,
-     "y": 750,
-     "width": 900,
-     "jpScale": 0.45,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 750
-     }
-    },
-    {
-     "id": "k2",
-     "type": "text",
-     "style": "label",
-     "en": "VENUE",
-     "jp": "",
-     "size": 22,
-     "align": "left",
-     "color": "ochre",
-     "x": 90,
-     "y": 900,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 900
-     }
-    },
-    {
-     "id": "v2",
-     "type": "text",
-     "style": "statement",
-     "en": "TBA",
-     "jp": "近日公開",
-     "size": 56,
-     "align": "left",
-     "color": "ivory",
-     "x": 90,
-     "y": 940,
-     "width": 900,
-     "jpScale": 0.45,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 940
-     }
-    },
-    {
-     "id": "k3",
-     "type": "text",
-     "style": "label",
-     "en": "ADMISSION",
-     "jp": "",
-     "size": 22,
-     "align": "left",
-     "color": "ochre",
-     "x": 90,
-     "y": 1090,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 1090
-     }
-    },
-    {
-     "id": "v3",
-     "type": "text",
-     "style": "statement",
-     "en": "TBA",
-     "jp": "近日公開",
-     "size": 56,
-     "align": "left",
-     "color": "ivory",
-     "x": 90,
-     "y": 1130,
-     "width": 900,
-     "jpScale": 0.45,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 1130
-     }
-    },
-    {
-     "id": "k4",
-     "type": "text",
-     "style": "label",
-     "en": "GETTING THERE",
-     "jp": "",
-     "size": 22,
-     "align": "left",
-     "color": "ochre",
-     "x": 90,
-     "y": 1280,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 1280
-     }
-    },
-    {
-     "id": "v4",
-     "type": "text",
-     "style": "statement",
-     "en": "TBA",
-     "jp": "近日公開",
-     "size": 56,
-     "align": "left",
-     "color": "ivory",
-     "x": 90,
-     "y": 1320,
-     "width": 900,
-     "jpScale": 0.45,
-     "stop": false,
-     "story": {
-      "x": 90,
-      "y": 1320
-     }
-    },
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "header",
-     "size": 26,
-     "color": "ivory",
-     "x": 90,
-     "y": 1500,
-     "align": "left",
-     "story": {
-      "x": 90,
-      "y": 1500
-     }
-    }
-   ]
-  }
- },
- "day-of-story": {
-  "fmt": "story",
-  "img": "07",
-  "d": {
-   "bg": "paper",
-   "storyFit": "plate",
-   "art": {
-    "x": 140,
-    "y": 520,
-    "s": 800,
-    "story": {
-     "x": 140,
-     "y": 520,
-     "s": 800
-    }
-   },
-   "items": [
-    {
-     "id": "c",
-     "type": "text",
-     "style": "display",
-     "en": "TONIGHT.",
-     "jp": "今夜。",
-     "size": 160,
-     "align": "left",
-     "color": "charcoal",
-     "x": 140,
-     "y": 250,
-     "width": 900,
-     "jpScale": 0.3,
-     "stop": true,
-     "story": {
-      "x": 140,
-      "y": 250
-     }
-    },
-    {
-     "id": "s",
-     "type": "text",
-     "style": "label",
-     "en": "DETAILS IN THE NEXT STORY",
-     "jp": "次のストーリーで詳細を",
-     "size": 24,
-     "align": "left",
-     "color": "charcoal",
-     "x": 140,
-     "y": 1550,
-     "width": 600,
-     "jpScale": 0.95,
-     "stop": false,
-     "story": {
-      "x": 140,
-      "y": 1550
-     }
-    }
-   ]
-  }
- },
- "photo-1": {
-  "fmt": "post",
-  "img": "photo1",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 0,
-    "y": 0,
-    "s": 1080
-   },
-   "items": []
-  }
- },
- "photo-2-thanks": {
-  "fmt": "post",
-  "img": "S01-faces",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 160,
-    "y": 380,
-    "s": 760
-   },
-   "items": [
-    {
-     "id": "l",
-     "type": "text",
-     "style": "display",
-     "en": "THANK YOU\nFOR COMING.",
-     "jp": "来てくれて、ありがとう。",
-     "size": 70,
-     "align": "left",
-     "color": "charcoal",
-     "x": 160,
-     "y": 72,
-     "width": 860,
-     "jpScale": 0.48,
-     "stop": true
-    }
-   ]
-  }
- },
- "photo-3": {
-  "fmt": "post",
-  "img": "photo2",
-  "d": {
-   "bg": "paper",
-   "art": {
-    "x": 0,
-    "y": 0,
-    "s": 1080
-   },
-   "items": []
-  }
- },
- "recap-reel-cover": {
-  "fmt": "story",
-  "img": "photo3",
-  "d": {
-   "bg": "charcoal",
-   "storyFit": "plate",
-   "art": {
-    "x": 60,
-    "y": 250,
-    "s": 880,
-    "story": {
-     "x": 60,
-     "y": 250,
-     "s": 880
-    }
-   },
-   "items": [
-    {
-     "id": "wm",
-     "type": "wordmark",
-     "lockup": "header",
-     "size": 26,
-     "color": "ivory",
-     "x": 60,
-     "y": 1392,
-     "align": "left",
-     "story": {
-      "x": 60,
-      "y": 1392
-     }
-    }
-   ]
-  }
- }
 }
