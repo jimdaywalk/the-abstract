@@ -113,3 +113,35 @@ Discard any clip where faces morph, people duplicate or text appears.
 
 Public copy reminders: no venues or cities from the DJs' bios (no New York),
 no nightclub language. The DJs' own Instagram handles can be tagged.
+
+## Who they are (from the press kits, 7 December)
+
+- **Redog** (@redog_dj): eclectic and playful; moves between house, techno
+  and UK garage; curiosity, unexpected turns, "the spaces between genres",
+  off-kilter rhythms. Featured set on HÖR.
+- **DayWalk** (@jimdaywalk): house, melodic house, drum and bass and UK
+  hip-hop, blended in one flow.
+
+Optional cues to add to any variation so the pictures carry their sound:
+> the man from reference 1 stands slightly off the path, stepping sideways
+> into an empty gap between two shapes, curious; the man from reference 2
+> moves forward with long strides, carrying the yellow disc, steady rhythm
+
+## Caption draft for the introduction (feed or Collab)
+
+> Two names. More soon.
+>
+> Redog @redog_dj moves between house, techno and UK garage, always looking
+> for the unexpected turn and the space between genres.
+> DayWalk @jimdaywalk blends house, melodic house, drum and bass and UK
+> hip-hop into one long walk.
+>
+> Friday 18 December. S TOKYO. 23:00 till late.
+> theabstract.jp
+>
+> Redog：ハウス、テクノ、UKガラージを行き来しながら、ジャンルのすき間と予想外の展開を楽しむ。
+> DayWalk：ハウス、メロディック・ハウス、ドラムンベース、UKヒップホップをひと続きにつなぐ。
+> 12月18日（金）S TOKYO 23時から
+
+Japanese is a draft until a native speaker checks it. Venue lists and cities
+from the bios stay out of public copy.
