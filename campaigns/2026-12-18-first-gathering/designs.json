@@ -1555,5 +1555,279 @@
         }
       ]
     }
+  },
+  "flyer-A-arrival-story": {
+    "fmt": "story",
+    "img": "07",
+    "d": {
+      "bg": "indigo",
+      "art": {
+        "x": 90,
+        "y": 300,
+        "s": 600,
+        "story": {
+          "x": 90,
+          "y": 300,
+          "s": 600
+        }
+      },
+      "items": [
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "stacked",
+          "size": 56,
+          "color": "ivory",
+          "x": 660,
+          "y": 70,
+          "align": "left",
+          "story": {
+            "x": 720,
+            "y": 306
+          }
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRI 18 DEC",
+          "jp": "12月18日（金）",
+          "size": 150,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 830,
+          "width": 900,
+          "jpScale": 0.24,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1110
+          }
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "S TOKYO",
+          "jp": "",
+          "size": 28,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1470
+          }
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 28,
+          "align": "left",
+          "color": "ochre",
+          "x": 330,
+          "y": 1140,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 380,
+            "y": 1470
+          }
+        }
+      ]
+    }
+  },
+  "flyer-B-ticket-story": {
+    "fmt": "story",
+    "img": "09-ladder",
+    "d": {
+      "bg": "paper",
+      "art": {
+        "x": 480,
+        "y": 740,
+        "s": 520,
+        "story": {
+          "x": 480,
+          "y": 740,
+          "s": 520
+        }
+      },
+      "items": [
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "12.18.",
+          "jp": "2026年12月18日（金）",
+          "size": 310,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 90,
+          "width": 900,
+          "jpScale": 0.12,
+          "stop": true,
+          "story": {
+            "x": 90,
+            "y": 280
+          }
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "style": "label",
+          "en": "FRIDAY",
+          "jp": "金曜日",
+          "size": 28,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 600,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 780
+          }
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "style": "label",
+          "en": "S TOKYO",
+          "jp": "",
+          "size": 28,
+          "align": "left",
+          "color": "charcoal",
+          "x": 64,
+          "y": 700,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 890
+          }
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 28,
+          "align": "left",
+          "color": "vermilion",
+          "x": 64,
+          "y": 800,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1000
+          }
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "charcoal",
+          "x": 64,
+          "y": 1258,
+          "align": "left",
+          "story": {
+            "x": 90,
+            "y": 1530
+          }
+        }
+      ]
+    }
+  },
+  "flyer-C-the-room-story": {
+    "fmt": "story",
+    "img": "05",
+    "d": {
+      "bg": "charcoal",
+      "art": {
+        "x": 0,
+        "y": 0,
+        "s": 1080,
+        "clip": [
+          0.0,
+          0.86
+        ],
+        "story": {
+          "x": 0,
+          "y": 0,
+          "s": 1080
+        }
+      },
+      "items": [
+        {
+          "id": "d",
+          "type": "text",
+          "style": "display",
+          "en": "FRIDAY 18 DECEMBER. S TOKYO.",
+          "jp": "12月18日（金）",
+          "size": 60,
+          "align": "left",
+          "color": "ivory",
+          "x": 64,
+          "y": 1000,
+          "width": 900,
+          "jpScale": 0.45,
+          "stop": true,
+          "story": {
+            "x": 90,
+            "y": 1230
+          }
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "style": "label",
+          "en": "23:00 TILL LATE",
+          "jp": "23時から",
+          "size": 28,
+          "align": "left",
+          "color": "ochre",
+          "x": 64,
+          "y": 1190,
+          "width": 600,
+          "jpScale": 0.95,
+          "stop": false,
+          "story": {
+            "x": 90,
+            "y": 1420
+          }
+        },
+        {
+          "id": "wm",
+          "type": "wordmark",
+          "lockup": "header",
+          "size": 26,
+          "color": "ivory",
+          "x": 1016,
+          "y": 1258,
+          "align": "right",
+          "story": {
+            "x": 990,
+            "y": 1530
+          }
+        }
+      ]
+    }
   }
 }
