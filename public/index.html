@@ -781,6 +781,26 @@
       line-height: 1.15;
     }
 
+    .event-map-link {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-decoration-color: var(--ochre);
+      text-underline-offset: 0.2em;
+      transition: color 160ms ease;
+    }
+
+    .event-map-link .arrow-icon {
+      margin-left: 0.25em;
+      font-size: 0.7em;
+      color: var(--ochre);
+    }
+
+    .event-map-link:hover,
+    .event-map-link:focus-visible {
+      color: var(--ochre);
+    }
+
     .event-value .jp {
       font-size: 0.65em;
       margin-top: 3px;
@@ -1810,12 +1830,29 @@
       const mapsEl = byId('eventMapsLink');
       const mapsQuery = String(EVENT.mapsQuery || '').trim();
       const mapsUrl = String(EVENT.mapsUrl || '').trim();
-      if (mapsEl && /^https:\/\//.test(mapsUrl)) {
-        mapsEl.href = mapsUrl;
+      const mapsHref = /^https:\/\//.test(mapsUrl) ? mapsUrl
+        : (mapsQuery ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapsQuery) : '');
+      if (mapsEl && mapsHref) {
+        mapsEl.href = mapsHref;
         mapsEl.hidden = false;
-      } else if (mapsEl && mapsQuery) {
-        mapsEl.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapsQuery);
-        mapsEl.hidden = false;
+      }
+
+      /* The location itself links to the map once one is set */
+      const locationEl = byId('eventLocation');
+      if (locationEl && mapsHref && locationEl.textContent) {
+        const link = document.createElement('a');
+        link.className = 'event-map-link';
+        link.href = mapsHref;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = locationEl.textContent;
+        const arrow = document.createElement('span');
+        arrow.className = 'arrow-icon';
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = '↗';
+        link.appendChild(arrow);
+        locationEl.textContent = '';
+        locationEl.appendChild(link);
       }
 
       const posterEl = byId('eventPosterImg');
