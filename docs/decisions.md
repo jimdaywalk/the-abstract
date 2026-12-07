@@ -122,6 +122,8 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-094 | 2026-12-07 | CONTACT / お問い合わせ added to the header menu as a mailto link to hello@theabstract.jp, set apart below the three section destinations by a hairline. The navigation still has three destinations; the footer CONTACT link stays | Owner request: a visible contact link | Owner |
 | D-095 | 2026-12-07 | The LOCATION value (S TOKYO) links to the venue's Google Maps link in a new tab, underlined in ochre with ↗; FIND US stays | Owner request | Owner |
 | D-096 | 2026-12-07 | Flyer route A (Arrival) chosen. The Story version with the lineup (`drafts/flyer-A-arrival-story-v2.png`: Redog, DayWalk, MORE TBA; FRI 18 DEC; S TOKYO; 23:00 TILL LATE) is approved for Instagram Stories. Resolves D-089 | Owner: "This is for an Instagram story. I like it" | Owner |
+| D-097 | 2026-12-07 | Official logo: the owner's circular painted mark (crown, disc, stepped path, bars on a black circle; vermilion, cobalt, yellow, ivory). Master `assets/logo/the-abstract-logo-master-v001.jpg` (1998 × 1998). Use it across all touch points; it is already the Instagram profile image. Where and how it appears on the website is still to be agreed (pending). Noted for the owner: its closed three-pointed crown is the motif D-020 and design-system §6 caution against | Owner: "use this as our official logo across all touch points" | Owner |
+| D-098 | 2026-12-07 | The business card becomes a coin: 30 mm, muted black on both faces and the edge, no white and no wordmark. Front: the official logo as a tone-on-tone relief. Back: QR code to https://theabstract.jp (not Instagram) | Owner request | Owner |
 
 ## Rejected (do not suggest again)
 
