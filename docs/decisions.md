@@ -121,6 +121,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-093 | 2026-12-07 | Venue for 18 December: S TOKYO. The site's LOCATION row reads S TOKYO and FIND US opens the owner's Google Maps link (new optional `mapsUrl` in `event.js`, used before `mapsQuery`) | Owner instruction | Owner |
 | D-094 | 2026-12-07 | CONTACT / お問い合わせ added to the header menu as a mailto link to hello@theabstract.jp, set apart below the three section destinations by a hairline. The navigation still has three destinations; the footer CONTACT link stays | Owner request: a visible contact link | Owner |
 | D-095 | 2026-12-07 | The LOCATION value (S TOKYO) links to the venue's Google Maps link in a new tab, underlined in ochre with ↗; FIND US stays | Owner request | Owner |
+| D-096 | 2026-12-07 | Flyer route A (Arrival) chosen. The Story version with the lineup (`drafts/flyer-A-arrival-story-v2.png`: Redog, DayWalk, MORE TBA; FRI 18 DEC; S TOKYO; 23:00 TILL LATE) is approved for Instagram Stories. Resolves D-089 | Owner: "This is for an Instagram story. I like it" | Owner |
 
 ## Rejected (do not suggest again)
 
