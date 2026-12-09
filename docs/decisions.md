@@ -126,6 +126,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-098 | 2026-12-07 | The business card becomes a coin: 30 mm, muted black on both faces and the edge, no white and no wordmark. Front: the official logo as a tone-on-tone relief. Back: QR code to https://theabstract.jp (not Instagram) | Owner request | Owner |
 | D-099 | 2026-12-07 | The only confirmed DJs are DayWalk and Redog, both co-founders. No other DJ (Special Guest, Yutaka Ushiro, Takumi Watanabe, Daniel Valencia or a guest) is named in any brief, copy or asset until confirmed. The website keeps "More TBA" as a placeholder, not a name. Resolves D-023 | Owner: "the only confirmed DJs are DayWalk ... and Redog ... Remove any mention of any other DJs" | Owner |
 | D-100 | 2026-12-07 | "The Walk" DJ introduction (Krea, prompt D) is approved and posted: the 3-slide feed carousel and the Story (`campaigns/2026-12-18-first-gathering/drafts/the-walk/`). The silent Reel is not posted yet | Owner: "Done with the story and carousel" | Owner |
+| D-101 | 2026-12-09 | Zéro (@zero_is_rei) is confirmed as a DJ for the first gathering, listed after Redog and DayWalk; "More TBA" stays. Updates D-099. New poster versions: feed v4, Story v3 and print v2 (A6, A3, A2, B2) in `campaigns/2026-12-18-first-gathering/drafts/`. The website lineup is not changed until the owner asks | Owner: "Add Zéro who is @zero_is_rei" | Owner |
 
 ## Rejected (do not suggest again)
 
