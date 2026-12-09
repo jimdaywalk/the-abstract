@@ -125,6 +125,8 @@ docs/                   brief, design system, copy, decisions, opportunities, wo
 campaigns/              one folder per gathering: brief, plan, retrospective
 assets/                 masters: photography, print, video, audio (never published)
 reference/              untouched Juice AI original, for comparison
+andretta/               SEPARATE PROJECT: andretta.io redesign planning (plan, Midjourney
+                        prompts, inventory, decisions). Never deployed, never in public/
 exports/                render output (git-ignored)
 ```
 
