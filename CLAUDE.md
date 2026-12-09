@@ -125,8 +125,6 @@ docs/                   brief, design system, copy, decisions, opportunities, wo
 campaigns/              one folder per gathering: brief, plan, retrospective
 assets/                 masters: photography, print, video, audio (never published)
 reference/              untouched Juice AI original, for comparison
-andretta/               SEPARATE PROJECT: andretta.io redesign planning (plan, Midjourney
-                        prompts, inventory, decisions). Never deployed, never in public/
 exports/                render output (git-ignored)
 ```
 
@@ -145,3 +143,6 @@ cd studio && npm run study -- add "Title" --tags food,community  # new supplemen
 cd studio && npm run plates                      # geometric plates editor (Instagram grid, PNG export)
 ```
 See `docs/workflows.md` for everything else.
+
+andretta.io (the owner's personal site, same universe) is a separate
+project: `jimdaywalk/andretta-io`. Nothing of it belongs in this repository.
