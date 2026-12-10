@@ -48,7 +48,7 @@ window.THE_ABSTRACT_EVENT = {
   /* ---------- Playlist ----------
      Shown as a button under the lineup. Leave url empty ('') to hide it. */
   playlist: {
-    url: 'https://open.spotify.com/playlist/30CxNazya9iCVX9s5BPhbC',
+    url: 'https://open.spotify.com/playlist/0N1jDMmSfBAyNVA0BsjmRz',
     en:  'LP1 PLAYLIST',
     jp:  'プレイリスト'
   },
@@ -72,12 +72,14 @@ window.THE_ABSTRACT_EVENT = {
   ],
 
   /* ---------- VJ ----------
-     Once announced: { name: 'Their Name', note: '', jp: '' } */
-  vj: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' },
+     Once announced: { name: 'Their Name', note: '', jp: '' }
+     null hides the VJ row. */
+  vj: null,   // hidden for now (owner, 10 Dec). Restore: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' }
 
   /* ---------- Food ----------
-     Once announced: { name: 'Vendor Name', note: 'TACOS & MEZCAL', jp: 'タコスとメスカル' } */
-  food: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' },
+     Once announced: { name: 'Vendor Name', note: 'TACOS & MEZCAL', jp: 'タコスとメスカル' }
+     null hides the FOOD row. */
+  food: null, // hidden for now (owner, 10 Dec). Restore: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' }
 
   /* ---------- Blue scrolling banner ---------- */
   bannerPhrases: [

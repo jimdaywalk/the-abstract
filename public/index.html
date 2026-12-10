@@ -1622,7 +1622,7 @@
             <ul class="lineup-list" id="lineupList" aria-label="DJ"></ul>
 
             <!-- Dedicated VJ Entry beneath DJ Lineup -->
-            <div class="vj-block fade-up" aria-label="VJ">
+            <div class="vj-block fade-up" id="vjBlock" aria-label="VJ">
               <div class="vj-meta">
                 <span class="vj-tag">VJ</span>
                 <span class="jp" lang="ja">映像</span>
@@ -1635,7 +1635,7 @@
             </div>
 
             <!-- Food Subsection beneath VJ -->
-            <div class="food-block fade-up" aria-label="Food">
+            <div class="food-block fade-up" id="foodBlock" aria-label="Food">
               <div class="food-meta">
                 <span class="vj-tag">FOOD</span>
                 <span class="jp" lang="ja">フード</span>
@@ -1920,6 +1920,10 @@
         li.appendChild(wrap);
         lineupList.appendChild(li);
       });
+
+      /* vj: null or food: null in event.js hides that row */
+      byId('vjBlock').hidden = EVENT.vj === null;
+      byId('foodBlock').hidden = EVENT.food === null;
 
       const vj = EVENT.vj || {};
       setText(byId('vjName'), vj.name);
