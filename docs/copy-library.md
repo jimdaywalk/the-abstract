@@ -123,3 +123,4 @@ Ideas only: they are not used anywhere until the owner approves them.
 | Come as you are. Leave as someone else. | そのままで来て、少しちがう自分で帰る。 | Slightly absurd; about the experience, not the people. No longer 07's caption: 07 has its own line (D-079) |
 | No dress code. Some code. | ドレスコードなし。気分のコードはあり。 | Wordplay; possibly too cute. Test it |
 | Bring a friend. Leave with two. | 友だちと来て、もう一人と帰る。 | The social experiment in six words |
+| Now online. Still better in person. | オンラインにも、います。でも、会えたらもっといい。 | Website Reel end card (D-102). A small contradiction: the site exists, the room is the point |

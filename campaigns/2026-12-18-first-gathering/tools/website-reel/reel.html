@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THE ABSTRACT. Website Reel frame</title>
+<link rel="stylesheet" href="../../../../public/assets/brand/tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+  /* 1080 x 1920 Reel frame. Same family as the Balance Reel: the content
+     sits on an 880 px plate on charcoal, a small wordmark below it, and
+     everything stays inside the Reels safe area. */
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1080px; height: 1920px; background: var(--charcoal); overflow: hidden; -webkit-font-smoothing: antialiased; }
+  .plate { position: absolute; left: 100px; top: 250px; width: 880px; height: 1200px; overflow: hidden; background: var(--charcoal); }
+  .plate img { display: block; width: 880px; height: 1200px; }
+  .card { position: absolute; inset: 0; background: var(--indigo); transform: translateY(100%); }
+  .card .in { position: absolute; inset: 0; padding: 88px 72px; display: flex; flex-direction: column; opacity: 0; }
+  .kicker { font: 500 26px var(--font-mono); color: var(--ochre); letter-spacing: .08em; }
+  .big { font: 700 92px/1.02 var(--font-display); color: var(--ivory); margin-top: 52px; letter-spacing: -.01em; }
+  .jp { font: 400 34px/1.6 var(--font-jp); color: var(--ivory-a84); margin-top: 36px; }
+  .jp span { display: block; }
+  .facts { margin-top: auto; font: 500 30px/1.55 var(--font-mono); color: var(--ivory); border-top: 2px solid var(--ivory-a14); padding-top: 32px; }
+  .facts small { display: block; font: 400 24px var(--font-mono); color: var(--ivory-a72); margin-top: 6px; letter-spacing: .04em; }
+  .stop { position: absolute; right: 72px; top: 88px; width: 34px; height: 34px; background: var(--vermilion); }
+  .foot { position: absolute; left: 100px; right: 100px; top: 1490px; display: flex; justify-content: space-between; align-items: baseline; }
+  .mark { font: 700 40px var(--font-display); color: var(--ivory); letter-spacing: .01em; }
+  .mark i { font-style: normal; color: var(--vermilion); }
+  .url { font: 500 26px var(--font-mono); color: var(--ochre); letter-spacing: .06em; }
+</style>
+</head>
+<body>
+  <div class="plate">
+    <img id="site" alt="">
+    <div class="card" id="card">
+      <div class="stop"></div>
+      <div class="in" id="cardIn">
+        <div class="kicker">THEABSTRACT.JP</div>
+        <div class="big">Now online.<br>Still better<br>in person.</div>
+        <div class="jp"><span>オンラインにも、います。</span><span>でも、会えたらもっといい。</span></div>
+        <div class="facts">FRI 18 DEC · 23:00 TILL LATE<br>S TOKYO<small>REDOG · DAYWALK · ZÉRO · MORE TBA</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span class="mark">THE ABSTRACT<i>.</i></span><span class="url">THEABSTRACT.JP</span></div>
+<script>
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const clamp = t => Math.max(0, Math.min(1, t));
+  // slide: 0..1 indigo plane rising over the site; text: 0..1 card text fading in
+  window.setFrame = async (src, slide, text) => {
+    const img = document.getElementById('site');
+    if (src && img.dataset.src !== src) { img.src = src; img.dataset.src = src; await img.decode(); }
+    document.getElementById('card').style.transform = `translateY(${(1 - ease(clamp(slide))) * 100}%)`;
+    document.getElementById('cardIn').style.opacity = ease(clamp(text));
+  };
+  window.__READY = document.fonts.ready.then(() => true);
+</script>
+</body>
+</html>
