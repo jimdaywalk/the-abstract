@@ -1646,6 +1646,26 @@
                 <span class="jp" id="foodJp" lang="ja"></span>
               </div>
             </div>
+            <!-- Playlist link (event.js: playlist), hidden until a URL is set -->
+            <div class="food-block fade-up" id="playlistActions" aria-label="Playlist" hidden>
+              <div class="food-meta">
+                <span class="vj-tag">LISTEN</span>
+                <span class="jp" lang="ja">聴く</span>
+              </div>
+              <a
+                id="playlistLink"
+                href="#lineup"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-secondary"
+              >
+                <span class="btn-label-stack">
+                  <span id="playlistLabel">THE PLAYLIST</span>
+                  <span class="jp" lang="ja" id="playlistJp">プレイリスト</span>
+                </span>
+                <span class="arrow-icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
 
           <!-- Kinetic Artwork reacting to Lineup Hover & Scroll Position -->
@@ -1819,6 +1839,15 @@
 
       const edition = EVENT.edition && EVENT.edition.en;
       if (edition) setText(byId('eventEdition'), edition);
+
+      const playlist = EVENT.playlist || {};
+      const playlistUrl = String(playlist.url || '').trim();
+      if (/^https:\/\//.test(playlistUrl) && byId('playlistActions')) {
+        byId('playlistLink').href = playlistUrl;
+        if (playlist.en) setText(byId('playlistLabel'), playlist.en);
+        if (playlist.jp) setText(byId('playlistJp'), playlist.jp);
+        byId('playlistActions').hidden = false;
+      }
 
       const reserveEl = byId('eventReserveLink');
       const reserveUrl = String(EVENT.reservationUrl || '').trim();
