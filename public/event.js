@@ -59,6 +59,7 @@ window.THE_ABSTRACT_EVENT = {
   lineup: [
     { name: 'Redog',    jp: '' },
     { name: 'DayWalk',  jp: '' },
+    { name: 'Zéro',     jp: '' },
     { name: 'More TBA', jp: '近日発表' }
   ],
 
