@@ -1323,47 +1323,73 @@
       }
     }
 
-    /* ================= LP1 PLAYLIST DOCK =================
-       A small Spotify player that stays in the corner while you scroll.
-       The Spotify frame loads only after a tap (no third-party request on page load). */
+    /* ================= LP1 PLAYLIST BAR =================
+       A thin, fixed bar along the bottom edge. Tapping it opens a compact
+       Spotify player inside the bar; hiding it keeps the player loaded so the
+       music continues. The Spotify frame loads only after the first tap.
+       The page gets bottom padding so the bar never covers content. */
+    body.has-player {
+      padding-bottom: calc(36px + env(safe-area-inset-bottom));
+    }
+    body.has-player.player-open {
+      padding-bottom: calc(116px + env(safe-area-inset-bottom));
+    }
     .player {
       position: fixed;
-      right: max(16px, env(safe-area-inset-right));
-      bottom: max(16px, env(safe-area-inset-bottom));
+      left: 0;
+      right: 0;
+      bottom: 0;
       z-index: 40;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 10px;
-      pointer-events: none;
-    }
-    .player > * { pointer-events: auto; }
-    .player-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      min-height: 44px;
-      padding: 9px 16px;
       background: var(--charcoal-elevated);
-      border: 1px solid var(--ivory-faint);
+      border-top: 1px solid var(--ivory-faint);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .player-panel {
+      height: 0;
+      overflow: hidden;
+    }
+    .player:not(.is-min) .player-panel {
+      height: 80px;
+    }
+    .player-panel iframe {
+      display: block;
+      width: 100%;
+      max-width: 720px;
+      height: 80px;
+      margin: 0 auto;
+      border: 0;
+    }
+    .player-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      height: 36px;
+      padding: 0 max(16px, env(safe-area-inset-left)) 0 max(16px, env(safe-area-inset-left));
+      background: none;
+      border: 0;
       color: var(--ivory);
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 500;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       cursor: pointer;
-      transition: border-color 220ms var(--ease-out), color 220ms var(--ease-out);
     }
     .player-toggle:hover,
     .player-toggle:focus-visible {
-      border-color: var(--ochre);
       color: var(--ochre);
       outline: none;
     }
-    .player-toggle .player-mark {
-      width: 8px;
-      height: 8px;
+    .player-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .player-mark {
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--vermilion);
       flex: none;
@@ -1374,30 +1400,8 @@
       color: var(--ivory-jp);
       text-transform: none;
     }
-    .player-panel {
-      width: min(360px, calc(100vw - 32px));
-      height: 152px;
-      background: var(--charcoal-elevated);
-      border: 1px solid var(--ivory-faint);
-      border-radius: 12px;
-      overflow: hidden;
-      transform-origin: bottom right;
-      transition: transform 260ms var(--ease-out), opacity 200ms ease;
-    }
-    .player-panel iframe {
-      display: block;
-      width: 100%;
-      height: 152px;
-      border: 0;
-    }
-    /* Minimised: the frame stays loaded so the music keeps playing */
-    .player.is-min .player-panel {
-      opacity: 0;
-      transform: translateY(12px) scale(0.96);
-      pointer-events: none;
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .player-panel { transition: none; }
+    .player-action {
+      color: var(--ochre);
     }
   </style>
 </head>
@@ -2278,44 +2282,48 @@
       });
     })();
   </script>
-  <!-- LP1 playlist dock (event.js: playlist). Hidden until a Spotify playlist URL is set -->
+  <!-- LP1 playlist bar (event.js: playlist). Hidden until a Spotify playlist URL is set -->
   <div class="player is-min" id="lp1Player" hidden>
     <div class="player-panel" id="playerPanel"></div>
     <button class="player-toggle" id="playerToggle" type="button" aria-expanded="false" aria-controls="playerPanel">
-      <span class="player-mark" aria-hidden="true"></span>
-      <span id="playerToggleLabel">LP1 PLAYLIST</span>
-      <span class="jp" lang="ja">プレイリスト</span>
+      <span class="player-name">
+        <span class="player-mark" aria-hidden="true"></span>
+        <span id="playerToggleLabel">LP1 PLAYLIST</span>
+        <span class="jp" lang="ja">プレイリスト</span>
+      </span>
+      <span class="player-action" id="playerAction">LISTEN ↑</span>
     </button>
   </div>
   <script>
-    /* LP1 playlist dock: loads the Spotify player on the first tap, then
-       minimises without unloading so playback continues while scrolling. */
+    /* LP1 playlist bar: loads the Spotify player on the first tap, then
+       hides it without unloading so playback continues. */
     (function () {
       const EVENT = window.THE_ABSTRACT_EVENT || {};
       const url = String((EVENT.playlist && EVENT.playlist.url) || '').trim();
       const m = url.match(/^https:\/\/open\.spotify\.com\/playlist\/([A-Za-z0-9]+)/);
-      const dock = document.getElementById('lp1Player');
-      if (!m || !dock) return;
+      const bar = document.getElementById('lp1Player');
+      if (!m || !bar) return;
       const panel = document.getElementById('playerPanel');
       const toggle = document.getElementById('playerToggle');
-      const label = document.getElementById('playerToggleLabel');
-      const name = (EVENT.playlist.en || 'PLAYLIST');
-      label.textContent = name;
-      dock.hidden = false;
+      const action = document.getElementById('playerAction');
+      const name = EVENT.playlist.en || 'PLAYLIST';
+      document.getElementById('playerToggleLabel').textContent = name;
+      bar.hidden = false;
+      document.body.classList.add('has-player');
       let loaded = false;
       toggle.addEventListener('click', function () {
         if (!loaded) {
           const frame = document.createElement('iframe');
           frame.src = 'https://open.spotify.com/embed/playlist/' + m[1] + '?theme=0';
           frame.title = name;
-          frame.loading = 'eager';
           frame.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
           panel.appendChild(frame);
           loaded = true;
         }
-        const open = dock.classList.toggle('is-min') === false;
+        const open = bar.classList.toggle('is-min') === false;
+        document.body.classList.toggle('player-open', open);
         toggle.setAttribute('aria-expanded', String(open));
-        label.textContent = open ? 'HIDE PLAYER' : name;
+        action.textContent = open ? 'HIDE ↓' : 'LISTEN ↑';
       });
     })();
   </script>
