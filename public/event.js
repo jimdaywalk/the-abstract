@@ -68,6 +68,7 @@ window.THE_ABSTRACT_EVENT = {
     { name: 'Redog',    jp: '' },
     { name: 'DayWalk',  jp: '' },
     { name: 'Zéro',     jp: '' },
+    { name: 'TakaoSun', jp: '' },
     { name: 'More TBA', jp: '近日発表' }
   ],
 
