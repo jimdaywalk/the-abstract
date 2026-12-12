@@ -59,8 +59,8 @@ window.THE_ABSTRACT_EVENT = {
      Use a new file name for each event (e.g. 2027-03.jpg) so phones
      never show an old cached flyer. */
   flyer: {
-    src: '/assets/flyers/next-gathering.jpg',
-    alt: 'Contemporary neo-expressionist Tokyo art poster in flat bold vermilion red, deep indigo, golden ochre, and warm ivory on charcoal black, expressive abstract geometric forms and gestural marks, no text'
+    src: '/assets/flyers/lp1-lineup.jpg',
+    alt: 'THE ABSTRACT. LP1 poster: three painted figures making something together, with the DJ lineup Redog, DayWalk, Zéro, TakaoSun and Kay, Friday 18 December, S TOKYO, 23:00 till late'
   },
 
   /* ---------- DJs / selectors (shown in this order) ---------- */
@@ -69,6 +69,7 @@ window.THE_ABSTRACT_EVENT = {
     { name: 'DayWalk',  jp: '' },
     { name: 'Zéro',     jp: '' },
     { name: 'TakaoSun', jp: '' },
+    { name: 'Kay',      jp: '' },
     { name: 'More TBA', jp: '近日発表' }
   ],
 
