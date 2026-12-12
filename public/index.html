@@ -1322,6 +1322,87 @@
         transform: none !important;
       }
     }
+
+    /* ================= LP1 PLAYLIST BAR =================
+       A thin, fixed bar along the bottom edge. Tapping it opens a compact
+       Spotify player inside the bar; hiding it keeps the player loaded so the
+       music continues. The Spotify frame loads only after the first tap.
+       The page gets bottom padding so the bar never covers content. */
+    body.has-player {
+      padding-bottom: calc(36px + env(safe-area-inset-bottom));
+    }
+    body.has-player.player-open {
+      padding-bottom: calc(116px + env(safe-area-inset-bottom));
+    }
+    .player {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      background: var(--charcoal-elevated);
+      border-top: 1px solid var(--ivory-faint);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .player-panel {
+      height: 0;
+      overflow: hidden;
+    }
+    .player:not(.is-min) .player-panel {
+      height: 80px;
+    }
+    .player-panel iframe {
+      display: block;
+      width: 100%;
+      max-width: 720px;
+      height: 80px;
+      margin: 0 auto;
+      border: 0;
+    }
+    .player-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      height: 36px;
+      padding: 0 max(16px, env(safe-area-inset-left)) 0 max(16px, env(safe-area-inset-left));
+      background: none;
+      border: 0;
+      color: var(--ivory);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .player-toggle:hover,
+    .player-toggle:focus-visible {
+      color: var(--ochre);
+      outline: none;
+    }
+    .player-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .player-mark {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--vermilion);
+      flex: none;
+    }
+    .player-toggle .jp {
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      color: var(--ivory-jp);
+      text-transform: none;
+    }
+    .player-action {
+      color: var(--ochre);
+    }
   </style>
 </head>
 <body id="top">
@@ -1622,7 +1703,7 @@
             <ul class="lineup-list" id="lineupList" aria-label="DJ"></ul>
 
             <!-- Dedicated VJ Entry beneath DJ Lineup -->
-            <div class="vj-block fade-up" aria-label="VJ">
+            <div class="vj-block fade-up" id="vjBlock" aria-label="VJ">
               <div class="vj-meta">
                 <span class="vj-tag">VJ</span>
                 <span class="jp" lang="ja">映像</span>
@@ -1635,7 +1716,7 @@
             </div>
 
             <!-- Food Subsection beneath VJ -->
-            <div class="food-block fade-up" aria-label="Food">
+            <div class="food-block fade-up" id="foodBlock" aria-label="Food">
               <div class="food-meta">
                 <span class="vj-tag">FOOD</span>
                 <span class="jp" lang="ja">フード</span>
@@ -1645,6 +1726,26 @@
                 <span class="food-sub" id="foodNote"></span>
                 <span class="jp" id="foodJp" lang="ja"></span>
               </div>
+            </div>
+            <!-- Playlist link (event.js: playlist), hidden until a URL is set -->
+            <div class="food-block fade-up" id="playlistActions" aria-label="Playlist" hidden>
+              <div class="food-meta">
+                <span class="vj-tag">LISTEN</span>
+                <span class="jp" lang="ja">聴く</span>
+              </div>
+              <a
+                id="playlistLink"
+                href="#lineup"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-secondary"
+              >
+                <span class="btn-label-stack">
+                  <span id="playlistLabel">THE PLAYLIST</span>
+                  <span class="jp" lang="ja" id="playlistJp">プレイリスト</span>
+                </span>
+                <span class="arrow-icon" aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
 
@@ -1820,6 +1921,15 @@
       const edition = EVENT.edition && EVENT.edition.en;
       if (edition) setText(byId('eventEdition'), edition);
 
+      const playlist = EVENT.playlist || {};
+      const playlistUrl = String(playlist.url || '').trim();
+      if (/^https:\/\//.test(playlistUrl) && byId('playlistActions')) {
+        byId('playlistLink').href = playlistUrl;
+        if (playlist.en) setText(byId('playlistLabel'), playlist.en);
+        if (playlist.jp) setText(byId('playlistJp'), playlist.jp);
+        byId('playlistActions').hidden = false;
+      }
+
       const reserveEl = byId('eventReserveLink');
       const reserveUrl = String(EVENT.reservationUrl || '').trim();
       if (reserveEl && /^https?:\/\//.test(reserveUrl)) {
@@ -1891,6 +2001,10 @@
         li.appendChild(wrap);
         lineupList.appendChild(li);
       });
+
+      /* vj: null or food: null in event.js hides that row */
+      byId('vjBlock').hidden = EVENT.vj === null;
+      byId('foodBlock').hidden = EVENT.food === null;
 
       const vj = EVENT.vj || {};
       setText(byId('vjName'), vj.name);
@@ -2165,6 +2279,51 @@
             plane.style.transform = 'translate(0px, 0px)';
           });
         });
+      });
+    })();
+  </script>
+  <!-- LP1 playlist bar (event.js: playlist). Hidden until a Spotify playlist URL is set -->
+  <div class="player is-min" id="lp1Player" hidden>
+    <div class="player-panel" id="playerPanel"></div>
+    <button class="player-toggle" id="playerToggle" type="button" aria-expanded="false" aria-controls="playerPanel">
+      <span class="player-name">
+        <span class="player-mark" aria-hidden="true"></span>
+        <span id="playerToggleLabel">LP1 PLAYLIST</span>
+        <span class="jp" lang="ja">プレイリスト</span>
+      </span>
+      <span class="player-action" id="playerAction">LISTEN ↑</span>
+    </button>
+  </div>
+  <script>
+    /* LP1 playlist bar: loads the Spotify player on the first tap, then
+       hides it without unloading so playback continues. */
+    (function () {
+      const EVENT = window.THE_ABSTRACT_EVENT || {};
+      const url = String((EVENT.playlist && EVENT.playlist.url) || '').trim();
+      const m = url.match(/^https:\/\/open\.spotify\.com\/playlist\/([A-Za-z0-9]+)/);
+      const bar = document.getElementById('lp1Player');
+      if (!m || !bar) return;
+      const panel = document.getElementById('playerPanel');
+      const toggle = document.getElementById('playerToggle');
+      const action = document.getElementById('playerAction');
+      const name = EVENT.playlist.en || 'PLAYLIST';
+      document.getElementById('playerToggleLabel').textContent = name;
+      bar.hidden = false;
+      document.body.classList.add('has-player');
+      let loaded = false;
+      toggle.addEventListener('click', function () {
+        if (!loaded) {
+          const frame = document.createElement('iframe');
+          frame.src = 'https://open.spotify.com/embed/playlist/' + m[1] + '?theme=0';
+          frame.title = name;
+          frame.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+          panel.appendChild(frame);
+          loaded = true;
+        }
+        const open = bar.classList.toggle('is-min') === false;
+        document.body.classList.toggle('player-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        action.textContent = open ? 'HIDE ↓' : 'LISTEN ↑';
       });
     })();
   </script>

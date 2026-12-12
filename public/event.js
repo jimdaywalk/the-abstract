@@ -18,7 +18,7 @@ window.THE_ABSTRACT_EVENT = {
   /* ---------- Edition ----------
      Optional name for this gathering, e.g. { en: 'ROOM 01', jp: '' }.
      Leave en empty ('') to show the usual "Next Gathering" label. */
-  edition:  { en: '', jp: '' },
+  edition:  { en: 'LP1', jp: '' },
 
   /* ---------- Date, time, location ----------
      Never put a guessed or placeholder value here: use TBA / TBD. */
@@ -45,6 +45,14 @@ window.THE_ABSTRACT_EVENT = {
      share link). When filled in it is used instead of mapsQuery. */
   mapsUrl: 'https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A',
 
+  /* ---------- Playlist ----------
+     Shown as a button under the lineup. Leave url empty ('') to hide it. */
+  playlist: {
+    url: 'https://open.spotify.com/playlist/0N1jDMmSfBAyNVA0BsjmRz',
+    en:  'LP1 PLAYLIST',
+    jp:  'プレイリスト'
+  },
+
   /* ---------- Flyer ----------
      Put the image in public/assets/flyers/.
      Portrait 3:4, about 900 × 1200 px, JPEG ~72% quality, under 250 KB.
@@ -64,12 +72,14 @@ window.THE_ABSTRACT_EVENT = {
   ],
 
   /* ---------- VJ ----------
-     Once announced: { name: 'Their Name', note: '', jp: '' } */
-  vj: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' },
+     Once announced: { name: 'Their Name', note: '', jp: '' }
+     null hides the VJ row. */
+  vj: null,   // hidden for now (owner, 10 Dec). Restore: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' }
 
   /* ---------- Food ----------
-     Once announced: { name: 'Vendor Name', note: 'TACOS & MEZCAL', jp: 'タコスとメスカル' } */
-  food: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' },
+     Once announced: { name: 'Vendor Name', note: 'TACOS & MEZCAL', jp: 'タコスとメスカル' }
+     null hides the FOOD row. */
+  food: null, // hidden for now (owner, 10 Dec). Restore: { name: 'TBD', note: 'TO BE ANNOUNCED', jp: '近日発表' }
 
   /* ---------- Blue scrolling banner ---------- */
   bannerPhrases: [

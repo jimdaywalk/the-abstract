@@ -1,4 +1,4 @@
-# Campaign: next gathering (name TBD)
+# Campaign: LP1 (the first gathering, 18 December 2026; D-102)
 
 Status: planning
 
@@ -12,7 +12,7 @@ an invitation. "Come up."
 
 ## Facts (from `public/event.js`, 2026-12-06)
 - Date: TBA · Time: TBA · Location: TBD · Venue: none
-- DJ: DayWalk, Redog. No other DJs are confirmed (D-099); add names only when confirmed
+- DJ: Redog, DayWalk, Zéro (D-101). More TBA; add names only when confirmed
 - VJ: TBD · Food: TBD
 
 ## Open decisions before announcing

@@ -30,6 +30,9 @@ interior, New York, records, art on walls, exclusivity.
 - Event details are facts: TBA / TBD until confirmed (`近日公開`, `調整中`,
   `近日発表`). Never a guess.
 - Don't say "quarterly" (or any schedule) in public.
+- **The first gathering is called LP1** in all marketing from 10 December 2026
+  (D-102): "THE ABSTRACT. LP1", or just "LP1" once the brand is named. Not
+  "first gathering" or "01" in new public copy. No Japanese version of the name.
 
 ## Japanese
 
