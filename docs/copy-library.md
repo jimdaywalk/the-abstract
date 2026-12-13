@@ -67,6 +67,7 @@ interior, New York, records, art on walls, exclusivity.
 | sameRoom | Different people. Same room. | ちがう人たち、同じ部屋。 | library (JP native-checked, D-085) | Library |
 | sameCity | Same city. Different world. | 同じ街、ちがう世界。 | live | Hero lead. **Not in the banner** (X-001) |
 | taste | Good taste. No taste tests. | センスはある。でも、試される場所じゃない。 | live | About. **Not in the banner** (X-002) |
+| genre | Genre not included. | ジャンルは、付いてきません。 (draft) | owner line, **not yet published** (D-111) | LP1 captions, Stories and posters. Use instead of describing the music. Dry, like small print on a box |
 
 ### Site labels (live)
 
