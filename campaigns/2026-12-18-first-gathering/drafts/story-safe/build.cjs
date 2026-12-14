@@ -23,17 +23,17 @@ const page = (bg, fg, art, rule, acc = C.verm) => `<!doctype html><html><head><m
  <div class=dj>REDOG</div><div class=dj>DAYWALK</div><div class=dj>ZÉRO</div><div class=dj>TAKAOSUN</div><div class=dj>KAY</div>
 </div>
 <div class="a" id=foot style="left:80px;right:80px;top:${ART + AH + 44 + 52 + 5 * 66 + 40}px;display:flex;justify-content:space-between;align-items:flex-end;border-top:3px solid ${rule};padding-top:22px">
- <div><div class=lab>S TOKYO · 23:00 TILL LATE</div><div class=jp style="font-size:24px;margin-top:8px;opacity:.75">12月18日（金）S TOKYO 23時から</div></div>
- <div class=lab style="color:${acc === C.verm ? C.verm : fg}">THEABSTRACT.JP</div>
+ <div><div class=lab>S TOKYO · 23:00 TILL LATE</div><div class=jp style="font-size:24px;margin-top:8px;opacity:.75">12月18日（金）S TOKYO 23時から・当日¥1,000</div></div>
+ <div style="text-align:right"><div class=lab>¥1,000 AT THE DOOR</div><div class=lab style="color:${acc === C.verm ? C.verm : fg};margin-top:12px">THEABSTRACT.JP</div></div>
 </div></body></html>`;
 const arguments_acc = n => n.includes('vermilion') ? C.char : C.verm;
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   for (const [name, bg, fg, art] of [
-    ['lp1-story-safe-charcoal-v1', C.char, C.ivory, '/tmp/claude-0/s/744980186435/scratchpad/pkay/art01.jpg'],
-    ['lp1-story-safe-ivory-v1', C.ivory, C.char, '/tmp/claude-0/s/744980186435/scratchpad/p05/art05.jpg'],
+    ['lp1-story-safe-charcoal-v2', C.char, C.ivory, '/tmp/claude-0/s/744980186435/scratchpad/pkay/art01.jpg'],
+    ['lp1-story-safe-ivory-v2', C.ivory, C.char, '/tmp/claude-0/s/744980186435/scratchpad/p05/art05.jpg'],
     // Vermilion: text in ivory, the full stop and LP1 turn charcoal (design-system: vermilion background)
-    ['lp1-story-safe-vermilion-v1', C.verm, C.ivory, O + 'art06.jpg', C.char]]) {
+    ['lp1-story-safe-vermilion-v2', C.verm, C.ivory, O + 'art06.jpg', C.char]]) {
     fs.writeFileSync(O + name + '.html', page(bg, fg, art, fg, arguments_acc(name)));
     await p.goto('file://' + O + name + '.html', { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
     const r = await p.evaluate(() => document.getElementById('foot').getBoundingClientRect().bottom);
