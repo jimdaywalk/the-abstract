@@ -17,7 +17,12 @@ const count = (n, jp) => head + `
 <div class=a style="left:64px;top:190px;font:700 260px/0.8 SG;letter-spacing:-.05em">${n}</div>
 <div class=a style="left:70px;top:410px;font:700 92px/0.9 SG;letter-spacing:-.035em">DAYS<span class=v>.</span></div>
 <div class="a jp" style="left:72px;top:520px;font-size:26px">${jp}</div>` + foot;
+const coat = head.replace('art-1080.jpg','coat-1080.jpg');
 const POSTS = {
+  '04-see-you-friday': coat + `
+<div class=a style="left:66px;top:180px;font:700 150px/0.86 SG;letter-spacing:-.045em">SEE YOU<br>FRIDAY<span class=v>.</span></div>
+<div class="a jp" style="left:72px;top:455px;font-size:28px">金曜に。</div>
+<div class="a lab" style="left:70px;top:515px;line-height:1.8">FRI 18 DEC · 23:00 TILL LATE · S TOKYO<br><span class=v>¥1,000 AT THE DOOR</span></div>`,
   '01-countdown-3-days': count('3', 'あと3日。'),
   '02-countdown-2-days': count('2', 'あと2日。'),
   '03-heading-somewhere': head + `
