@@ -137,7 +137,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-111 | 2026-12-13 | Approved line: "Genre not included." (JP draft: ジャンルは、付いてきません。) The way to say there is no genre, for LP1 captions, Stories and posters. Added to the copy library as `genre` | Owner: "I like genre not included" | Owner |
 | D-112 | 2026-12-13 | Website: "More TBA" is removed from the lineup (final, D-110). "Genre not included." with ジャンルは、付いてきません。 (draft) sits as one small ochre line under the DJ list (`event.js`: `lineupNote`) | Owner: "Swap MORE TBA for Genre not included on the site" | Owner |
 | D-113 | 2026-12-15 | Footer tagline: "MADE IN TOKYO. / HEADING SOMEWHERE." (JP draft: 東京発、どこか行き。, the wording of a train departure sign) replaces "MADE IN TOKYO. / 東京発。" | Owner: "Change the bottom tagline: Made in Tokyo / Heading somewhere" |
-| D-114 | 2026-12-15 | ZURE (Redog and DayWalk) stays out of all public copy until its own launch. LP1 copy says "Redog B2B DayWalk" only; the DayWalk bio for the DJ carousel drops ZURE | Owner: "Don't mention ZURE yet we will do a proper launch" |
+| D-114 | 2026-12-15 | ZURE (Redog and DayWalk) stays out of THE ABSTRACT. and LP1 public copy until its own launch (the DayWalk bio on andretta.io keeps it: owner, "Keep Zure on the site"). LP1 copy says "Redog B2B DayWalk" only; the DayWalk bio for the DJ carousel drops ZURE | Owner: "Don't mention ZURE yet we will do a proper launch" |
 
 ## Rejected (do not suggest again)
 
