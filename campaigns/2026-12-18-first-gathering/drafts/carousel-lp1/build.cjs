@@ -1,0 +1,71 @@
+// LP1 DJ carousel: six 4:5 slides (1080x1350) on the Krea painted frame. Slide 1 running order, slides 2 to 6 one DJ each.
+// DJ photos go in photos/<slug>.jpg (or .png). Missing photo = labelled placeholder (draft only, never post).
+// Renders two sets: with-times/ and no-times/ (set times are not public until the owner says so).
+const { chromium } = require('playwright'); const fs = require('fs'); const path = require('path');
+const F = 'file:///home/user/the-abstract/studio/node_modules/@fontsource/'; const O = __dirname + '/';
+const C = { ivory: '#E5D0A8', char: '#151515', verm: '#B83F2D', ochre: '#CBA34C', indigo: '#294768' };
+// inner blank of the frame after scaling to 1080 wide and trimming to 1350: x 158 to 960, y 136 to 1147
+const IN = { x: 158, y: 136, w: 802, h: 1011 }; const P = 34; // padding inside the blank
+const DJS = [
+  { slug: 'zero', names: ['ZÉRO'], time: '23:00' },
+  { slug: 'redog-daywalk', names: ['REDOG', 'DAYWALK'], b2b: true, time: '00:00' },
+  { slug: 'kay', names: ['KAY'], time: '01:30' },
+  { slug: 'takaosun', names: ['TAKAOSUN'], time: '02:30' },
+];
+const photo = (slug) => { for (const e of ['jpg', 'jpeg', 'png']) { const f = O + 'photos/' + slug + '.' + e; if (fs.existsSync(f)) return 'file://' + f; } return null; };
+const head = `<!doctype html><html><head><meta charset=utf-8><link rel=stylesheet href="${F}noto-sans-jp/500.css"><style>
+@font-face{font-family:SG;src:url(${F}space-grotesk/files/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:PM;src:url(${F}ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2);font-weight:500}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;position:relative;overflow:hidden;color:${C.char};background:url(${O}frame-1080.jpg) 0 0/1080px 1350px}
+.a{position:absolute}.lab{font:500 21px PM;letter-spacing:.16em}.jp{font-family:'Noto Sans JP';font-weight:500}
+.wm{font:700 32px/0.95 SG;letter-spacing:-.01em}.v{color:${C.verm}}
+.ph{background:${C.char};overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.ph .none{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:${C.ochre};font:500 22px PM;letter-spacing:.16em;background:repeating-linear-gradient(45deg,#1d1d1d 0 18px,#151515 18px 36px)}
+.foot{left:${IN.x + P}px;width:${IN.w - 2 * P}px;bottom:${1350 - IN.y - IN.h + P}px;border-top:3px solid ${C.char};padding-top:14px;display:flex;justify-content:space-between}
+</style></head><body>`;
+const top = `<div class="a wm" style="left:${IN.x + P}px;top:${IN.y + P}px">THE<br>ABSTRACT<span class=v>.</span></div>
+  <div class=a style="right:${1080 - IN.x - IN.w + P}px;top:${IN.y + P - 4}px;font:700 64px/0.8 SG;letter-spacing:-.04em" class=v><span class=v>LP1</span></div>`;
+const foot = `<div class="a foot lab"><span>FRI 18 DEC · S TOKYO</span><span>¥1,000 AT THE DOOR</span></div>`;
+const ph = (slug, label) => { const s = photo(slug); return s ? `<img src="${s}">` : `<div class=none>${label} PHOTO HERE</div>`; };
+function slide1(times) {
+  const rows = [['23:00', 'ZÉRO'], ['00:00', 'REDOG B2B DAYWALK'], ['01:30', 'KAY'], ['02:30', 'TAKAOSUN']];
+  const list = times
+    ? rows.map(([t, n]) => `<div style="display:flex;gap:26px;align-items:baseline;border-bottom:2px solid ${C.char};padding:20px 0 16px"><span class=lab style="width:90px;color:${C.verm}">${t}</span><span style="font:700 ${n.length > 12 ? 52 : 70}px/1 SG;letter-spacing:-.02em">${n.replace(' B2B ', ' <span class=lab style="font-size:20px;vertical-align:middle">B2B</span> ')}</span></div>`).join('')
+    : ['REDOG', 'DAYWALK', 'ZÉRO', 'TAKAOSUN', 'KAY'].map(n => `<div style="font:700 84px/1.02 SG;letter-spacing:-.03em">${n}</div>`).join('');
+  return head + top + `
+  <div class=a style="left:${IN.x + P}px;width:${IN.w - 2 * P}px;top:${IN.y + 190}px">
+    <div style="font:700 110px/0.86 SG;letter-spacing:-.04em">LINEUP<span class=v>.</span></div>
+    <div class=lab style="margin:22px 0 ${times ? 10 : 22}px">${times ? 'RUNNING ORDER · 23:00 TILL LATE' : '23:00 TILL LATE'}</div>
+    ${list}
+    <div class=lab style="margin-top:22px">GENRE NOT INCLUDED<span class=v>.</span></div>
+  </div>` + foot;
+}
+function djSlide(d, times) {
+  const phTop = IN.y + 150, phH = 590, x = IN.x + P, w = IN.w - 2 * P;
+  const photos = d.names.length === 1
+    ? `<div class="a ph" style="left:${x}px;top:${phTop}px;width:${w}px;height:${phH}px">${ph(d.slug, d.names[0])}</div>`
+    : d.names.map((n, i) => `<div class="a ph" style="left:${x + i * (w / 2 + 6)}px;top:${phTop}px;width:${w / 2 - 6}px;height:${phH}px">${ph(d.slug + '-' + (i + 1), n)}</div>`).join('');
+  const name = d.b2b
+    ? `${d.names[0]} <span class=lab style="font-size:24px;vertical-align:middle;color:${C.verm}">B2B</span> ${d.names[1]}`
+    : d.names[0];
+  return head + top + photos + `
+  <div class=a style="left:${x}px;width:${w}px;top:${phTop + phH + 26}px;display:flex;justify-content:space-between;align-items:flex-end">
+    <div style="font:700 ${d.b2b ? 66 : 100}px/0.9 SG;letter-spacing:-.035em">${name}<span class=v>.</span></div>
+    ${times ? `<div style="font:500 34px PM;letter-spacing:.06em;color:${C.verm};padding-bottom:6px">${d.time}</div>` : ''}
+  </div>` + foot;
+}
+(async () => {
+  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' }); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
+  for (const times of [true, false]) {
+    const dir = O + (times ? 'with-times/' : 'no-times/'); fs.mkdirSync(dir, { recursive: true });
+    const slides = { '01-lineup': slide1(times) }; DJS.forEach((d, i) => slides[`0${i + 2}-${d.slug}`] = djSlide(d, times));
+    for (const [n, html] of Object.entries(slides)) {
+      const f = dir + n + '.html'; fs.writeFileSync(f, html + '</body></html>');
+      await p.goto('file://' + f, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
+      const bad = await p.evaluate((IN) => [...document.querySelectorAll('.a')].filter(e => { const r = e.getBoundingClientRect(); return r.left < IN.x - 1 || r.right > IN.x + IN.w + 1 || r.top < IN.y - 1 || r.bottom > IN.y + IN.h + 1; }).map(e => e.textContent.slice(0, 30)), IN);
+      if (bad.length) console.log('OUTSIDE BLANK', n, bad);
+      await p.screenshot({ path: dir + 'lp1-carousel-' + n + '-v1.png' }); fs.unlinkSync(f);
+    }
+  }
+  await b.close();
+})();
