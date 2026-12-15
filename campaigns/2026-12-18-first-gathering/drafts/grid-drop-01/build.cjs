@@ -34,6 +34,8 @@ const POSTS = {
       <div class=lab style="line-height:1.9">CONTENTS: 5 DJS · 1 ROOM · NO DRESS CODE FOR YOUR EARS<br>SERVE: FRI 18 DEC, 23:00 TILL LATE, S TOKYO<br>PRICE: ¥1,000 AT THE DOOR</div>
     </div>
     <div class=a style="right:70px;top:300px;width:120px;height:120px;border:5px solid ${C.verm};transform:rotate(-8deg);display:flex;align-items:center;justify-content:center;font:700 40px SG;color:${C.verm}">LP1</div>`,
+  // 2 v2 · Label without the dress-code line
+  '02-genre-label-v2': null,
   // 3 · Study 08, a little more room
   '03-study-08-room': head(C.ivory, C.char) + `
     <div class=a style="inset:0;background:url(${O}s08.jpg) center/cover"></div>
@@ -72,9 +74,11 @@ const POSTS = {
       <div style="display:flex;justify-content:space-between"><span>FARE</span><span style="color:${C.verm}">¥1,000</span></div>
     </div>`,
 };
+POSTS['02-genre-label-v2'] = POSTS['02-genre-label'].replace('CONTENTS: 5 DJS · 1 ROOM · NO DRESS CODE FOR YOUR EARS', 'CONTENTS: 5 DJS · 1 ROOM');
+const ONLY = process.argv[2]; // render one post: node build.cjs 02-genre-label-v2
 (async () => {
-  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
-  for (const [n, html] of Object.entries(POSTS)) {
+  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' }); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
+  for (const [n, html] of Object.entries(POSTS).filter(([n]) => !ONLY || n === ONLY)) {
     fs.writeFileSync(O + n + '.html', html + '</body></html>');
     await p.goto('file://' + O + n + '.html', { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
     const over = await p.evaluate(() => [...document.querySelectorAll('.a')].filter(e => { const r = e.getBoundingClientRect(); return e.tagName !== 'IMG' && !e.style.inset && (r.right > 1046 + 1 || r.left < 34 - 1) && r.width < 1000 && !/background:url/.test(e.getAttribute('style') || ''); }).length);
