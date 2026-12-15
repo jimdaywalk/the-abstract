@@ -7,10 +7,10 @@ const C = { ivory: '#E5D0A8', char: '#151515', verm: '#B83F2D', ochre: '#CBA34C'
 // inner blank of the frame after scaling to 1080 wide and trimming to 1350: x 158 to 960, y 136 to 1147
 const IN = { x: 158, y: 136, w: 802, h: 1011 }; const P = 34; // padding inside the blank
 const DJS = [
-  { slug: 'zero', names: ['ZÉRO'], time: '23:00' },
-  { slug: 'redog-daywalk', names: ['REDOG', 'DAYWALK'], b2b: true, time: '00:00' },
-  { slug: 'kay', names: ['KAY'], time: '01:30' },
-  { slug: 'takaosun', names: ['TAKAOSUN'], time: '02:30' },
+  { slug: 'zero', names: ['ZÉRO'], time: '23:00–00:00' },
+  { slug: 'redog-daywalk', names: ['REDOG', 'DAYWALK'], b2b: true, time: '00:00–01:30' },
+  { slug: 'kay', names: ['KAY'], time: '01:30–02:30' },
+  { slug: 'takaosun', names: ['TAKAOSUN'], time: '02:30–03:30' },
 ];
 const photo = (slug) => { for (const e of ['jpg', 'jpeg', 'png']) { const f = O + 'photos/' + slug + '.' + e; if (fs.existsSync(f)) return 'file://' + f; } return null; };
 const head = `<!doctype html><html><head><meta charset=utf-8><link rel=stylesheet href="${F}noto-sans-jp/500.css"><style>
@@ -28,12 +28,12 @@ const top = `<div class="a wm" style="left:${IN.x + P}px;top:${IN.y + P}px">THE<
 const foot = `<div class="a foot lab"><span>FRI 18 DEC · S TOKYO</span><span>¥1,000 AT THE DOOR</span></div>`;
 const ph = (slug, label) => { const s = photo(slug); return s ? `<img src="${s}">` : `<div class=none>${label} PHOTO HERE</div>`; };
 function slide1(times) {
-  const rows = [['23:00', 'ZÉRO'], ['00:00', 'REDOG B2B DAYWALK'], ['01:30', 'KAY'], ['02:30', 'TAKAOSUN']];
+  const rows = [['23:00–00:00', 'ZÉRO'], ['00:00–01:30', 'REDOG B2B DAYWALK'], ['01:30–02:30', 'KAY'], ['02:30–03:30', 'TAKAOSUN']];
   const list = times
-    ? rows.map(([t, n]) => `<div style="display:flex;gap:26px;align-items:baseline;border-bottom:2px solid ${C.char};padding:20px 0 16px"><span class=lab style="width:90px;color:${C.verm}">${t}</span><span style="font:700 ${n.length > 12 ? 52 : 70}px/1 SG;letter-spacing:-.02em">${n.replace(' B2B ', ' <span class=lab style="font-size:20px;vertical-align:middle">B2B</span> ')}</span></div>`).join('')
+    ? rows.map(([t, n]) => `<div style="border-bottom:2px solid ${C.char};padding:14px 0 12px"><div class=lab style="color:${C.verm};margin-bottom:6px">${t}</div><span style="font:700 ${n.length > 12 ? 56 : 62}px/1 SG;letter-spacing:-.02em;display:block">${n.replace(' B2B ', ' <span class=lab style="font-size:20px;vertical-align:middle">B2B</span> ')}</span></div>`).join('')
     : ['REDOG', 'DAYWALK', 'ZÉRO', 'TAKAOSUN', 'KAY'].map(n => `<div style="font:700 84px/1.02 SG;letter-spacing:-.03em">${n}</div>`).join('');
   return head + top + `
-  <div class=a style="left:${IN.x + P}px;width:${IN.w - 2 * P}px;top:${IN.y + 190}px">
+  <div class=a style="left:${IN.x + P}px;width:${IN.w - 2 * P}px;top:${IN.y + 150}px">
     <div style="font:700 110px/0.86 SG;letter-spacing:-.04em">LINEUP<span class=v>.</span></div>
     <div class=lab style="margin:22px 0 ${times ? 10 : 22}px">${times ? 'RUNNING ORDER · 23:00 TILL LATE' : '23:00 TILL LATE'}</div>
     ${list}
@@ -51,7 +51,7 @@ function djSlide(d, times) {
   return head + top + photos + `
   <div class=a style="left:${x}px;width:${w}px;top:${phTop + phH + 26}px;display:flex;justify-content:space-between;align-items:flex-end">
     <div style="font:700 ${d.b2b ? 66 : 100}px/0.9 SG;letter-spacing:-.035em">${name}<span class=v>.</span></div>
-    ${times ? `<div style="font:500 34px PM;letter-spacing:.06em;color:${C.verm};padding-bottom:6px">${d.time}</div>` : ''}
+    ${times ? `<div style="font:500 26px PM;letter-spacing:.04em;color:${C.verm};padding-bottom:10px;white-space:nowrap">${d.time}</div>` : ''}
   </div>` + foot;
 }
 (async () => {
