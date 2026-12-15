@@ -19,7 +19,12 @@ const count = (n, jp) => head + `
 <div class="a jp" style="left:72px;top:520px;font-size:26px">${jp}</div>` + foot;
 const coat = head.replace('art-1080.jpg','coat-1080.jpg');
 const tex = head.replace('art-1080.jpg','texture-1080.jpg').replace(/<div class="a wm"[\s\S]*$/, '');
+const walk = head.replace('art-1080.jpg','walk-1080.jpg');
 const POSTS = {
+  '06-thank-you': walk + `
+<div class=a style="left:66px;top:200px;font:700 150px/0.86 SG;letter-spacing:-.045em">THANK<br>YOU<span class=v>.</span></div>
+<div class="a jp" style="left:72px;top:480px;font-size:28px">ありがとうございました。</div>
+<div class="a lab" style="right:70px;bottom:70px;text-align:right;line-height:1.8">LP1 · FRI 18 DEC · S TOKYO<br>THEABSTRACT.JP</div>`,
   '05-details': tex + `
 <div class=a style="left:470px;top:70px;width:540px;height:1210px;background:${C.char};color:${C.ivory};padding:46px 46px 40px">
   <div class=wm>THE<br>ABSTRACT<span class=v>.</span></div>
