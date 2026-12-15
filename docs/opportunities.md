@@ -112,6 +112,31 @@ most so it stays a joke and not a gimmick.
 
 ---
 
+### O-13 · A small game in the footer (proposed 2026-12-15)
+The owner asked for a gamified element at the bottom of the page. Three
+options, all static, no backend, no tracking, tap only (never autoplay), and
+still under `prefers-reduced-motion`.
+
+1. **Departure board (recommended).** Pairs with the new tagline
+   (東京発、どこか行き。). A small split-flap board: `FROM TOKYO TO ______`.
+   Tap NEXT / つぎ and the flaps flip to a destination drawn from approved
+   lines: SOMEWHERE YOU'VE NEVER BEEN BEFORE. / FAMILIAR FACES. / GENRE NOT
+   INCLUDED. / IT'S DEEP, BUT NOT THAT DEEP. About one tap in ten lands on
+   the next gathering (LP1 · S TOKYO · FRI 18 DEC) with the map link. A rare
+   one (NOBODY HAS TO BE ANYBODY.) arrives with the vermilion full stop. A
+   station board is everyday Tokyo, not a postcard cliché. Flips are
+   transform and opacity only; reduced motion swaps the text instantly.
+2. **Find the full stops.** Five vermilion full stops hidden across the
+   page. Tap one and it fills a counter in the footer (3 / 5). All five
+   reveal a short note and the playlist. Progress lives in localStorage.
+   Rewards people who read the whole page.
+3. **Build the room.** Drag the brand's symbols (stair, open crown, disc,
+   bars) onto a small canvas, four to six pieces, then save a PNG. Most on
+   brand in idea (sampling, collage), most work, and the results can look
+   off brand.
+
+Phrases would live in `event.js` like the banner. Japanese lines stay drafts.
+
 ## Technical
 
 ### O-20 · Accessibility fixes

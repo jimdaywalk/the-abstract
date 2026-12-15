@@ -81,7 +81,7 @@ interior, New York, records, art on walls, exclusivity.
 | FIND US | アクセス |
 | RESERVE | 予約 |
 | CONTACT | お問い合わせ |
-| MADE IN TOKYO. | 東京発。 |
+| MADE IN TOKYO. HEADING SOMEWHERE. | 東京発、どこか行き。 (draft) |
 | Date / Time / Location / Venue / Admission | 日程 / 時間 / 場所 / 会場 / 料金 |
 | TBA | 近日公開 |
 | TBD (place) | 調整中 |

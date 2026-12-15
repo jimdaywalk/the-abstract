@@ -136,6 +136,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-110 | 2026-12-13 | The LP1 lineup is final: Redog, DayWalk, Zéro, TakaoSun, Kay. No more DJs will be announced. "More TBA" / 近日発表 and "More soon" are dropped from posters and captions from now on. Final Story: `drafts/poster-lp1-kay/lp1-final-lineup-story.png`. The website still shows More TBA until the owner asks | Owner: "Kay is the final DJ, so no need for more TBA listed" | Owner |
 | D-111 | 2026-12-13 | Approved line: "Genre not included." (JP draft: ジャンルは、付いてきません。) The way to say there is no genre, for LP1 captions, Stories and posters. Added to the copy library as `genre` | Owner: "I like genre not included" | Owner |
 | D-112 | 2026-12-13 | Website: "More TBA" is removed from the lineup (final, D-110). "Genre not included." with ジャンルは、付いてきません。 (draft) sits as one small ochre line under the DJ list (`event.js`: `lineupNote`) | Owner: "Swap MORE TBA for Genre not included on the site" | Owner |
+| D-113 | 2026-12-15 | Footer tagline: "MADE IN TOKYO. / HEADING SOMEWHERE." (JP draft: 東京発、どこか行き。, the wording of a train departure sign) replaces "MADE IN TOKYO. / 東京発。" | Owner: "Change the bottom tagline: Made in Tokyo / Heading somewhere" |
 
 ## Rejected (do not suggest again)
 
