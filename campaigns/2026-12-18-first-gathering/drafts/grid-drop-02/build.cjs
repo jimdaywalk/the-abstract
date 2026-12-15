@@ -18,7 +18,22 @@ const count = (n, jp) => head + `
 <div class=a style="left:70px;top:410px;font:700 92px/0.9 SG;letter-spacing:-.035em">DAYS<span class=v>.</span></div>
 <div class="a jp" style="left:72px;top:520px;font-size:26px">${jp}</div>` + foot;
 const coat = head.replace('art-1080.jpg','coat-1080.jpg');
+const tex = head.replace('art-1080.jpg','texture-1080.jpg').replace(/<div class="a wm"[\s\S]*$/, '');
 const POSTS = {
+  '05-details': tex + `
+<div class=a style="left:470px;top:70px;width:540px;height:1210px;background:${C.char};color:${C.ivory};padding:46px 46px 40px">
+  <div class=wm>THE<br>ABSTRACT<span class=v>.</span></div>
+  <div style="font:700 120px/0.8 SG;letter-spacing:-.045em;color:${C.verm};margin-top:70px">LP1</div>
+  <div style="font:700 72px/0.92 SG;letter-spacing:-.03em;margin-top:40px">FRI<br>18 DEC</div>
+  <div class=lab style="margin-top:22px;line-height:1.8">23:00 TILL LATE<br>S TOKYO</div>
+  <div class=lab style="margin-top:40px;color:${C.ochre}">DJ</div>
+  <div style="font:700 40px/1.12 SG;letter-spacing:-.01em;margin-top:8px">REDOG<br>DAYWALK<br>ZÉRO<br>TAKAOSUN<br>KAY</div>
+  <div style="position:absolute;left:46px;right:46px;bottom:40px;border-top:3px solid ${C.ivory};padding-top:16px">
+    <div class=lab>¥1,000 AT THE DOOR</div>
+    <div class=jp style="font-size:20px;margin-top:8px;opacity:.75">当日¥1,000・12月18日（金）23時から</div>
+    <div class=lab style="margin-top:14px;color:${C.ochre}">THEABSTRACT.JP</div>
+  </div>
+</div>`,
   '04-see-you-friday': coat + `
 <div class=a style="left:66px;top:180px;font:700 150px/0.86 SG;letter-spacing:-.045em">SEE YOU<br>FRIDAY<span class=v>.</span></div>
 <div class="a jp" style="left:72px;top:455px;font-size:28px">金曜に。</div>
