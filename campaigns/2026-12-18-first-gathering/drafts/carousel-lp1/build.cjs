@@ -19,7 +19,7 @@ const head = `<!doctype html><html><head><meta charset=utf-8><link rel=styleshee
 *{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;position:relative;overflow:hidden;color:${C.char};background:url(${O}frame-1080.jpg) 0 0/1080px 1350px}
 .a{position:absolute}.lab{font:500 21px PM;letter-spacing:.16em}.jp{font-family:'Noto Sans JP';font-weight:500}
 .wm{font:700 32px/0.95 SG;letter-spacing:-.01em}.v{color:${C.verm}}
-.ph{background:${C.char};overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.ph{background:${C.char};overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;object-position:center 15%;filter:grayscale(1) contrast(1.1) brightness(1.2)}
 .ph .none{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:${C.ochre};font:500 22px PM;letter-spacing:.16em;background:repeating-linear-gradient(45deg,#1d1d1d 0 18px,#151515 18px 36px)}
 .foot{left:${IN.x + P}px;width:${IN.w - 2 * P}px;bottom:${1350 - IN.y - IN.h + P}px;border-top:3px solid ${C.char};padding-top:14px;display:flex;justify-content:space-between}
 </style></head><body>`;
@@ -67,5 +67,11 @@ function djSlide(d, times) {
       await p.screenshot({ path: dir + 'lp1-carousel-' + n + '-v1.png' }); fs.unlinkSync(f);
     }
   }
+  // Example slide for the DJs: DayWalk solo (not part of the carousel)
+  fs.mkdirSync(O + 'example', { recursive: true });
+  const ex = djSlide({ slug: 'redog-daywalk-2', names: ['DAYWALK'], time: '00:00–01:30' }, true);
+  const ef = O + 'example/ex.html'; fs.writeFileSync(ef, ex + '</body></html>');
+  await p.goto('file://' + ef, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
+  await p.screenshot({ path: O + 'example/lp1-carousel-example-daywalk-v1.png' }); fs.unlinkSync(ef);
   await b.close();
 })();
