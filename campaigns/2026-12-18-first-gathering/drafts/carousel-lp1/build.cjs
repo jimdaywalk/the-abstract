@@ -8,7 +8,7 @@ const C = { ivory: '#E5D0A8', char: '#151515', verm: '#B83F2D', ochre: '#CBA34C'
 const IN = { x: 158, y: 136, w: 802, h: 1011 }; const P = 34; // padding inside the blank
 const DJS = [
   { slug: 'zero', names: ['ZÉRO'], time: '23:00–00:00', pos: 'center 40%', zoom: 1.7, origin: '50% 45%' },
-  { slug: 'redog-daywalk', names: ['REDOG', 'DAYWALK'], b2b: true, time: '00:00–01:30' },
+  { slug: 'redog-daywalk', names: ['REDOG', 'DAYWALK'], b2b: true, time: '00:00–01:30' , pp: [['42% 50%', 1.8, '42% 85%']]},
   { slug: 'kay', names: ['KAY'], time: '01:30–02:30', pos: 'center 42%' },
   { slug: 'takaosun', names: ['TAKAOSUN'], time: '02:30–03:30' },
 ];
@@ -46,7 +46,7 @@ function djSlide(d, times) {
   const phTop = IN.y + 150, phH = 590, x = IN.x + P, w = IN.w - 2 * P;
   const photos = d.names.length === 1
     ? `<div class="a ph" style="left:${x}px;top:${phTop}px;width:${w}px;height:${phH}px">${ph(d.slug, d.names[0], d.pos, d.zoom, d.origin)}</div>`
-    : d.names.map((n, i) => `<div class="a ph" style="left:${x + i * (w / 2 + 6)}px;top:${phTop}px;width:${w / 2 - 6}px;height:${phH}px">${ph(d.slug + '-' + (i + 1), n)}</div>`).join('');
+    : d.names.map((n, i) => `<div class="a ph" style="left:${x + i * (w / 2 + 6)}px;top:${phTop}px;width:${w / 2 - 6}px;height:${phH}px">${ph(d.slug + '-' + (i + 1), n, ...(d.pp && d.pp[i] || []))}</div>`).join('');
   const name = d.b2b
     ? `${d.names[0]} <span class=lab style="font-size:24px;vertical-align:middle;color:${C.verm}">B2B</span> ${d.names[1]}`
     : d.names[0];
