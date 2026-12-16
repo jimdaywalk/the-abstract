@@ -32,7 +32,7 @@ const slides = {
       <div class=a style="left:30px;top:30px;width:1020px;height:300px;background:${C.char};filter:url(#r2)"></div>
       ${top(C.ivory)}
       <div class="a big" style="left:64px;top:170px;color:${C.ivory};font-size:120px">LINEUP<span class=v>.</span></div>` +
-      rows.map(([t, n, r], i) => `<div class=a style="left:${70 + (i % 2) * 30}px;top:${380 + i * 178}px;width:${860 - (i % 2) * 40}px;height:150px;transform:rotate(${r}deg)">
+      rows.map(([t, n, r], i) => `<div class=a style="left:${70 + (i % 2) * 30}px;top:${360 + i * 172}px;width:${860 - (i % 2) * 40}px;height:150px;transform:rotate(${r}deg)">
         <div class=a style="inset:0;background:${C.ivory};filter:url(#r${i % 2 + 1});box-shadow:0 10px 24px rgba(0,0,0,.35)"></div>
         <div class="a lab" style="left:36px;top:24px;color:${C.verm}">${t}</div>
         <div class=a style="left:34px;top:58px;font:700 ${n.length > 20 ? 58 : 70}px/1 SG;letter-spacing:-.03em">${n}</div></div>`).join('') +
@@ -84,7 +84,9 @@ const slides = {
   const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' }); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
   for (const [n, f] of Object.entries(slides)) {
     if (process.argv[2] && !n.includes(process.argv[2])) continue;
-    const file = O + n + '.html'; fs.writeFileSync(file, f() + '</body></html>');
+    const QR = '<img class=a style="right:64px;bottom:120px;width:180px;height:180px" src="file:///home/user/the-abstract/brand/qr/qr-ivory.svg">'; // D-116: the QR on every slide
+    let h = f(); if (!h.includes('qr-ivory.svg')) h += QR;
+    const file = O + n + '.html'; fs.writeFileSync(file, h + '</body></html>');
     await p.goto('file://' + file, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
     await p.screenshot({ path: O + 'lp1-idea-' + n + '-v1.png' }); fs.unlinkSync(file);
   }

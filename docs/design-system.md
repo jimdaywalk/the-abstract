@@ -317,7 +317,7 @@ Every poster carries the QR code to https://theabstract.jp.
 
 - Files: use `brand/qr/qr-ivory.svg` (charcoal dots on an ivory tile) on every ground, dark ones included: some phone cameras miss light-on-dark codes. `qr-dark.svg` exists for special cases only. Regenerate with `python3 -I brand/qr/make.py` (never edit the SVG by hand).
 - Look: round dots, square finder corners (rounded corners stop it scanning), the official logo in the centre.
-- Size: at least 160 px on a 1080 px post, at least 25 mm in print. Keep the ivory or charcoal tile around it: that is its quiet zone.
+- Size: at least 180 px on a 1080 px post, at least 25 mm in print. Keep the ivory or charcoal tile around it: that is its quiet zone.
 - Place it bottom right, clear of the footer line. Never put it on paint or a photo without its tile.
-- After any change, check it decodes (OpenCV `QRCodeDetector`) at 150 px.
+- After any change, check it decodes (OpenCV `QRCodeDetector`) at 180 px on the finished slide.
 
