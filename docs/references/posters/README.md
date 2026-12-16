@@ -29,6 +29,17 @@ What makes it work:
 
 For us: handwriting is already in our expressive language (brief: handwritten marks). It must be **real**: someone writes the running order on paper, it is photographed or scanned, and we place it on our painting. Never a handwriting font. A handwritten running order could replace the torn strips on the lineup slide, or be a Story on the night.
 
+## SANTERIA (Red Bar, 19 December)
+`santeria-red-bar-1.jpg`, `santeria-red-bar-2-guests.jpg` · owner: "Also pretty good"
+
+What makes it work:
+- **Two flat overlapping planes** (a black square, a red block shifted down and across) on creased white paper. Very few elements, all with a job: black holds the name, red holds the lineup.
+- **One condensed typeface,** big and confident, with a rough hand-drawn underline under the name.
+- **A bottom row of three facts** (date, venue, ALL NIGHT LONG) spread across the width like a footer. Easy to read in a second.
+- **Slide 2 is a guests page:** both DJs side by side, same-size black-and-white photos, name above, bio below, all inside the red block. The two slides clearly belong together.
+
+For us: this is close to our structured language (flat colour, overlapping planes, negative space). Worth taking: overlapping vermilion and charcoal planes for a lineup or details post, the three-fact footer (FRI 18 DEC · S TOKYO · ¥1,000), and a bios slide with matching black-and-white photos. Keep our type, not a condensed display face. Our bios stay short and leave out genres. The creased paper must be a real photographed sheet, never a texture filter (no fake age).
+
 ## ZIPANG (Tokyo After Dark, 9 Jan 2027)
 `zipang-dj-card.png`, `zipang-timetable.png` · owner: "These are good examples of where we should be going"
 
