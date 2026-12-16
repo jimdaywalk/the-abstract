@@ -9,7 +9,7 @@ const IN = { x: 158, y: 136, w: 802, h: 1011 }; const P = 34; // padding inside 
 const DJS = [
   { slug: 'zero', names: ['ZÉRO'], time: '23:00–00:00' },
   { slug: 'redog-daywalk', names: ['REDOG', 'DAYWALK'], b2b: true, time: '00:00–01:30' },
-  { slug: 'kay', names: ['KAY'], time: '01:30–02:30' },
+  { slug: 'kay', names: ['KAY'], time: '01:30–02:30', pos: 'center 42%' },
   { slug: 'takaosun', names: ['TAKAOSUN'], time: '02:30–03:30' },
 ];
 const photo = (slug) => { for (const e of ['jpg', 'jpeg', 'png']) { const f = O + 'photos/' + slug + '.' + e; if (fs.existsSync(f)) return 'file://' + f; } return null; };
@@ -26,7 +26,7 @@ const head = `<!doctype html><html><head><meta charset=utf-8><link rel=styleshee
 const top = `<div class="a wm" style="left:${IN.x + P}px;top:${IN.y + P}px">THE<br>ABSTRACT<span class=v>.</span></div>
   <div class=a style="right:${1080 - IN.x - IN.w + P}px;top:${IN.y + P - 4}px;font:700 64px/0.8 SG;letter-spacing:-.04em" class=v><span class=v>LP1</span></div>`;
 const foot = `<div class="a foot lab"><span>FRI 18 DEC · S TOKYO</span><span>¥1,000 AT THE DOOR</span></div>`;
-const ph = (slug, label) => { const s = photo(slug); return s ? `<img src="${s}">` : `<div class=none>${label} PHOTO HERE</div>`; };
+const ph = (slug, label, pos) => { const s = photo(slug); return s ? `<img src="${s}"${pos ? ` style="object-position:${pos}"` : ''}>` : `<div class=none>${label} PHOTO HERE</div>`; };
 function slide1(times) {
   const rows = [['23:00–00:00', 'ZÉRO'], ['00:00–01:30', 'REDOG B2B DAYWALK'], ['01:30–02:30', 'KAY'], ['02:30–03:30', 'TAKAOSUN']];
   const list = times
@@ -43,7 +43,7 @@ function slide1(times) {
 function djSlide(d, times) {
   const phTop = IN.y + 150, phH = 590, x = IN.x + P, w = IN.w - 2 * P;
   const photos = d.names.length === 1
-    ? `<div class="a ph" style="left:${x}px;top:${phTop}px;width:${w}px;height:${phH}px">${ph(d.slug, d.names[0])}</div>`
+    ? `<div class="a ph" style="left:${x}px;top:${phTop}px;width:${w}px;height:${phH}px">${ph(d.slug, d.names[0], d.pos)}</div>`
     : d.names.map((n, i) => `<div class="a ph" style="left:${x + i * (w / 2 + 6)}px;top:${phTop}px;width:${w / 2 - 6}px;height:${phH}px">${ph(d.slug + '-' + (i + 1), n)}</div>`).join('');
   const name = d.b2b
     ? `${d.names[0]} <span class=lab style="font-size:24px;vertical-align:middle;color:${C.verm}">B2B</span> ${d.names[1]}`
