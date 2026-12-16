@@ -23,6 +23,14 @@ const jag = (x, y, w, h, seed, amp) => { let r = seed; const rnd = () => (r = (r
 const hole = (pts) => `polygon(evenodd,0 0,1080px 0,1080px 1350px,0 1350px,0 0,${pts},${pts.split(',')[0]},0 0)`;
 const img = (f, pos = 'center', extra = '') => `<img src="file://${PH}${f}" style="width:100%;height:100%;object-fit:cover;object-position:${pos};${extra}">`;
 
+// Short English bios on the DJ slides (owner request). Drafts until each DJ OKs them (bios.md). [left, top, colour, text, width]
+const BIOS = {
+  zero: [68, 1130, C.ivory, 'Smooth, unhurried sets built on deep atmosphere, subtle transitions and rhythms that pull you in.', 680],
+  redog: [254, 1080, C.ivory, 'Playful, curious sets full of unexpected turns that keep the floor moving. Featured on Berlin’s HÖR.', 560],
+  daywalk: [66, 1115, C.char, 'A music project fifteen years in the making, now based in Tokyo.', 680],
+  kay: [68, 1150, C.ivory, 'Film producer by trade, DJ by obsession. Grooves made for dancing.', 680],
+  takaosun: [66, 1075, C.ivory, 'The last set of the night. If you’re still standing at 02:30, he’s playing for you.', 680],
+};
 const slides = {
   // 1. Running order as torn paper strips laid on the painting
   '01-lineup': () => {
@@ -86,9 +94,10 @@ const slides = {
     if (process.argv[2] && !n.includes(process.argv[2])) continue;
     const QR = '<img class=a style="right:64px;bottom:120px;width:180px;height:180px" src="file:///home/user/the-abstract/brand/qr/qr-ivory.svg">'; // D-116: the QR on every slide
     let h = f(); if (!h.includes('qr-ivory.svg')) h += QR;
+    const b = BIOS[n.slice(3)]; if (b) h += `<div class=a style="left:${b[0]}px;top:${b[1]}px;width:${b[4] || 600}px;font:500 21px/1.45 PM;letter-spacing:.01em;color:${b[2]}">${b[3]}</div>`;
     const file = O + n + '.html'; fs.writeFileSync(file, h + '</body></html>');
     await p.goto('file://' + file, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
-    await p.screenshot({ path: O + 'lp1-idea-' + n + '-v1.png' }); fs.unlinkSync(file);
+    await p.screenshot({ path: O + 'lp1-idea-' + n + (BIOS[n.slice(3)] ? '-v2.png' : '-v1.png') }); fs.unlinkSync(file);
   }
   await b.close();
 })();

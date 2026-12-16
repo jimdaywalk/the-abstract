@@ -22,3 +22,12 @@ Instagram (from his press kit, OK to tag in captions): @redog_dj
 ## Pending
 - Kay: shortened version offered (her own lists genres); waiting on her OK.
 - DayWalk: from the press kit, ZURE removed (D-114).
+
+## On the slides (v2)
+
+`lp1-idea-02..06-*-v2.png` carry a short English bio under each name. All are drafts until each DJ says OK:
+- Zéro: Smooth, unhurried sets built on deep atmosphere, subtle transitions and rhythms that pull you in.
+- Redog: Playful, curious sets full of unexpected turns that keep the floor moving. Featured on Berlin's HÖR.
+- DayWalk: A music project fifteen years in the making, now based in Tokyo. (No ZURE, D-114.)
+- Kay: Film producer by trade, DJ by obsession. Grooves made for dancing. (Genres removed.)
+- TakaoSun: The last set of the night. If you're still standing at 02:30, he's playing for you.
