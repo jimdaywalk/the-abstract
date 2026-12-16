@@ -34,7 +34,7 @@ const BIOS = {
 const slides = {
   // 1. Running order as torn paper strips laid on the painting
   '01-lineup': () => {
-    const rows = [['23:00–00:00', 'ZÉRO', -1.4], ['00:00–01:30', 'REDOG <span class=lab style="font-size:22px;vertical-align:middle;color:' + C.verm + '">B2B</span> DAYWALK', 1.1], ['01:30–02:30', 'KAY', -0.6], ['02:30–03:30', 'TAKAOSUN', 1.5]];
+    const rows = [['23:00–00:00', 'ZÉRO', -1.4], ['00:00–01:30', 'REDOG <span class=lab style="font-size:22px;vertical-align:middle;color:' + C.verm + '">&amp;</span> DAYWALK', 1.1], ['01:30–02:30', 'KAY', -0.6], ['02:30–03:30', 'TAKAOSUN', 1.5]];
     return head(`url(${D}grid-drop-02/texture-1080.jpg) center/cover`, C.char) +
       `<svg class=a width=0 height=0><defs>${rough('r1', 3)}${rough('r2', 9)}</defs></svg>
       <div class=a style="left:30px;top:30px;width:1020px;height:300px;background:${C.char};filter:url(#r2)"></div>
@@ -64,13 +64,13 @@ const slides = {
     <div class=a style="left:718px;top:150px;width:170px;height:52px;background:rgba(214,198,160,.82);transform:rotate(30deg);filter:url(#k)"></div>
     ${top(C.ivory)}
     <div class="a big" style="left:250px;top:910px;font-size:130px">REDOG<span class=v>.</span></div>
-    <div class="a lab" style="left:254px;top:1040px;color:${C.ivory}">B2B DAYWALK · 00:00–01:30</div>` + foot(C.ivory),
+    <div class="a lab" style="left:254px;top:1040px;color:${C.ivory}">00:00–01:30</div>` + foot(C.ivory),
   // 4. DayWalk: one-colour vermilion print
   '04-daywalk': () => head(C.ivory, C.char) +
     `<img class=a style="left:0;top:180px;width:1080px;height:680px" src="file://${O}daywalk-halftone.png">
     ${top(C.char)}
     <div class="a big" style="left:60px;top:905px;font-size:168px">DAYWALK<span class=v>.</span></div>
-    <div class="a lab" style="left:66px;top:1075px;color:${C.verm};font-size:24px">B2B REDOG · 00:00–01:30</div>` + foot(C.char),
+    <div class="a lab" style="left:66px;top:1075px;color:${C.verm};font-size:24px">00:00–01:30</div>` + foot(C.char),
   // 5. Kay: the photo cut into strips and laid back slightly out of step
   '05-kay': () => head(`url(${D}grid-drop-02/texture-1080.jpg) center/cover`, C.ivory) +
     `<div class=a style="inset:0;background:rgba(21,21,21,.82)"></div>` +
@@ -97,7 +97,7 @@ const slides = {
     const b = BIOS[n.slice(3)]; if (b) h += `<div class=a style="left:${b[0]}px;top:${b[1]}px;width:${b[4] || 600}px;font:500 21px/1.45 PM;letter-spacing:.01em;color:${b[2]}">${b[3]}</div>`;
     const file = O + n + '.html'; fs.writeFileSync(file, h + '</body></html>');
     await p.goto('file://' + file, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
-    await p.screenshot({ path: O + 'lp1-idea-' + n + (n === '04-daywalk' ? '-v3.png' : BIOS[n.slice(3)] ? '-v2.png' : '-v1.png') }); fs.unlinkSync(file);
+    await p.screenshot({ path: O + 'lp1-idea-' + n + ({ '01-lineup': '-v2.png', '03-redog': '-v3.png', '04-daywalk': '-v4.png' }[n] || (BIOS[n.slice(3)] ? '-v2.png' : '-v1.png')) }); fs.unlinkSync(file);
   }
   await b.close();
 })();
