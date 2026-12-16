@@ -31,3 +31,5 @@ Instagram (from his press kit, OK to tag in captions): @redog_dj
 - DayWalk: A music project fifteen years in the making, now based in Tokyo. (No ZURE, D-114.)
 - Kay: Film producer by trade, DJ by obsession. Grooves made for dancing. (Genres removed.)
 - TakaoSun: The last set of the night. If you're still standing at 02:30, he's playing for you.
+
+DayWalk v3 (`lp1-idea-04-daywalk-v3.png`), from the press kit: Tokyo-based DJ and producer. High-energy sets that read the room, from WOMB and ageHa to VISION. Genres and New York left out (brief); no ZURE (D-114). The kit's booking address is djdaywalk@gmail.com.

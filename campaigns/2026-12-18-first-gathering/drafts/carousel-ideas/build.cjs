@@ -27,7 +27,7 @@ const img = (f, pos = 'center', extra = '') => `<img src="file://${PH}${f}" styl
 const BIOS = {
   zero: [68, 1130, C.ivory, 'Smooth, unhurried sets built on deep atmosphere, subtle transitions and rhythms that pull you in.', 680],
   redog: [254, 1080, C.ivory, 'Playful, curious sets full of unexpected turns that keep the floor moving. Featured on Berlin’s HÖR.', 560],
-  daywalk: [66, 1115, C.char, 'A music project fifteen years in the making, now based in Tokyo.', 680],
+  daywalk: [66, 1115, C.char, 'Tokyo-based DJ and producer. High-energy sets that read the room, from WOMB and ageHa to VISION.', 680],
   kay: [68, 1150, C.ivory, 'Film producer by trade, DJ by obsession. Grooves made for dancing.', 680],
   takaosun: [66, 1075, C.ivory, 'The last set of the night. If you’re still standing at 02:30, he’s playing for you.', 680],
 };
@@ -97,7 +97,7 @@ const slides = {
     const b = BIOS[n.slice(3)]; if (b) h += `<div class=a style="left:${b[0]}px;top:${b[1]}px;width:${b[4] || 600}px;font:500 21px/1.45 PM;letter-spacing:.01em;color:${b[2]}">${b[3]}</div>`;
     const file = O + n + '.html'; fs.writeFileSync(file, h + '</body></html>');
     await p.goto('file://' + file, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
-    await p.screenshot({ path: O + 'lp1-idea-' + n + (BIOS[n.slice(3)] ? '-v2.png' : '-v1.png') }); fs.unlinkSync(file);
+    await p.screenshot({ path: O + 'lp1-idea-' + n + (n === '04-daywalk' ? '-v3.png' : BIOS[n.slice(3)] ? '-v2.png' : '-v1.png') }); fs.unlinkSync(file);
   }
   await b.close();
 })();
