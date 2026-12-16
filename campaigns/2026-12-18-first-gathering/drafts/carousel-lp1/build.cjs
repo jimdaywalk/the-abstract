@@ -9,7 +9,7 @@ const IN = { x: 158, y: 136, w: 802, h: 1011 }; const P = 34; // padding inside 
 const DJS = [
   { slug: 'zero', names: ['ZÉRO'], time: '23:00–00:00', pos: 'center 40%', zoom: 1.7, origin: '50% 45%', grade: 'brightness(.62) contrast(1.25) saturate(.7)' },
   { slug: 'redog', photo: 'redog-daywalk-1', names: ['REDOG'], note: 'B2B DAYWALK', time: '00:00–01:30', pos: 'center 58%', zoom: 1.9, origin: '41% 62%', grade: 'brightness(.6) contrast(1.3) saturate(.65)' },
-  { slug: 'daywalk', photo: 'redog-daywalk-2', names: ['DAYWALK'], note: 'B2B REDOG', time: '00:00–01:30' },
+  { slug: 'daywalk', photo: 'redog-daywalk-2', names: ['DAYWALK'], note: 'B2B REDOG', time: '00:00–01:30', grade: 'grayscale(1) contrast(1.1) brightness(1.2)' },
   { slug: 'kay', names: ['KAY'], time: '01:30–02:30', pos: 'center 42%' },
   { slug: 'takaosun', names: ['TAKAOSUN'], time: '02:30–03:30' },
 ];
