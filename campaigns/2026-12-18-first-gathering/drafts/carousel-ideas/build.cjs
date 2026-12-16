@@ -77,7 +77,8 @@ const slides = {
     <div class=a style="left:250px;top:170px;width:580px;height:580px;border-radius:50%;overflow:hidden;background:${C.verm}">
       ${fs.existsSync(PH + 'takaosun.jpg') ? img('takaosun.jpg', 'center 30%') : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font:500 20px PM;letter-spacing:.16em;color:${C.ivory}">PHOTO HERE</div>`}</div>
     <div class="a big" style="left:60px;top:880px;font-size:146px">TAKAOSUN<span class=v>.</span></div>
-    <div class="a lab" style="left:66px;top:1030px;color:${C.ochre};font-size:24px">CLOSES · 02:30–03:30</div>` + foot(C.ivory),
+    <div class="a lab" style="left:66px;top:1030px;color:${C.ochre};font-size:24px">CLOSES · 02:30–03:30</div>
+    <img class=a style="right:64px;bottom:120px;width:180px;height:180px" src="file:///home/user/the-abstract/brand/qr/qr-ivory.svg">` + foot(C.ivory),
 };
 (async () => {
   const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' }); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
