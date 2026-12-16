@@ -47,7 +47,7 @@ Post in this order (Instagram allows mixed photo and video carousels):
 3. `motion/lp1-idea-03-redog-motion-v1.mp4`: the print is laid down and taped
 4. `motion/lp1-idea-04-daywalk-motion-v1.mp4`: the halftone feeds in like a print
 5. `motion/lp1-idea-05-kay-motion-v1.mp4`: the cut strips slide into place
-6. `motion/lp1-idea-06-takaosun-motion-v1.mp4`: the full stop grows into his portrait
+6. `motion/lp1-idea-06-takaosun-motion-v2.mp4`: the full stop grows into his portrait (his own photo, 16 Dec)
 7. `lp1-idea-07-specimen-v1.png` (only with the promoter's OK)
 
-Stills of the same final frames: lineup v3, Zéro v3, Redog v4, DayWalk v5, Kay v3, TakaoSun v3. Preview of the whole swipe: `lp1-carousel-preview-v1.mp4`. All QR codes decode.
+Stills of the same final frames: lineup v3, Zéro v3, Redog v4, DayWalk v5, Kay v3, TakaoSun v4. Preview of the whole swipe: `lp1-carousel-preview-v1.mp4`. All QR codes decode.

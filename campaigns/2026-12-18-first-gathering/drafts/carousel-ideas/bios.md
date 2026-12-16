@@ -33,3 +33,8 @@ Instagram (from his press kit, OK to tag in captions): @redog_dj
 - TakaoSun: The last set of the night. If you're still standing at 02:30, he's playing for you.
 
 DayWalk v3 (`lp1-idea-04-daywalk-v3.png`), from the press kit: Tokyo-based DJ and producer. High-energy sets that read the room, from WOMB and ageHa to VISION. Genres and New York left out (brief); no ZURE (D-114). The kit's booking address is djdaywalk@gmail.com.
+
+## TakaoSun, from his own profile (16 Dec)
+
+He sent a photo (`carousel-lp1/photos/takaosun-2.jpg`, replaces the La Feria crop on the slide) and his profile: 「AfroHouse,ClubJazzを軸にフロアメイク。音楽に触れて心の底から湧き出る情動を共有する事が喜び。」 Tagging is OK.
+Genres left out of our copy (brief). Slide line, from his second sentence: "Builds the floor around one joy: sharing the feeling music stirs up from deep inside." No pronoun used. On `lp1-idea-06-takaosun-v4.png` and `motion/lp1-idea-06-takaosun-motion-v2.mp4`.

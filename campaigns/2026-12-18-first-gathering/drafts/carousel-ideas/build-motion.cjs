@@ -55,7 +55,7 @@ const BIOS = {
   redog: [254, 1078, C.ivory, 'Playful, curious sets full of unexpected turns that keep the floor moving. Featured on Berlin’s HÖR.', 560],
   daywalk: [66, 1115, C.char, 'Tokyo-based DJ and producer. High-energy sets that read the room, from WOMB and ageHa to VISION.', 700],
   kay: [68, 1150, C.ivory, 'Film producer by trade, DJ by obsession. Grooves made for dancing.', 700],
-  takaosun: [66, 1075, C.ivory, 'The last set of the night. If you’re still standing at 02:30, he’s playing for you.', 700],
+  takaosun: [66, 1075, C.ivory, 'Builds the floor around one joy: sharing the feeling music stirs up from deep inside.', 700],
 };
 const bio = (k, delay) => { const b = BIOS[k]; return `<div class=a style="left:${b[0]}px;top:${b[1]}px;width:${b[4]}px;font:500 24px/1.42 PM;color:${b[2]};${an('fade', 700, delay)}">${b[3]}</div>`; };
 const QR = (delay) => `<img class=a style="right:64px;bottom:120px;width:180px;height:180px;${an('fade', 500, delay)}" src="file:///home/user/the-abstract/brand/qr/qr-ivory.svg">`;
@@ -108,10 +108,10 @@ const slides = {
     `${top(C.ivory)}
     <div class="a big" style="left:64px;top:960px;${an('rise', 700, 1500)}">KAY<span class=v>.</span></div>
     <div class="a lab" style="left:68px;top:1110px;color:${C.ochre};font-size:24px;${an('fade', 500, 1800)}">01:30–02:30</div>` + bio('kay', 2000) + foot3(C.ivory, [SETS.kay], 1800) + QR(2300)],
-  '06-takaosun': ['-v3', () => H(C.char, C.ivory) +
+  '06-takaosun': ['-v4',  () => H(C.char, C.ivory) +
     `${top(C.ivory)}
     <div class=a style="left:250px;top:170px;width:580px;height:580px;border-radius:50%;overflow:hidden;background:${C.verm};${an('dot', 1300, 300, 'cubic-bezier(.7,0,.2,1)')}">
-      <div style="width:100%;height:100%;${an('fade', 900, 1300)}">${img('takaosun.jpg', 'center 30%', 'filter:grayscale(1) contrast(1.25) brightness(1.05);transform:scale(1.9);transform-origin:50% 50%')}<div style="position:absolute;inset:0;background:${C.verm};mix-blend-mode:multiply"></div></div></div>
+      <div style="width:100%;height:100%;${an('fade', 900, 1300)}">${img('takaosun-2.jpg', 'center', 'filter:grayscale(1) contrast(1.2) brightness(1.1);transform:scale(2);transform-origin:58% 56%')}<div style="position:absolute;inset:0;background:${C.verm};mix-blend-mode:multiply"></div></div></div>
     <div class="a big" style="left:60px;top:880px;font-size:146px;${an('rise', 700, 1500)}">TAKAOSUN<span class=v>.</span></div>
     <div class="a lab" style="left:66px;top:1030px;color:${C.ochre};font-size:24px;${an('fade', 500, 1800)}">CLOSES · 02:30–03:30</div>` + bio('takaosun', 2000) + foot3(C.ivory, [SETS.takaosun], 1800) + QR(2300)],
 };
@@ -129,7 +129,7 @@ const slides = {
       const dir = '/tmp/claude-0/s/744980186435/scratchpad/frames-' + n; fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
       const N = DUR / 1000 * FPS;
       for (let i = 0; i < N; i++) { await at(i * 1000 / FPS); await p.screenshot({ path: `${dir}/${String(i).padStart(4, '0')}.jpg`, type: 'jpeg', quality: 94 }); }
-      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', dir + '/%04d.jpg', '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-crf', '15', '-movflags', '+faststart', O + 'motion/lp1-idea-' + n + '-motion-v1.mp4']);
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', dir + '/%04d.jpg', '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-crf', '15', '-movflags', '+faststart', O + 'motion/lp1-idea-' + n + (n === '06-takaosun' ? '-motion-v2.mp4' : '-motion-v1.mp4')]);
       fs.rmSync(dir, { recursive: true, force: true });
     }
     fs.unlinkSync(file); console.log('done', n);
