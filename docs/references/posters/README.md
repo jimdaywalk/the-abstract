@@ -19,6 +19,16 @@ What makes it work:
 
 For us: our painting full bleed or near it, THE ABSTRACT. and LP-number in our own structured type around the edge (vertical sides are worth trying), the vermilion full stop as the small accent, no panel over the art. Keep our typefaces (Space Grotesk, IBM Plex Mono); do not switch to a serif.
 
+### amber timetable (slide 2/2)
+`amber-timetable-2026-12-16.jpg` · owner: "This too"
+
+What makes it work:
+- **Real handwriting.** The running order is written by hand with a pen, times and names, slightly crooked. It feels personal and honest, like a note left by the door.
+- **The same painted world as the poster,** cropped into torn shapes at the edges, with lots of white in the middle for the writing.
+- **Nothing else on the slide.** No logo, no boxes: just floors, times and names.
+
+For us: handwriting is already in our expressive language (brief: handwritten marks). It must be **real**: someone writes the running order on paper, it is photographed or scanned, and we place it on our painting. Never a handwriting font. A handwritten running order could replace the torn strips on the lineup slide, or be a Story on the night.
+
 ## ZIPANG (Tokyo After Dark, 9 Jan 2027)
 `zipang-dj-card.png`, `zipang-timetable.png` · owner: "These are good examples of where we should be going"
 
