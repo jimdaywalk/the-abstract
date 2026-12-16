@@ -138,6 +138,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-112 | 2026-12-13 | Website: "More TBA" is removed from the lineup (final, D-110). "Genre not included." with ジャンルは、付いてきません。 (draft) sits as one small ochre line under the DJ list (`event.js`: `lineupNote`) | Owner: "Swap MORE TBA for Genre not included on the site" | Owner |
 | D-113 | 2026-12-15 | Footer tagline: "MADE IN TOKYO. / HEADING SOMEWHERE." (JP draft: 東京発、どこか行き。, the wording of a train departure sign) replaces "MADE IN TOKYO. / 東京発。" | Owner: "Change the bottom tagline: Made in Tokyo / Heading somewhere" |
 | D-114 | 2026-12-15 | ZURE (Redog and DayWalk) stays out of THE ABSTRACT. and LP1 public copy until its own launch (the DayWalk bio on andretta.io keeps it: owner, "Keep Zure on the site"). LP1 copy says "Redog B2B DayWalk" only; the DayWalk bio for the DJ carousel drops ZURE | Owner: "Don't mention ZURE yet we will do a proper launch" |
+| D-115 | 2026-12-16 | LP1 DJ carousel uses the DJs' own photos as supplied, in colour (no Krea portraits, no grayscale); one slide per DJ, Redog and DayWalk on separate slides with B2B noted; Zéro and Redog get a darker grade to match the set. Final files: `drafts/carousel-lp1/with-times-colour/` | Owner: "Can we keep the images as they gave us", "Put DayWalk and Redog separate", "Color" |
 
 ## Rejected (do not suggest again)
 
