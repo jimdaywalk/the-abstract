@@ -8,7 +8,8 @@ const C = { ivory: '#E5D0A8', char: '#151515', verm: '#B83F2D', ochre: '#CBA34C'
 const IN = { x: 158, y: 136, w: 802, h: 1011 }; const P = 34; // padding inside the blank
 const DJS = [
   { slug: 'zero', names: ['ZÉRO'], time: '23:00–00:00', pos: 'center 40%', zoom: 1.7, origin: '50% 45%' },
-  { slug: 'redog-daywalk', names: ['REDOG', 'DAYWALK'], b2b: true, time: '00:00–01:30' , pp: [['42% 50%', 1.8, '42% 85%']]},
+  { slug: 'redog', photo: 'redog-daywalk-1', names: ['REDOG'], note: 'B2B DAYWALK', time: '00:00–01:30', pos: 'center 58%', zoom: 1.9, origin: '41% 62%' },
+  { slug: 'daywalk', photo: 'redog-daywalk-2', names: ['DAYWALK'], note: 'B2B REDOG', time: '00:00–01:30' },
   { slug: 'kay', names: ['KAY'], time: '01:30–02:30', pos: 'center 42%' },
   { slug: 'takaosun', names: ['TAKAOSUN'], time: '02:30–03:30' },
 ];
@@ -45,7 +46,7 @@ function slide1(times) {
 function djSlide(d, times) {
   const phTop = IN.y + 150, phH = 590, x = IN.x + P, w = IN.w - 2 * P;
   const photos = d.names.length === 1
-    ? `<div class="a ph" style="left:${x}px;top:${phTop}px;width:${w}px;height:${phH}px">${ph(d.slug, d.names[0], d.pos, d.zoom, d.origin)}</div>`
+    ? `<div class="a ph" style="left:${x}px;top:${phTop}px;width:${w}px;height:${phH}px">${ph(d.photo || d.slug, d.names[0], d.pos, d.zoom, d.origin)}</div>`
     : d.names.map((n, i) => `<div class="a ph" style="left:${x + i * (w / 2 + 6)}px;top:${phTop}px;width:${w / 2 - 6}px;height:${phH}px">${ph(d.slug + '-' + (i + 1), n, ...(d.pp && d.pp[i] || []))}</div>`).join('');
   const name = d.b2b
     ? `${d.names[0]} <span class=lab style="font-size:24px;vertical-align:middle;color:${C.verm}">B2B</span> ${d.names[1]}`
@@ -53,7 +54,7 @@ function djSlide(d, times) {
   return head + top + photos + `
   <div class=a style="left:${x}px;width:${w}px;top:${phTop + phH + 26}px;display:flex;justify-content:space-between;align-items:flex-end">
     <div style="font:700 ${d.b2b ? 66 : 100}px/0.9 SG;letter-spacing:-.035em">${name}<span class=v>.</span></div>
-    ${times ? `<div style="font:500 26px PM;letter-spacing:.04em;color:${C.verm};padding-bottom:10px;white-space:nowrap">${d.time}</div>` : ''}
+    ${times ? `<div style="font:500 26px PM;letter-spacing:.04em;color:${C.verm};padding-bottom:10px;white-space:nowrap;text-align:right;line-height:1.35">${d.note ? d.note + '<br>' : ''}${d.time}</div>` : ''}
   </div>` + foot;
 }
 (async () => {
