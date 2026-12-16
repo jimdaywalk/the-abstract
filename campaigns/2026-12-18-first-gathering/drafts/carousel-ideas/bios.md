@@ -13,7 +13,12 @@ JP (draft): 夜の最後のセットはTakaoSun。2時半まで残った人の�
 EN: Zéro. Smooth, unhurried sets built on deep atmosphere, subtle transitions and rhythms that pull you in.
 JP (draft): 深い空気感、さりげないつなぎ、引き込まれるリズム。急がず、なめらかに流れるセット。
 
+## Redog · B2B DayWalk, 00:00–01:30 · shortened from his bio, needs his OK
+His own bio lists genres; this keeps his approach and his HÖR set.
+EN: Redog. Playful, curious sets full of unexpected turns that keep the floor moving. Featured on Berlin's HÖR.
+JP (draft): 遊び心と好奇心、予想外の展開でフロアを動かし続けるセット。ベルリンのHÖRにも出演。
+Instagram (from his press kit, OK to tag in captions): @redog_dj
+
 ## Pending
-- Redog: bio not received.
 - Kay: shortened version offered (her own lists genres); waiting on her OK.
 - DayWalk: from the press kit, ZURE removed (D-114).
