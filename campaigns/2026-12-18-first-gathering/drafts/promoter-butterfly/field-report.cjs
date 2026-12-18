@@ -5,7 +5,6 @@ const C = { ivory: '#E5D0A8', char: '#151515', verm: '#B83F2D', ochre: '#CBA34C'
 const rows = [
   ['STATUS', 'Wings fully open. Calm. Mostly.'],
   ['SIGHTINGS', 'The door, the bar and the decks. At the same time.'],
-  ['BEHAVIOUR', 'Asks “how’s it going?” every four minutes.'],
   ['FORECAST', 'Peak migration from 23:00. S TOKYO.'],
 ];
 const html = `<!doctype html><html><head><meta charset=utf-8><link rel=stylesheet href="${F}noto-sans-jp/500.css"><style>
@@ -30,5 +29,5 @@ const html = `<!doctype html><html><head><meta charset=utf-8><link rel=styleshee
 (async () => {
   const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' }); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   fs.writeFileSync(O + 'tmp.html', html); await p.goto('file://' + O + 'tmp.html', { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready);
-  await p.screenshot({ path: O + 'lp1-story-field-report-v1.png' }); fs.unlinkSync(O + 'tmp.html'); await b.close();
+  await p.screenshot({ path: O + 'lp1-story-field-report-v2.png' }); fs.unlinkSync(O + 'tmp.html'); await b.close();
 })();
