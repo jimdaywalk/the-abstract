@@ -18,13 +18,22 @@ window.THE_ABSTRACT_EVENT = {
   /* ---------- Edition ----------
      Optional name for this gathering, e.g. { en: 'ROOM 01', jp: '' }.
      Leave en empty ('') to show the usual "Next Gathering" label. */
-  edition:  { en: '', jp: '' },
+  edition:  { en: 'LP1', jp: '' },
+
+  /* ---------- After the gathering ----------
+     past: true once it has happened. The details stay up as a record:
+     the label reads "LP1 · Last Gathering", the headline PREVIOUSLY /
+     前回の開催, FIND US and RESERVE are hidden and a Next row shows
+     the line below. For a new gathering set past: false and fill in
+     the new details. Never guess a date: TBA until it is confirmed. */
+  past: true,
+  next: { en: 'TBA', jp: '近日発表' },
 
   /* ---------- Date, time, location ----------
      Never put a guessed or placeholder value here: use TBA / TBD. */
-  date:     { en: 'TBA', jp: '近日発表' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
-  time:     { en: 'TBA', jp: '近日発表' },   // e.g. { en: '18:00 TILL LATE', jp: '18時から' }
-  location: { en: 'TBA', jp: '近日発表' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
+  date:     { en: 'FRI 18 DEC 2026', jp: '2026年12月18日（金）' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
+  time:     { en: '23:00 TILL LATE', jp: '23時から' },   // e.g. { en: '18:00 TILL LATE', jp: '18時から' }
+  location: { en: 'S TOKYO', jp: '' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
 
   /* Venue name, shown as its own row once confirmed.
      e.g. { en: 'Bar Name', jp: '' }   (venue names are not translated) */
@@ -43,7 +52,7 @@ window.THE_ABSTRACT_EVENT = {
 
   /* Exact Google Maps link for the FIND US button (e.g. a maps.app.goo.gl
      share link). When filled in it is used instead of mapsQuery. */
-  mapsUrl: '',
+  mapsUrl: 'https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A',   // hidden while past: true
 
   /* ---------- Playlist ----------
      Shown as a button under the lineup. Leave url empty ('') to hide it. */
@@ -65,9 +74,11 @@ window.THE_ABSTRACT_EVENT = {
 
   /* ---------- DJs / selectors (shown in this order) ---------- */
   lineup: [
-    /* No confirmed next gathering (19 Dec 2026, after LP1 at S TOKYO).
-       LP1 was: Redog, DayWalk, Zéro, TakaoSun, Kay. */
-    { name: 'TBA', jp: '近日発表' }
+    { name: 'Redog',    jp: '' },
+    { name: 'DayWalk',  jp: '' },
+    { name: 'Zéro',     jp: '' },
+    { name: 'TakaoSun', jp: '' },
+    { name: 'Kay',      jp: '' }
   ],
 
   /* One small line under the DJ list. Leave en empty ('') to hide it. */

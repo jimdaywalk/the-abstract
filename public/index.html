@@ -1612,8 +1612,8 @@
               </span>
             </div>
             <h2 class="section-headline fade-up">
-              THE NEXT HAPPENING<span class="accent-dot">.</span>
-              <span class="jp" lang="ja">次回の開催</span>
+              <span id="eventHeadline">THE NEXT HAPPENING</span><span class="accent-dot">.</span>
+              <span class="jp" lang="ja" id="eventHeadlineJp">次回の開催</span>
             </h2>
 
             <div class="event-details fade-up">
@@ -1665,6 +1665,16 @@
                 <span class="event-value">
                   <span id="eventAdmission"></span>
                   <span class="jp" id="eventAdmissionJp" lang="ja"></span>
+                </span>
+              </div>
+              <div class="event-detail-row" id="eventNextRow" hidden>
+                <span class="event-label">
+                  Next
+                  <span class="jp" lang="ja">次回</span>
+                </span>
+                <span class="event-value">
+                  <span id="eventNext"></span>
+                  <span class="jp" id="eventNextJp" lang="ja"></span>
                 </span>
               </div>
             </div>
@@ -1949,6 +1959,19 @@
       const edition = EVENT.edition && EVENT.edition.en;
       if (edition) setText(byId('eventEdition'), edition);
 
+      /* After the gathering (event.js: past): the details stay as a record,
+         the label and headline change, the map and reserve buttons go and
+         the Next row shows what comes after */
+      const past = EVENT.past === true;
+      if (past) {
+        setText(byId('eventEdition'), (edition ? edition + ' · ' : '') + 'Last Gathering');
+        setText(byId('eventHeadline'), 'PREVIOUSLY');
+        setText(byId('eventHeadlineJp'), '前回の開催');
+        const next = EVENT.next || {};
+        setPair('eventNext', { en: next.en || 'TBA', jp: next.jp || '近日発表' });
+        byId('eventNextRow').hidden = false;
+      }
+
       const playlist = EVENT.playlist || {};
       const playlistUrl = String(playlist.url || '').trim();
       if (/^https:\/\//.test(playlistUrl) && byId('playlistActions')) {
@@ -1960,7 +1983,7 @@
 
       const reserveEl = byId('eventReserveLink');
       const reserveUrl = String(EVENT.reservationUrl || '').trim();
-      if (reserveEl && /^https?:\/\//.test(reserveUrl)) {
+      if (reserveEl && !past && /^https?:\/\//.test(reserveUrl)) {
         reserveEl.href = reserveUrl;
         reserveEl.hidden = false;
       }
@@ -1968,7 +1991,7 @@
       const mapsEl = byId('eventMapsLink');
       const mapsQuery = String(EVENT.mapsQuery || '').trim();
       const mapsUrl = String(EVENT.mapsUrl || '').trim();
-      const mapsHref = /^https:\/\//.test(mapsUrl) ? mapsUrl
+      const mapsHref = past ? '' : /^https:\/\//.test(mapsUrl) ? mapsUrl
         : (mapsQuery ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapsQuery) : '');
       if (mapsEl && mapsHref) {
         mapsEl.href = mapsHref;
