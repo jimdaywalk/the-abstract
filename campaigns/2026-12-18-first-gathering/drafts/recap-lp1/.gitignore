@@ -1,0 +1,4 @@
+# Guest photos and slides with faces stay local: the repository is public.
+photos/
+*.png
+*.jpg
