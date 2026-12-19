@@ -23,7 +23,11 @@ const FPS = 30;
 const VW = 390, VH = 532, PLATE = 880;           // phone width, plate 880 x 1200
 
 /* Scroll stops [scrollY, hold seconds]: hero, banner, the next gathering, lineup, about. */
-const STOPS = [[0, 1.2], [640, 1.0], [1560, 1.5], [2280, 1.5], [3290, 1.0]];
+let STOPS = [[0, 1.2], [640, 1.0], [1560, 1.5], [2280, 1.5], [3290, 1.0]];
+/* Holds per stop; the scroll positions are measured from the page's own sections at run time. */
+const HOLDS = [1.4, 1.8, 2.0, 1.2];
+/* A selector holds with its top under the header; '>sel' holds with its bottom above the player bar. */
+const SECTIONS = [null, '#next-gathering', '>#lineupNote', '#about'];
 const MOVE = 0.8;                                // seconds between stops
 const CARD = { slide: 0.5, text: 0.5, hold: 3.0 };
 
@@ -43,13 +47,27 @@ function scrollTimeline() {
   fs.mkdirSync(path.join(TMP, 'site'), { recursive: true });
   fs.mkdirSync(path.join(TMP, 'reel'), { recursive: true });
   fs.mkdirSync(OUT, { recursive: true });
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(fs.existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {});
 
   // 1. The site, frame by frame
   const site = await browser.newPage({ viewport: { width: VW, height: VH }, deviceScaleFactor: PLATE / VW });
   await site.goto(URL, { waitUntil: 'networkidle' });
   await site.addStyleTag({ content: 'html{scrollbar-width:none}::-webkit-scrollbar{display:none}' });
   await site.waitForTimeout(2500);               // let the hero settle before frame 0
+  const tops = await site.evaluate((sels) => sels.map((sel) => {
+    if (!sel) return 0;
+    const bottom = sel[0] === '>';
+    const el = document.querySelector(bottom ? sel.slice(1) : sel);
+    if (!el) return null;
+    const head = document.querySelector('header');
+    if (bottom) {
+      const bar = document.getElementById('lp1Player');
+      return Math.max(0, Math.round(el.getBoundingClientRect().bottom + scrollY - innerHeight + (bar ? bar.offsetHeight : 0) + 24));
+    }
+    return Math.max(0, Math.round(el.getBoundingClientRect().top + scrollY - (head ? head.offsetHeight : 0) - 8));
+  }), SECTIONS);
+  STOPS = tops.map((y, i) => [y, HOLDS[i]]).filter(([y]) => y !== null);
+  console.log('stops', JSON.stringify(STOPS));
   const ys = scrollTimeline();
   for (let i = 0; i < ys.length; i++) {
     await site.evaluate(([y, t]) => {

@@ -1,0 +1,4 @@
+# Other people's posters: kept locally only, never committed (the repository is public)
+*.jpg
+*.jpeg
+*.png

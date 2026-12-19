@@ -69,8 +69,11 @@ window.THE_ABSTRACT_EVENT = {
     { name: 'DayWalk',  jp: '' },
     { name: 'Zéro',     jp: '' },
     { name: 'TakaoSun', jp: '' },
-    { name: 'More TBA', jp: '近日発表' }
+    { name: 'Kay',      jp: '' }
   ],
+
+  /* One small line under the DJ list. Leave en empty ('') to hide it. */
+  lineupNote: { en: 'Genre not included.', jp: 'ジャンルは、付いてきません。' },
 
   /* ---------- VJ ----------
      Once announced: { name: 'Their Name', note: '', jp: '' }
