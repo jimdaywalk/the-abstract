@@ -20,6 +20,15 @@ window.THE_ABSTRACT_EVENT = {
      Leave en empty ('') to show the usual "Next Gathering" label. */
   edition:  { en: 'LP1', jp: '' },
 
+  /* ---------- After the gathering ----------
+     past: true once it has happened. The details stay up as a record:
+     the label reads "LP1 · Last Gathering", the headline PREVIOUSLY /
+     前回の開催, FIND US and RESERVE are hidden and a Next row shows
+     the line below. For a new gathering set past: false and fill in
+     the new details. Never guess a date: TBA until it is confirmed. */
+  past: true,
+  next: { en: 'TBA', jp: '近日発表' },
+
   /* ---------- Date, time, location ----------
      Never put a guessed or placeholder value here: use TBA / TBD. */
   date:     { en: 'FRI 18 DEC 2026', jp: '2026年12月18日（金）' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
