@@ -52,7 +52,7 @@ window.THE_ABSTRACT_EVENT = {
 
   /* Exact Google Maps link for the FIND US button (e.g. a maps.app.goo.gl
      share link). When filled in it is used instead of mapsQuery. */
-  mapsUrl: 'https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A',
+  mapsUrl: 'https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A',   // hidden while past: true
 
   /* ---------- Playlist ----------
      Shown as a button under the lineup. Leave url empty ('') to hide it. */
