@@ -169,3 +169,10 @@ commit only web exports.
 ### O-25 · Tidy the type scale
 Nine small sizes (8.5 to 17px) could become three (9.5 / 11 / 13). A small
 visual change; worth doing together with D-021.
+
+### O-26 · LP2 campaign: THE ROOM MOVED.
+S TOKYO is closing, so LP2's story is the search for a new room: the red
+full stop leaves, keys turn up, an empty room waits, the door opens. It gives
+a reason to post before there is a date without shouting TBA (X-012). Ends
+in a three-post grid takeover (one long staircase painting) and a countdown
+where the stairs get shorter. Brief and Krea prompts in `campaigns/lp2/`.
