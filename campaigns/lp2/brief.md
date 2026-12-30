@@ -21,9 +21,9 @@ doorway. No cherry blossom (no Japan clichés).
 
 ## Facts
 Live in `public/event.js` (D-119: LP1 stays up as a record until
-`past: false`). Confirmed so far: nothing.
-- [ ] Date (owner expects February or March 2027: internal only, never public until confirmed)
-- [ ] Time  - [ ] Venue (S TOKYO closes December 2026)  - [ ] Admission
+`past: false`). Confirmed so far (D-120): date and venue.
+- [x] Date: FRI 29 JAN 2027 / 2027年1月29日（金）
+- [ ] Time  - [x] Venue: Tencups (replaces S TOKYO, which closes December 2026)  - [ ] Admission
 - [ ] DJs   - [ ] VJ    - [ ] Food
 
 ## Copy (proposed, JP drafts)
