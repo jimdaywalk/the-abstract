@@ -149,6 +149,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-125 | 2026-12-30 | LP2 website poster: Taxi Yellow Spin (OFFBEAT. ON PURPOSE.) replaces the Juice flyer (`public/assets/flyers/lp2-taxi-yellow.jpg`). Poster frame on the site is now 4:5, the shape of the feed posters, so nothing is cropped. Carries the official TenCups logo. Answers D-018 | Owner: "Use a new poster for both websites", "I like the taxi yellow so yes once you finish" | Owner |
 | D-126 | 2026-12-30 | The venue on artwork is always the official TenCups logo, never typed out in our own type. Shape unchanged; cream on dark grounds, charcoal on light ones. Plain text (site details, captions, alt text) still writes the name | Owner: "Remind yourself to always use the correct Tencups logo" | Owner |
 | D-123 | 2026-12-30 | LP2 admission: free, everyone welcome (FREE · EVERYONE WELCOME / 入場無料・どなたでも歓迎, JP draft) on the website. Instagram highlight covers: edition big (LP1., LP2.), full date with year small underneath (v2, owner: "make LP1 big and the dates small") (files kept privately) | Owner: "There's no fee"; "it should be very clear that one is 2026 and one is 2027" | Owner |
+| D-124 | 2026-12-30 | The artist name is written "Zuma." with the full stop, everywhere it appears (lineup in `event.js`, and future captions and flyers) | Owner: "Put a period after Zuma's name wherever we put it. As in his artist name is 'Zuma.'" | Owner |
 
 ## Rejected (do not suggest again)
 
