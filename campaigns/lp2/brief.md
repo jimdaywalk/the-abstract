@@ -23,7 +23,7 @@ doorway. No cherry blossom (no Japan clichés).
 Live in `public/event.js` (D-119: LP1 stays up as a record until
 `past: false`). Confirmed so far (D-120): date and venue.
 - [x] Date: FRI 29 JAN 2027 / 2027年1月29日（金）
-- [ ] Time  - [x] Venue: Tencups (replaces S TOKYO, which closes December 2026)  - [ ] Admission
+- [x] Time: 21:00 TILL 24:00 / 21時から24時まで  - [x] Venue: Tencups (replaces S TOKYO, which closes December 2026)  - [ ] Admission
 - [ ] DJs   - [ ] VJ    - [ ] Food
 
 ## Copy (proposed, JP drafts)

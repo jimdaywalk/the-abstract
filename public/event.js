@@ -18,7 +18,7 @@ window.THE_ABSTRACT_EVENT = {
   /* ---------- Edition ----------
      Optional name for this gathering, e.g. { en: 'ROOM 01', jp: '' }.
      Leave en empty ('') to show the usual "Next Gathering" label. */
-  edition:  { en: 'LP1', jp: '' },
+  edition:  { en: 'LP2', jp: '' },
 
   /* ---------- After the gathering ----------
      past: true once it has happened. The details stay up as a record:
@@ -26,14 +26,14 @@ window.THE_ABSTRACT_EVENT = {
      前回の開催, FIND US and RESERVE are hidden and a Next row shows
      the line below. For a new gathering set past: false and fill in
      the new details. Never guess a date: TBA until it is confirmed. */
-  past: true,
+  past: false,
   next: { en: 'TBA', jp: '近日発表' },
 
   /* ---------- Date, time, location ----------
      Never put a guessed or placeholder value here: use TBA / TBD. */
-  date:     { en: 'FRI 18 DEC 2026', jp: '2026年12月18日（金）' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
-  time:     { en: '23:00 TILL LATE', jp: '23時から' },   // e.g. { en: '18:00 TILL LATE', jp: '18時から' }
-  location: { en: 'S TOKYO', jp: '' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
+  date:     { en: 'FRI 29 JAN 2027', jp: '2027年1月29日（金）' },   // e.g. { en: 'SAT 13 MAR 2027', jp: '2027年3月13日（土）' }
+  time:     { en: '21:00 TILL 24:00', jp: '21時から24時まで' },   // e.g. { en: '18:00 TILL LATE', jp: '18時から' }
+  location: { en: 'TENCUPS', jp: '' },     // area, e.g. { en: 'Shibuya, Tokyo', jp: '東京・渋谷' }
 
   /* Venue name, shown as its own row once confirmed.
      e.g. { en: 'Bar Name', jp: '' }   (venue names are not translated) */
@@ -52,7 +52,7 @@ window.THE_ABSTRACT_EVENT = {
 
   /* Exact Google Maps link for the FIND US button (e.g. a maps.app.goo.gl
      share link). When filled in it is used instead of mapsQuery. */
-  mapsUrl: 'https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A',   // hidden while past: true
+  mapsUrl: '',   // Tencups map link: add once we have it (LP1 was S TOKYO: https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A)
 
   /* ---------- Playlist ----------
      Shown as a button under the lineup. Leave url empty ('') to hide it. */
@@ -74,11 +74,8 @@ window.THE_ABSTRACT_EVENT = {
 
   /* ---------- DJs / selectors (shown in this order) ---------- */
   lineup: [
-    { name: 'Redog',    jp: '' },
-    { name: 'DayWalk',  jp: '' },
-    { name: 'Zéro',     jp: '' },
-    { name: 'TakaoSun', jp: '' },
-    { name: 'Kay',      jp: '' }
+    /* LP2 lineup not announced yet (LP1: Redog, DayWalk, Zéro, TakaoSun, Kay). */
+    { name: 'TBA', jp: '近日発表' }
   ],
 
   /* One small line under the DJ list. Leave en empty ('') to hide it. */
