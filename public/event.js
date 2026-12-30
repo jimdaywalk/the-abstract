@@ -75,7 +75,7 @@ window.THE_ABSTRACT_EVENT = {
   /* ---------- DJs / selectors (shown in this order) ---------- */
   lineup: [
     /* LP2 lineup so far, in the owner's order (LP1: Redog, DayWalk, Zéro, TakaoSun, Kay). */
-    { name: 'Zuma',     jp: '' },
+    { name: 'Zuma.',    jp: '' },
     { name: 'DayWalk',  jp: '' },
     { name: 'Redog',    jp: '' },
     { name: 'More TBA', jp: '近日発表' }

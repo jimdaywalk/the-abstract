@@ -147,6 +147,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-121 | 2026-12-30 | LP2 one-off colours: ultramarine, electric turquoise and hot pink (with the vermilion full stop and ivory type) for LP2 campaign artwork only, starting with the Aquarius poster (kept privately). Not added to tokens or the website; the usual palette returns after LP2 unless the owner says otherwise | Owner: "I do want to keep the one-off LP2 colours (ultramarine, turquoise, pink)" | Owner |
 | D-122 | 2026-12-30 | LP2 website: lineup Zuma, DayWalk, Redog, More TBA (近日発表), in the owner's order, the Tencups map link on FIND US and the LP2 playlist (`event.js`). Genre not included. line kept | Owner: "So far it's Zuma as number 1, DayWalk as number 2, Redog as number 3. More TBA" and the Tencups map link | Owner |
 | D-123 | 2026-12-30 | LP2 admission: free, everyone welcome (FREE · EVERYONE WELCOME / 入場無料・どなたでも歓迎, JP draft) on the website. Instagram highlight covers: edition big (LP1., LP2.), full date with year small underneath (v2, owner: "make LP1 big and the dates small") (files kept privately) | Owner: "There's no fee"; "it should be very clear that one is 2026 and one is 2027" | Owner |
+| D-124 | 2026-12-30 | The artist name is written "Zuma." with the full stop, everywhere it appears (lineup in `event.js`, and future captions and flyers) | Owner: "Put a period after Zuma's name wherever we put it. As in his artist name is 'Zuma.'" | Owner |
 
 ## Rejected (do not suggest again)
 
