@@ -3,7 +3,7 @@
 Paste this whole document into ChatGPT, attach the studies sheet in this folder and the logo (`assets/logo/the-abstract-logo-master-v001.jpg`), then ask for one painting at a time from Part 4. Ask for a 4:5 portrait image.
 
 Suggested opening message:
-"You are painting new artwork for THE ABSTRACT., a small music and people gathering in Tokyo. Read the brief below. The attached sheet shows our nine existing paintings: match their hand, materials and palette exactly, but never copy or repeat any of them. Paint brand-new compositions. Start with painting 01 from Part 6."
+"You are painting new artwork for THE ABSTRACT., a small music and people gathering in Tokyo. Read the brief below. The attached sheet shows our nine existing paintings: match their hand, materials and palette exactly, but never copy or repeat any of them. Paint brand-new compositions. Start with painting 01 from Part 7."
 
 ## Part 1. Who we are
 
@@ -188,3 +188,31 @@ A real large hand-made abstract painting photographed flat, portrait 4:5, fillin
 09 Spill: an exuberant overflow of colour, a turquoise flood pouring from the top corner and spreading through red, yellow and blue patches, splashes and drips everywhere, a tiny scribbled ladder floating in the middle of it.
 
 If a result has figures or faces, reply: "No people at all. Pure abstraction, denser, more layered, more scraped back."
+
+
+## Part 7. CURRENT DIRECTION: simple painted shapes (use this, not Parts 4 or 6)
+
+The owner's notes: the figurative round was too on the nose and the dense abstract round was over the top. Go simple: a few bold geometric shapes, hand-painted in thick paint on raw linen, lots of bare canvas, few colours, no people. Think of our geometric shape artwork, painted by hand.
+
+Style:
+A real hand-made painting photographed flat, portrait 4:5, filling the frame. Simple, bold, abstract shape composition: only three to five large geometric shapes (circles, arches, steps, bars, wedges, half circles) arranged with calm balance and lots of empty space. Painted by hand on raw unprimed natural linen canvas, most of the canvas left bare. Each shape is filled with thick, buttery impasto oil paint with visible palette-knife and brush ridges, edges outlined loosely with a confident black oil stick line that wobbles slightly, one or two loose charcoal gesture marks, maybe one small torn piece of brown paper. Restrained palette: cobalt blue, cadmium red, taxi yellow, charcoal black and creamy off-white, at most three colours per painting, one tiny red dot somewhere. Classy, quiet, confident, gallery quality, mid-century meets 1980s downtown loft. No people, no faces, no figures, no readable words or letters, no splatters, no drips, no busy textures, no gradients, no neon, no digital look, no crowns.
+
+01 Two half circles, one cobalt and one cadmium red, leaning into each other so their curved edges just touch, a small cream circle between them.
+
+02 A tall cream arch like an open doorway standing on raw canvas, three taxi-yellow steps leading up into it, a small red dot hovering inside the arch.
+
+03 Three slanted cobalt bars in a row like a beat, a black wavy oil stick line running through them, one small yellow square tilted among them.
+
+04 A heavy black rectangle balancing on its corner on top of a small yellow circle, everything about to tip, one charcoal motion mark.
+
+05 Five rounded stones of different sizes and colours sitting close together, cream, cobalt, yellow, black, red, each its own shape.
+
+06 A large cobalt circle partly hidden behind a tall cream rectangle, only a crescent of blue showing, a small red dot peeking out at the edge.
+
+07 A red zigzag staircase climbing diagonally from the lower left to the upper right, a yellow ball resting halfway up, a cobalt band across the bottom.
+
+08 Almost empty raw canvas, one big black half circle rising from the bottom edge like a setting sun, one small cadmium red dot high above it.
+
+09 A red horseshoe-shaped arch tipped over on its side, a yellow ball rolling away from it, two small cream squares tumbling, on raw canvas.
+
+If it gets busy or adds figures, reply: "Simpler. Fewer shapes, more bare canvas, no people, no splashes."
