@@ -64,12 +64,12 @@ window.THE_ABSTRACT_EVENT = {
 
   /* ---------- Flyer ----------
      Put the image in public/assets/flyers/.
-     Portrait 3:4, about 900 × 1200 px, JPEG ~72% quality, under 250 KB.
+     Portrait 4:5, about 900 × 1125 px, JPEG ~80% quality, under 250 KB.
      Use a new file name for each event (e.g. 2027-03.jpg) so phones
      never show an old cached flyer. */
   flyer: {
-    src: '/assets/flyers/next-gathering.jpg',
-    alt: 'Contemporary neo-expressionist Tokyo art poster in flat bold vermilion red, deep indigo, golden ochre, and warm ivory on charcoal black, expressive abstract geometric forms and gestural marks, no text'
+    src: '/assets/flyers/lp2-taxi-yellow.jpg',
+    alt: 'THE ABSTRACT. LP2 poster: a black spinning top with a red band on thick taxi yellow paint, circled by cobalt blue strokes. OFFBEAT. ON PURPOSE. Friday 29 January 2027, 21:00 to 24:00, TenCups, Shibuya, Tokyo'
   },
 
   /* ---------- DJs / selectors (shown in this order) ---------- */
