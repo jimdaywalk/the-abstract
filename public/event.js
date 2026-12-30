@@ -42,7 +42,7 @@ window.THE_ABSTRACT_EVENT = {
   /* Admission or reservation details, shown only when filled in.
      e.g. { en: '¥3,000 WITH ONE DRINK', jp: '¥3,000（1ドリンク付き）' }
      reservationUrl adds a RESERVE button. */
-  admission: { en: '', jp: '' },
+  admission: { en: 'FREE · EVERYONE WELCOME', jp: '入場無料・どなたでも歓迎' },   // owner, 30 Dec: no fee (JP draft)
   reservationUrl: '',
 
   /* Google Maps search for the "FIND US" button.

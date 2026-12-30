@@ -23,7 +23,7 @@ doorway. No cherry blossom (no Japan clichés).
 Live in `public/event.js` (D-119: LP1 stays up as a record until
 `past: false`). Confirmed so far (D-120): date and venue.
 - [x] Date: FRI 29 JAN 2027 / 2027年1月29日（金）
-- [x] Time: 21:00 TILL 24:00 / 21時から24時まで  - [x] Venue: Tencups (replaces S TOKYO, which closes December 2026)  - [ ] Admission
+- [x] Time: 21:00 TILL 24:00 / 21時から24時まで  - [x] Venue: Tencups (replaces S TOKYO, which closes December 2026)  - [x] Admission: free, everyone welcome (D-123)
 - [x] Map: https://maps.app.goo.gl/GWmweSSdPz4KJYdYA (D-122)
 - [x] Playlist: THE ABSTRACT. LP2, https://open.spotify.com/playlist/5nwtIklU1pcWx2YqKPgmbk (D-122)
 - [~] DJs so far, in order (D-122): Zuma (@zumadotwav, may be tagged), DayWalk, Redog (@redog_dj), more TBA

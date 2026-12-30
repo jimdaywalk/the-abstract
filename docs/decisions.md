@@ -146,6 +146,7 @@ Pending items answered by later decisions. Kept, never deleted.
 | D-120 | 2026-12-30 | LP2: Friday 29 January 2027 at Tencups, 21:00 till 24:00. Admission, map link and lineup still TBA. Website switched to LP2 (`past: false`, lineup TBA, LP1 playlist kept) and pushed to theabstract.jp and andretta.io 4F | Owner: "LP2 will be January 29 at Tencups"; "Time is 9:00pm-12:00am"; "push it on both theabstract.jp and andretta.io" | Owner |
 | D-121 | 2026-12-30 | LP2 one-off colours: ultramarine, electric turquoise and hot pink (with the vermilion full stop and ivory type) for LP2 campaign artwork only, starting with the Aquarius poster (`campaigns/lp2/drafts/aquarius/`). Not added to tokens or the website; the usual palette returns after LP2 unless the owner says otherwise | Owner: "I do want to keep the one-off LP2 colours (ultramarine, turquoise, pink)" | Owner |
 | D-122 | 2026-12-30 | LP2 website: lineup Zuma, DayWalk, Redog, More TBA (近日発表), in the owner's order, the Tencups map link on FIND US and the LP2 playlist (`event.js`). Genre not included. line kept | Owner: "So far it's Zuma as number 1, DayWalk as number 2, Redog as number 3. More TBA" and the Tencups map link | Owner |
+| D-123 | 2026-12-30 | LP2 admission: free, everyone welcome (FREE · EVERYONE WELCOME / 入場無料・どなたでも歓迎, JP draft) on the website. Instagram highlight covers make the year the hero (LP1 2026, LP2 2027) in `campaigns/lp2/drafts/highlight/` | Owner: "There's no fee"; "it should be very clear that one is 2026 and one is 2027" | Owner |
 
 ## Rejected (do not suggest again)
 
