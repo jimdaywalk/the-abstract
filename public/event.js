@@ -74,8 +74,11 @@ window.THE_ABSTRACT_EVENT = {
 
   /* ---------- DJs / selectors (shown in this order) ---------- */
   lineup: [
-    /* LP2 lineup not announced yet (LP1: Redog, DayWalk, Zéro, TakaoSun, Kay). */
-    { name: 'TBA', jp: '近日発表' }
+    /* LP2 lineup so far, in the owner's order (LP1: Redog, DayWalk, Zéro, TakaoSun, Kay). */
+    { name: 'Zuma',     jp: '' },
+    { name: 'DayWalk',  jp: '' },
+    { name: 'Redog',    jp: '' },
+    { name: 'More TBA', jp: '近日発表' }
   ],
 
   /* One small line under the DJ list. Leave en empty ('') to hide it. */
