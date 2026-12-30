@@ -57,8 +57,8 @@ window.THE_ABSTRACT_EVENT = {
   /* ---------- Playlist ----------
      Shown as a button under the lineup. Leave url empty ('') to hide it. */
   playlist: {
-    url: 'https://open.spotify.com/playlist/0N1jDMmSfBAyNVA0BsjmRz',
-    en:  'LP1 PLAYLIST',
+    url: 'https://open.spotify.com/playlist/5nwtIklU1pcWx2YqKPgmbk',   // THE ABSTRACT. LP2 (LP1: 0N1jDMmSfBAyNVA0BsjmRz)
+    en:  'LP2 PLAYLIST',
     jp:  'プレイリスト'
   },
 
