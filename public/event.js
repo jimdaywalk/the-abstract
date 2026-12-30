@@ -52,7 +52,7 @@ window.THE_ABSTRACT_EVENT = {
 
   /* Exact Google Maps link for the FIND US button (e.g. a maps.app.goo.gl
      share link). When filled in it is used instead of mapsQuery. */
-  mapsUrl: '',   // Tencups map link: add once we have it (LP1 was S TOKYO: https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A)
+  mapsUrl: 'https://maps.app.goo.gl/GWmweSSdPz4KJYdYA',   // Tencups (LP1 was S TOKYO: https://maps.app.goo.gl/3bBzKuRD9oJk9XE9A)
 
   /* ---------- Playlist ----------
      Shown as a button under the lineup. Leave url empty ('') to hide it. */
