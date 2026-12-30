@@ -26,8 +26,8 @@ brew install ffmpeg  # macOS; needed only for video
    This writes, to `exports/set-<date>/`: feed post (3:4), story, A5 print
    flyer, website flyer, a statement post and a story loop video. All of it
    reads the same `event.js`, so it cannot disagree with the website.
-3. Website flyer: copy `website-flyer.png` to
-   `public/assets/flyers/<edition>.jpg` (900 × 1200 JPEG, around 72%
+3. Website flyer: use the 4:5 feed poster (`--format post45`), saved as
+   `public/assets/flyers/<edition>.jpg` (900 × 1125 JPEG, around 80%
    quality, under 250 KB) and set `flyer.src` in `event.js`. Use a **new file
    name** each time so phones don't show a cached old flyer.
 4. Preview: `npm run preview`, open http://localhost:8080 on desktop and
