@@ -175,4 +175,4 @@ S TOKYO is closing, so LP2's story is the search for a new room: the red
 full stop leaves, keys turn up, an empty room waits, the door opens. It gives
 a reason to post before there is a date without shouting TBA (X-012). Ends
 in a three-post grid takeover (one long staircase painting) and a countdown
-where the stairs get shorter. Brief and Krea prompts in `campaigns/lp2/`.
+where the stairs get shorter. Brief and Krea prompts are kept privately, not in this repository.
