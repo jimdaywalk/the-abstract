@@ -58,7 +58,7 @@ Licences are in `brand/fonts/`.
 - No em dashes. No Oxford commas.
 - Never present unconfirmed details as fact: use TBA / TBD / 近日発表.
 - No VIP language, nightclub imagery or neon. No New York, records or art-on-walls references in public copy. Don't describe the DJs' genres. No Japan clichés. No public schedule promises.
-- Never add the personal handle of Zéro (Rei). Redog may be tagged @redog_dj.
+- Never add the personal handle of Zéro (Rei). Redog may be tagged @redog_dj. Zuma may be tagged @zumadotwav.
 
 ## 7. Painting rules (all new artwork)
 
@@ -71,7 +71,7 @@ Licences are in `brand/fonts/`.
 ## 8. LP2 facts
 
 - LP2. Friday 29 January 2027, 21:00 till 24:00 (21時から24時まで), at Tencups (a café and cocktail lounge near Shibuya Station).
-- Admission, map link and lineup: TBA. Leave space for the lineup on announcement posters.
+- Lineup so far (in order): Zuma, DayWalk, Redog, more TBA. Admission TBA. Map: https://maps.app.goo.gl/GWmweSSdPz4KJYdYA. Playlist: https://open.spotify.com/playlist/5nwtIklU1pcWx2YqKPgmbk
 - Tencups is only the venue: no cups, no tarot imagery. It falls in Aquarius season (water can be a quiet hint).
 - Site: theabstract.jp. Instagram: @theabstract.jp.
 
