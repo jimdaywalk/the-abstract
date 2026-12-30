@@ -3,7 +3,7 @@
 Paste this whole document into ChatGPT, attach the studies sheet in this folder and the logo (`assets/logo/the-abstract-logo-master-v001.jpg`), then ask for one painting at a time from Part 4. Ask for a 4:5 portrait image.
 
 Suggested opening message:
-"You are painting new artwork for THE ABSTRACT., a small music and people gathering in Tokyo. Read the brief below. The attached sheet shows our nine existing paintings: match their hand, materials and palette exactly, but never copy or repeat any of them. Paint brand-new compositions. Start with painting 01 from Part 4."
+"You are painting new artwork for THE ABSTRACT., a small music and people gathering in Tokyo. Read the brief below. The attached sheet shows our nine existing paintings: match their hand, materials and palette exactly, but never copy or repeat any of them. Paint brand-new compositions. Start with painting 01 from Part 6."
 
 ## Part 1. Who we are
 
@@ -160,3 +160,31 @@ The painting is placed on ivory paper like a framed print, with clean type aroun
 - TENCUPS
 - DJ: to be announced (space reserved for the lineup)
 - Admission TBA, theabstract.jp and the QR code (bottom right)
+
+
+## Part 6. NEW DIRECTION: fully abstract (use this instead of Part 4)
+
+The owner wants complete abstraction: no people, dense and layered, late-1980s downtown energy, only loosely tied to the nine themes. Use this style for every painting, then add one line below.
+
+Style:
+A real large hand-made abstract painting photographed flat, portrait 4:5, filling the whole frame edge to edge. Raw, dense, layered late-1980s downtown neo-expressionist abstraction: completely abstract, NO people, NO figures, NO faces, NO bodies. Raw unprimed linen canvas showing through in places, thick impasto acrylic slabs, chunky oil stick, frantic charcoal scribbles and hatching, layers painted over and scraped back, torn paper and cardboard collaged in and painted over, paint drips running down, smudged fingerprints, energetic, urgent, confident, rhythmic. Busy and full but with one clear focal mass so it still breathes. Palette: cadmium red, taxi yellow, cobalt blue, charcoal black, warm off-white, with small hits of turquoise and hot pink. Gallery quality, museum-grade, classy. No readable words or letters, no crowns, no skulls, no copyright symbols, no crossed-out words, no graffiti tags, no neon, no gradients, no digital look, no sepia, no masking tape, not an illustration.
+
+01 Two currents: two huge masses of colour, a cobalt one and a cadmium red one, colliding diagonally in the middle and dragged through each other, knots of black charcoal binding the seam where they meet.
+
+02 Open late: a big glowing taxi-yellow rectangle like a doorway of light, half buried under dense dark layered marks, a jagged ivory zigzag scratched up through the darkness towards it.
+
+03 Pulse: horizontal bands of dense repeated marks like a musical score, oil stick ticks, dashes, arcs, little grids and dots in rhythm, one thick turquoise line weaving up and down through all the bands.
+
+04 Wobble: oversized clumsy shapes stacked and balancing on each other, a heavy black slab tilting on a small yellow circle, a red wedge sliding off, scribbled motion marks everywhere, comic tension.
+
+05 Crowd of shapes: dozens of different hand-cut and painted shapes packed tightly together, each a different colour, size and texture, jostling, overlapping, one small bright red dot sitting alone just outside the crowd.
+
+06 Under the layers: torn and peeled paper revealing older painted layers underneath, glimpses of bright colour through rips, broad leaf-like strokes of cobalt and black sweeping across, a warm pink glow deep inside.
+
+07 The room moved: big overlapping painted rectangles shifted out of register like rooms sliding past each other, charcoal ghost outlines of where they used to be, arrows of oil stick pushing them along.
+
+08 One bold mass: a single enormous black impasto shape filling the lower half like a mountain, its edge scratched and fringed with dense charcoal hatching, the upper half raw warm canvas with one cadmium red dot and a few cobalt scrapes.
+
+09 Spill: an exuberant overflow of colour, a turquoise flood pouring from the top corner and spreading through red, yellow and blue patches, splashes and drips everywhere, a tiny scribbled ladder floating in the middle of it.
+
+If a result has figures or faces, reply: "No people at all. Pure abstraction, denser, more layered, more scraped back."
